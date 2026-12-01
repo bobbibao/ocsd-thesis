@@ -30,6 +30,11 @@ def _lat_mask(mask: np.ndarray, h: int, w: int, device, dtype=torch.float32, thr
     return t.to(device, dtype)
 
 
+def img2img_start(steps: int, strength: float) -> int:
+    """First DDIM index for the requested fraction of the schedule, with at least one refinement step."""
+    return min(max(int(round((1 - strength) * steps)), 0), steps - 1)
+
+
 def _on_white(img: np.ndarray, mask: np.ndarray) -> np.ndarray:
     out = np.full_like(img, 255)
     out[mask] = img[mask]
@@ -570,7 +575,7 @@ def _denoise(eng: Engine, ctx: SceneCond, cfg: OCSDConfig, ts, start: int, z: to
                 z = z * (1 - m) + eng.q_sample(z0, noise, t) * m
         eng.lora(use_id)
         eng.ctrl.bias_enabled = cfg.use_region_attn
-        eng.ctrl.lambda_t = lambda0 * (float(t) / t_ref) ** cfg.gamma
+        eng.ctrl.lambda_t = lambda0 * (float(t) / t_ref if t_ref else 1.0) ** cfg.gamma
         j = idx - start
         if cfg.use_energy and j < cfg.tau and any(ctx.en_groups):
             eta_j = cfg.eta * (1 - 0.5 * j / max(cfg.tau, 1))
@@ -610,13 +615,32 @@ def build_scene(eng: Engine, scene: Scene, objs: Optional[List[ObjectResult]], c
     lambda0 = cfg.lambda0 if lambda0 is None else lambda0
     use_id = id_tokens is not None
     ctx = scene_cond(eng, scene, cfg, id_tokens, fg)
+    dense = cfg.uses_dense_canvas(scene.n) and fg is not None
+    if dense:
+        if not 0 < cfg.dense_canvas_strength <= 1:
+            raise ValueError("dense_canvas_strength must be in (0, 1]")
+        # Sample the global scene first. sample() clears region state, so install M5(a)
+        # for the identity-conditioned refinement only after this pass.
+        eng.lora(False)
+        backdrop = sample(eng, [scene.caption], [seed], cfg, ctx.control, cfg.cn_scale)[0]
+        canvas = np.where(fg[2][..., None], fg[0], backdrop)
     ts = eng.set_timesteps(cfg.steps)
     T = len(ts)
     k = int(round((1 - cfg.alpha) * T)) if (cfg.use_blend and fg is not None) else 0
     k = min(max(k, 0), T)
     energy_E = []
     with torch.no_grad(), _SceneRun(eng, ctx, cfg, use_id):
-        if cfg.blend_mode == "joint":
+        if dense:
+            k = 0  # M2 was placed in pixels; no latent anchor steps on this path.
+            start = img2img_start(T, cfg.dense_canvas_strength)
+            noise = eng.randn(seed + 1, 1, H, cfg.width)
+            initial = eng.q_sample(eng.to_latent(canvas), noise, ts[start])
+            z = _denoise(eng, ctx, cfg, ts, start, initial, lambda0, [], use_id, energy_E)
+            if log is not None:
+                log["m4"] = dict(mode="dense_canvas", canvas_steps=T, refine_start=start,
+                                 refine_steps=T - start, strength=cfg.dense_canvas_strength,
+                                 canvas_seed=seed, refine_seed=seed + 1, placed_pixels=int(fg[2].sum()))
+        elif cfg.blend_mode == "joint":
             anchors = []
             if k > 0:
                 anchors.append((eng.to_latent(fg[0]), eng.randn(seed + 7919, 1, H, H),
@@ -798,7 +822,7 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
                                   extra_vae_encodes=int(clean_init and not context_anchor),context_anchor=bool(context_anchor),background_fill='telea_radius_3' if clean_init or clean_blend else None)
     ts = eng.set_timesteps(cfg.steps)
     T = len(ts)
-    start = min(max(int(round((1 - cfg.repair_strength) * T)), 0), T - 1)
+    start = img2img_start(T, cfg.repair_strength)
     z0 = eng.to_latent(img)
     noise = eng.randn(seed + 31337, 1, H, H)
     anchors = [(z0, noise, 1 - _lat_mask(M, lh, lh, eng.device, eng.dtype)[None, None], T)]
@@ -880,6 +904,7 @@ def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, se
     log = log if log is not None else {}
     t0 = time.time()
     tries = []
+    dense = cfg.uses_dense_canvas(scene.n) and prep.fg is not None
     if cfg.blend_mode in ("joint", "harmonized") and cfg.repair:
         best_img = build_scene(eng, scene, prep.objs, cfg, seed, prep.id_tokens, cfg.lambda0, prep.fg, log)
         if cfg.use_verify and vis is not None:
@@ -892,14 +917,22 @@ def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, se
                 if verify_pass(best_c):
                     break
                 img = repair_scene(eng, scene, prep, cfg, best_img, best_c, dets, seed + 100003 * (r + 1),
-                                   cfg.lambda0 * cfg.lambda0_boost ** (r + 1), log)
+                                   cfg.lambda0 * cfg.lambda0_boost ** (r + 1), log, protect_matched=dense)
                 if img is None:
                     break
                 d2 = vis.gdino(img, classes, thr=cfg.verify_thr)
                 c = consistency(scene, d2, eval_iou)
                 s = verify_score(c)
-                tries.append(dict(score=s, opr=c["opr"], oce_c=c["oce_c"], kind="repair"))
-                if s > best_s:
+                attempt = dict(score=s, opr=c["opr"], oce_c=c["oce_c"], kind="repair")
+                accept = s > best_s
+                if dense:
+                    # Scene object indices survive re-detection; detection-list indices may be reordered.
+                    lost = [i for i, ((prev, _), (cur, _)) in enumerate(zip(best_c["matched"], c["matched"]))
+                            if prev >= 0 and cur < 0]
+                    accept = accept and not lost
+                    attempt.update(lost_object_indices=lost, accepted=accept)
+                tries.append(attempt)
+                if accept:
                     best_img, best_s, best_c, dets = img, s, c, d2
     else:
         lam = cfg.lambda0

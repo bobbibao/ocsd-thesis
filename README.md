@@ -5,6 +5,18 @@ Sinh viên: Lê Hoàng Bảo (21090331), Thái Bá Cường (21050681). GVHD: TS
 
 Mục tiêu: từ **phác thảo cảnh + câu mô tả**, sinh ảnh có **đúng đối tượng, đúng số lượng, đúng vị trí/hình dạng và đúng quan hệ**.
 
+## Thí nghiệm SD 1.5 cho cảnh từ 8 vật thể
+
+Trên 18 cảnh QuickDraw của biểu đồ, mỗi cảnh có hai seed, OPR của OCSD với M4 đã tinh chỉnh là **62,47%**, Collage **68,57%**, GLIGEN **55,21%** và ControlNet **39,16%**. OPR là tỉ lệ vật thể yêu cầu được OWLv2 ghép đúng lớp và vị trí, lấy trung bình theo cảnh. Bảng dữ liệu giữ cả mIoU, độ chính xác quan hệ và độ chính xác đếm. [Điểm từng ảnh](assets/dense_sd15_v1/reference.csv) · [Nguồn kết quả và cấu hình gốc](assets/dense_sd15_v1/provenance.json)
+
+Biến thể `ocsd_dense` giữ hai nhánh, SD 1.5 + ControlNet và M1–M5, gồm học token và LoRA ở M3. Từ 8 vật thể, M4 sinh ảnh cảnh theo phác thảo, đặt các đối tượng M2 lên ảnh theo mặt nạ, rồi khử nhiễu ngắn với định danh M3 và điều kiện cảnh M5. M5 bảo vệ vùng đã khớp và từ chối lượt sửa làm mất một định danh mà Grounding DINO vừa tìm thấy. Dưới 8 vật thể, phương pháp dùng cấu hình M4 của lượt đo 62,47%.
+
+[Mở trực tiếp notebook OCSD 8+ trên Google Colab](https://colab.research.google.com/github/bobbibao/ocsd-thesis/blob/main/notebooks/07_ocsd_dense.ipynb). Chọn GPU L4 hoặc A100, giữ `STAGE = "dev"` và **Run all**. Mục tiêu là vượt **80% OPR**, cao hơn kết quả OCSD hiện tại 17,53 điểm phần trăm.
+
+- Trước tiên notebook sinh 36 ảnh trên sáu cảnh phát triển, với hai seed và ba cấu hình (OCSD cũ cùng hai cấu hình mới). Nếu ứng viên được chọn vượt 80% và vượt OCSD cũ trên cùng cảnh, notebook khóa cấu hình.
+- Tiếp theo notebook chỉ sinh 12 ảnh của cấu hình đã khóa trên sáu cảnh xác nhận độc lập. Nếu OPR ở đây chưa vượt 80%, notebook dừng trước bộ cảnh của khóa luận.
+- Sau khi cả hai lượt đạt, chọn `STAGE = "paper"` để đo đúng 18 cảnh của biểu đồ với seed 0 và 1. Phần này đọc bộ phác thảo gốc ở `MyDrive/KLTN_OCSD/data/benchmarks/quickdraw`. File `report.json` ghi OPR, thứ hạng, chênh lệch ghép cặp và khoảng tin cậy 95%. Kết quả được lưu ở `MyDrive/KLTN_OCSD/dense_sd15_v1/<run>/`. Notebook cũng tải xuống ZIP các bảng điểm.
+
 ## Phiên bản tối ưu và định danh thực nghiệm
 
 **Cập nhật 03/11/2026:** đã phân tích đủ [foreground_screen](docs/FOREGROUND_20261103_RESULTS.md).

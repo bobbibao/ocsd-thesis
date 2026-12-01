@@ -14,7 +14,7 @@ from .config import BACKBONES, LEGACY_DEFAULTS, PARETO, OCSDConfig
 from .engine import Engine
 from .provenance import digest, model_kwargs
 from .matching import consistency, verify_pass, verify_score
-from .method import _lat_mask, attn_masks, compose_foreground, sample
+from .method import _lat_mask, attn_masks, compose_foreground, img2img_start, sample
 from .sketch import Scene, build_grouped_prompt, join_phrases, scene_global_prompt, sketch_to_control
 
 BASE = OCSDConfig()
@@ -107,6 +107,10 @@ M4_ARMS = {                                             # development arms: the 
 for _k, _o in M4_ARMS.items():
     VARIANT_OVERRIDES[_k] = dict(M4H, **_o)
 
+# Frozen M4 combo from m4_study_v1, with dense pixel-canvas refinement at 8+ input objects.
+VARIANT_OVERRIDES["ocsd_dense"] = dict(M4H, alpha=0.2, m4_release=0.4, omega=0.6,
+                                       m4_lora_start=0.45, dense_canvas_strength=0.2)
+
 
 def register_variant(name: str, overrides: dict) -> None:
     """Add an OCSD variant at run time (the configuration frozen by the M4 study's selection step)."""
@@ -160,6 +164,7 @@ LABELS = {
     "ocsd": "OCSD (đề xuất)",
     "ocsd_v2": "OCSD-v2 (joint trajectory, training-free)",
     "ocsd_m4": "OCSD, harmonised M4 (centre)",
+    "ocsd_dense": "OCSD, SD 1.5 with M4 dense-scene canvas and protected M5 repair",
     "ocsd_m4_a02": "OCSD, harmonised M4, alpha 0.2",
     "ocsd_m4_a04": "OCSD, harmonised M4, alpha 0.4",
     "ocsd_m4_rel40": "OCSD, harmonised M4, release 0.4",
@@ -330,7 +335,7 @@ def sdedit(eng: Engine, img: np.ndarray, prompt: str, seed: int, cfg: OCSDConfig
            cn_scale: float = 0.0, strength: float = 0.3) -> np.ndarray:
     """Re-noise `img` to the last `strength` fraction of the trajectory and denoise it with `prompt` (SDEdit)."""
     ts = eng.set_timesteps(cfg.steps)
-    start = min(max(int(round((1 - strength) * len(ts))), 0), len(ts) - 1)
+    start = img2img_start(len(ts), strength)
     z = eng.q_sample(eng.to_latent(img), eng.randn(seed, 1, cfg.height, cfg.width), ts[start])
     emb_c, emb_u = eng.encode([prompt]), eng.encode([cfg.negative_prompt])
     for t in ts[start:]:
