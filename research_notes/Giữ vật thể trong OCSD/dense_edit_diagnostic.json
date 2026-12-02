@@ -1,0 +1,489 @@
+{
+  "scenes": 9,
+  "seed": 0,
+  "slots": 81,
+  "gdino_acceptances": 3,
+  "summary": {
+    "owl_before": {
+      "matches": 51,
+      "scene_macro_opr": 0.6339506172839506,
+      "gained": 0,
+      "lost": 0
+    },
+    "owl_after_ungated": {
+      "matches": 54,
+      "scene_macro_opr": 0.6712962962962963,
+      "gained": 3,
+      "lost": 0
+    },
+    "owl_after_gated": {
+      "matches": 53,
+      "scene_macro_opr": 0.6589506172839507,
+      "gained": 2,
+      "lost": 0
+    }
+  },
+  "routing": {
+    "owl_misses": 30,
+    "owl_misses_routed": 17,
+    "routed_miss_macro_mass": 0.20987654320987653,
+    "fraction_owl_missed_mass_routed": 0.5733558178752108,
+    "ideal_opr_if_only_routed_slots_can_change": 0.8438271604938272
+  },
+  "scenes_detail": [
+    {
+      "sid": "qd_8p_complex_003",
+      "seed": 0,
+      "n": 9,
+      "gdino_before": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gdino_after": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "edit_pixels": 3087,
+      "gdino_accepted": false,
+      "owl_before": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "qd_8p_complex_004",
+      "seed": 0,
+      "n": 10,
+      "gdino_before": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "gdino_after": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "edit_pixels": 8754,
+      "gdino_accepted": false,
+      "owl_before": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "owl_after_ungated": [
+        4,
+        6,
+        8,
+        9
+      ],
+      "owl_after_gated": [
+        4,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "sid": "qd_8p_complex_005",
+      "seed": 0,
+      "n": 10,
+      "gdino_before": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "edit_pixels": 3700,
+      "gdino_accepted": true,
+      "owl_before": [
+        0,
+        1,
+        3,
+        6,
+        7
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        9
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "sid": "qd_8p_medium_003",
+      "seed": 0,
+      "n": 9,
+      "gdino_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edit_pixels": 0,
+      "gdino_accepted": false,
+      "owl_before": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "qd_8p_medium_004",
+      "seed": 0,
+      "n": 9,
+      "gdino_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "edit_pixels": 8136,
+      "gdino_accepted": false,
+      "owl_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "sid": "qd_8p_medium_005",
+      "seed": 0,
+      "n": 8,
+      "gdino_before": [
+        0,
+        1,
+        2,
+        5,
+        7
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "edit_pixels": 7273,
+      "gdino_accepted": true,
+      "owl_before": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "qd_8p_simple_003",
+      "seed": 0,
+      "n": 9,
+      "gdino_before": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edit_pixels": 11061,
+      "gdino_accepted": true,
+      "owl_before": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "qd_8p_simple_004",
+      "seed": 0,
+      "n": 8,
+      "gdino_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gdino_after": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "edit_pixels": 0,
+      "gdino_accepted": false,
+      "owl_before": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "owl_after_ungated": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "owl_after_gated": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "sid": "qd_8p_simple_005",
+      "seed": 0,
+      "n": 9,
+      "gdino_before": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gdino_after": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edit_pixels": 8110,
+      "gdino_accepted": false,
+      "owl_before": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "owl_after_ungated": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "owl_after_gated": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "archive_sha256": "999e60587b3429c361da462d1c449247b99ca61e32f079e2e2932fe3834f60b4",
+  "gdino_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+  "gdino_sha256": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+  "owl_revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "owl_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "gdino_threshold": 0.35,
+  "owl_threshold": 0.3,
+  "iou_threshold": 0.1,
+  "slot_indices": "zero based indices in sketch order",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers_version": "5.17.0",
+  "diagnosis": "384px JPEG diagnostic only. External collage donor, hard box paste, no diffusion."
+}

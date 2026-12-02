@@ -1,4 +1,5 @@
 """Pack the local SD 1.5 study into a single uploadable Colab notebook."""
+import argparse
 import base64
 from hashlib import sha256
 from io import BytesIO
@@ -8,6 +9,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 import nbformat as nb
 
 ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--fixed", action="store_true", help="build the locked M5 verification notebook")
+fixed = parser.parse_args().fixed
 DEV = ROOT / "assets/heldout_v3"
 CONFIRM = ROOT / "assets/heldout_v2"
 files = [
@@ -95,7 +99,7 @@ if STAGE != "check":
     from google.colab import files
     folder = Path(receipt.read_text()).parent
     bundle_path = folder / f"ocsd_dense_{STAGE}_scores.zip"
-    reports = [folder / name for name in ("selection.json", "confirmation.json", "report.json")]
+    reports = [folder / name for name in ("protocol.json", "selection.json", "confirmation.json", "report.json")]
     with zipfile.ZipFile(bundle_path, "w", zipfile.ZIP_DEFLATED) as archive:
         for path in reports + sorted(folder.glob("*/scores/quickdraw/per_image_*.csv")):
             if path.is_file():
@@ -106,9 +110,23 @@ if STAGE != "check":
     except Exception:
         print("Mở đường dẫn trên Drive để lấy ZIP kết quả.")
 '''
+if fixed:
+    intro = """# Kiểm chứng OCSD trên cảnh có từ 8 vật thể
+
+**Giả thuyết được khóa trước khi sinh ảnh.** Khi M5 phát hiện thiếu vật thể, dùng một mẫu M2 khác cho đúng vật thể ấy có thể giúp OWLv2 nhận ra nhiều vật thể hơn. Hai nhánh, M1–M5, SD 1.5 + ControlNet và cường độ M4 0,20 của hai cấu hình đối chứng cơ chế đã cố định. Điểm đo trước đây là 62,47%. Mục tiêu của ứng viên là vượt 80%.
+
+**Bằng chứng trước Colab.** Trên chín cảnh lưu dạng JPEG 384 px, một phép ghép thử dùng Grounding DINO để chọn vùng và mượn nội dung từ ảnh Collage. OWLv2 chấm 63,40% trước sửa, 67,13% sau sửa và 65,90% nếu chỉ nhận các lần sửa được Grounding DINO xác nhận tăng số vật thể mà vẫn giữ các vật thể cũ. Phép thử này đo tác dụng của sửa vùng trên ảnh lưu trữ. OPR của cấu hình OCSD đầy đủ còn chờ đo. [Báo cáo và dữ liệu](https://github.com/bobbibao/ocsd-thesis/blob/main/reports/Gi%E1%BB%AF%20v%E1%BA%ADt%20th%E1%BB%83%20trong%20OCSD.md)
+
+1. Chọn GPU L4 hoặc A100, giữ `STAGE = "dev"` rồi **Runtime → Run all**. Notebook ghi `protocol.json` trước khi nạp mô hình. Sáu cảnh × hai seed × ba phương pháp cho 36 ảnh. Ba phương pháp là OCSD trên biểu đồ, M5 dùng lại mẫu M2 ban đầu và M5 dùng mẫu M2 thay thế. OWLv2 chấm cả ba. Kết quả cho biết những vật thể nào được khôi phục và những vật thể nào bị mất.
+2. Nếu ứng viên đã định trước vượt cả 80% và OCSD cũ, notebook kiểm chứng tiếp trên sáu cảnh khác × hai seed. Cấu hình dùng mẫu ban đầu chỉ dùng để đo tác dụng của việc đổi mẫu. Dù cấu hình này được điểm cao hơn, notebook vẫn giữ nguyên ứng viên đã đăng ký. Khi một lượt chưa đạt, notebook lưu điểm và dừng.
+3. Khi cả hai lượt đạt, chọn `STAGE = "paper"` và **Run all** để đo 18 cảnh × hai seed của biểu đồ. Bước này đọc phác thảo từ `MyDrive/KLTN_OCSD/data/benchmarks/quickdraw`. File `report.json` chứa OPR, khoảng bootstrap theo cảnh và chênh lệch ghép cặp với từng phương pháp.
+
+Kết quả ở `MyDrive/KLTN_OCSD/instance_sd15_v1/`. Notebook tải về ZIP bảng điểm. Chế độ `check` trên CPU xác minh dữ liệu đầu vào và điểm gốc."""
+    run = run.replace("run(sys.argv[1], sys.argv[2])", "run(sys.argv[1], sys.argv[2], fixed=True)")
 n = nb.v4.new_notebook(cells=[nb.v4.new_markdown_cell(intro)] + [nb.v4.new_code_cell(c) for c in (setup, bundle, run)])
 for i, cell in enumerate(n.cells):
     cell.id = f"dense-{i}"
 n.metadata = {"accelerator": "GPU", "colab": {"gpuType": "L4"}, "kernelspec": {"display_name": "Python 3", "name": "python3"}}
 nb.validate(n)
-nb.write(n, ROOT / "notebooks/07_ocsd_dense.ipynb")
+filename = "08_ocsd_instances.ipynb" if fixed else "07_ocsd_dense.ipynb"
+nb.write(n, ROOT / "notebooks" / filename)

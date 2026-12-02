@@ -183,6 +183,11 @@ class OCSDConfig:
     m4_shared_noise: bool = False     # anchor q(z0, t) uses the initial noise of the trajectory (no seam in the noise)
     m4_lora_start: float = 0.0        # M3 LoRA acts from this fraction of the steps on (identity tokens always)
     dense_canvas_strength: Optional[float] = None  # M4: fraction of DDIM steps to refine the pasted scene at 8+ objects
+    m5_repair_donor: str = "legacy"  # 8+ only: legacy repair, or scene-context repair from primary / alternate M2 crop
+
+    def __post_init__(self):
+        if self.m5_repair_donor not in ("legacy", "primary", "alternate"):
+            raise ValueError("m5_repair_donor must be legacy, primary, or alternate")
 
     def uses_dense_canvas(self, n_objects: int) -> bool:
         return self.use_blend and self.dense_canvas_strength is not None and n_objects >= 8
@@ -190,7 +195,7 @@ class OCSDConfig:
     def to_dict(self):
         d = asdict(self)
         for k, v in (("obj_negative_prompt", None), ("obj_cn_end", 1.0),
-                     ("dense_canvas_strength", None)) + tuple(M4_DEFAULTS.items()):
+                     ("dense_canvas_strength", None), ("m5_repair_donor", "legacy")) + tuple(M4_DEFAULTS.items()):
             if d[k] == v:
                 d.pop(k)
         return d

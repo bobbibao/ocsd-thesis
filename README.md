@@ -7,6 +7,19 @@ Mục tiêu: từ **phác thảo cảnh + câu mô tả**, sinh ảnh có **đú
 
 ## Thí nghiệm SD 1.5 cho cảnh từ 8 vật thể
 
+**[Mở notebook kiểm chứng OCSD 8+ trên Colab](https://colab.research.google.com/github/bobbibao/ocsd-thesis/blob/main/notebooks/08_ocsd_instances.ipynb)**. Chọn GPU L4 hoặc A100, giữ `STAGE = "dev"` rồi **Run all**. Cấu hình và tiêu chí được khóa trước khi sinh ảnh.
+
+Trong 36 ảnh dùng cho biểu đồ, OWLv2 ghép được 201/324 lượt vật thể. Trong 123 lượt thiếu, 107 lượt đi kèm thiếu phát hiện đúng lớp. Nếu giữ nguyên số phát hiện mỗi lớp và chỉ sửa vị trí, OPR tốt nhất theo trung bình cảnh đạt 67,20%. Để vượt 80% từ 62,47%, cần khôi phục hơn 46,71% phần OPR đang thiếu nếu giữ được toàn bộ phần đã khớp. [Phân tích, nguồn nghiên cứu và giới hạn của phép đo](reports/Giữ%20vật%20thể%20trong%20OCSD.md)
+
+Ở phiên bản này, M2 giữ cả hai mẫu đã sinh cho mỗi vật thể. M3 học định danh trên mẫu chính. M4 đặt mẫu chính vào cảnh. Khi Grounding DINO báo thiếu, M5 có thể đặt mẫu thứ hai vào các vị trí thiếu trong một lần sửa và bảo vệ các vị trí đã khớp. Hai nhánh, năm module và mô hình nền giữ nguyên. OPR của phiên bản này trên 18 cảnh cần được đo.
+
+Trước Colab, một phép thử trên chín cảnh 8+ lưu dưới dạng JPEG đã dùng Grounding DINO để xác định vùng cần sửa rồi ghép nội dung từ ảnh Collage tương ứng. OWLv2 chấm **63,40% trước sửa**, **67,13% sau ghép** và **65,90%** nếu chỉ giữ những lần sửa mà Grounding DINO xác nhận tăng số vật thể mà vẫn giữ các vật thể cũ. Trong 30 lượt OWLv2 bỏ sót, Grounding DINO chỉ đánh dấu thiếu 17 lượt. Kết quả đo trên ảnh thật này cho thấy giới hạn của cả nguồn mẫu và cách chọn vùng sửa. [Kết quả từng cảnh](research_notes/Giữ%20vật%20thể%20trong%20OCSD/dense_edit_diagnostic.json)
+
+- Notebook kiểm tra ba cấu hình trên sáu cảnh H3 với seed 0 và 1. Hai cấu hình mới chỉ khác nhau ở mẫu M2 được dùng khi M5 sửa cảnh. Bảng kết quả tách số vật thể OWLv2 tìm lại được và số đã mất, kèm khoảng bootstrap theo cảnh. Cấu hình dùng mẫu thứ hai là ứng viên cố định.
+- Khi ứng viên vượt cả 80% và OCSD cũ trên H3, notebook chấm ứng viên trên sáu cảnh H2 khác. Nếu H2 cũng vượt 80%, chọn `STAGE = "paper"` để chạy 18 cảnh gốc trên Drive. Bảng điểm và file quyết định nằm trong `MyDrive/KLTN_OCSD/instance_sd15_v1/<run>/`.
+
+### Thí nghiệm M4 trước đó
+
 Trên 18 cảnh QuickDraw của biểu đồ, mỗi cảnh có hai seed, OPR của OCSD với M4 đã tinh chỉnh là **62,47%**, Collage **68,57%**, GLIGEN **55,21%** và ControlNet **39,16%**. OPR là tỉ lệ vật thể yêu cầu được OWLv2 ghép đúng lớp và vị trí, lấy trung bình theo cảnh. Bảng dữ liệu giữ cả mIoU, độ chính xác quan hệ và độ chính xác đếm. [Điểm từng ảnh](assets/dense_sd15_v1/reference.csv) · [Nguồn kết quả và cấu hình gốc](assets/dense_sd15_v1/provenance.json)
 
 Biến thể `ocsd_dense` giữ hai nhánh, SD 1.5 + ControlNet và M1–M5, gồm học token và LoRA ở M3. Từ 8 vật thể, M4 sinh ảnh cảnh theo phác thảo, đặt các đối tượng M2 lên ảnh theo mặt nạ, rồi khử nhiễu ngắn với định danh M3 và điều kiện cảnh M5. M5 bảo vệ vùng đã khớp và từ chối lượt sửa làm mất một định danh mà Grounding DINO vừa tìm thấy. Dưới 8 vật thể, phương pháp dùng cấu hình M4 của lượt đo 62,47%.

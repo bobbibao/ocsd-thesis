@@ -19,6 +19,8 @@ ASSETS = ROOT / "assets/dense_sd15_v1"
 REF = "ocsd_final"
 FINAL = "ocsd_dense"
 CANDIDATES = ("ocsd_dense_s20", "ocsd_dense_s10")
+PRIMARY = "ocsd_primary_donor"
+ALTERNATE = "ocsd_alternate_donor"
 SEEDS = (0, 1)
 METRICS = ["opr", "miou", "ra", "count_acc"]
 TARGET_OPR = 0.80
@@ -46,13 +48,16 @@ def references():
     return p, ref
 
 
-def configurations(p):
+def configurations(p, fixed=False):
     from .config import ExperimentConfig
     from .stages import tier_variants
     base = OCSDConfig(**p["config"])
     centre = tier_variants(ExperimentConfig(tier="heldout_final"))[0][FINAL]
     if digest(centre.replace(dense_canvas_strength=None).to_dict()) != digest(base.to_dict()):
         raise ValueError("The dense arm must inherit the exact M4 configuration on the slide")
+    if fixed:
+        return {REF: base, PRIMARY: centre.replace(m5_repair_donor="primary"),
+                ALTERNATE: centre.replace(m5_repair_donor="alternate")}
     return {REF: base, CANDIDATES[0]: centre, CANDIDATES[1]: centre.replace(dense_canvas_strength=0.1)}
 
 
@@ -93,6 +98,30 @@ def above_opr(opr, threshold):
     return opr - threshold > TIE_TOLERANCE
 
 
+def paired_slot_effect(frame, reference, candidate):
+    """Scene-balanced change in matched OWLv2 slots with the evaluator held fixed."""
+    pair = frame[frame.method.isin([reference, candidate])].set_index(["sid", "seed", "method"])
+    pairs = []
+    for (sid, seed), group in pair.groupby(level=["sid", "seed"]):
+        old, new = (group.loc[(sid, seed, name)] for name in (reference, candidate))
+        n = int(old.n_obj)
+        if n <= 0 or n != new.n_obj:
+            raise ValueError("The matched arms must contain the same input slots")
+        before, after = (set(json.loads(row.matched_slots)) for row in (old, new))
+        if not (before | after) <= set(range(n)) or not np.allclose(
+                [len(before) / n, len(after) / n], [old.opr, new.opr], atol=1e-12, rtol=0):
+            raise ValueError("Per-slot detector matches and scored OPR disagree")
+        pairs.append(dict(sid=sid, baseline=len(before) / n, gained=len(after - before) / n,
+                          lost=len(before - after) / n))
+    scenes = pd.DataFrame(pairs).groupby("sid").mean()
+    baseline, gained, lost = (float(scenes[k].mean()) for k in ("baseline", "gained", "lost"))
+    delta, lo, hi = m4_study.boot(scenes.gained - scenes.lost)
+    return dict(reference=reference, candidate=candidate, baseline_opr=baseline,
+                gained_opr_mass=gained, lost_opr_mass=lost, delta=delta, scene_bootstrap_ci95=[lo, hi],
+                recovered_fraction_of_missed=gained / (1 - baseline) if baseline < 1 else None,
+                lost_fraction_of_matched=lost / baseline if baseline > 0 else None)
+
+
 def development_gate(means, chosen, scenes):
     """Apply the two strict thresholds to the complete paired development panel."""
     opr = float(means[chosen]["opr"])
@@ -129,7 +158,9 @@ def compare(frame, refs, p):
     means = scene_means(all_rows).to_dict("index")
     first = all(r["delta"] > TIE_TOLERANCE for r in comparisons.values())
     exceeds = above_opr(means[FINAL]["opr"], TARGET_OPR)
+    _, lo, hi = m4_study.boot(per_scene[FINAL].to_numpy())
     return dict(scenes=len(per_scene), seeds=list(SEEDS), means=means, comparisons=comparisons,
+                candidate_opr_scene_bootstrap_ci95=[lo, hi],
                 first_by_mean=first, target_opr=TARGET_OPR, exceeds_target=exceeds, achieved=first and exceeds)
 
 
@@ -167,9 +198,9 @@ def generate_and_score(folder, paths, configs):
     return frame
 
 
-def run(drive, stage):
+def run(drive, stage, *, fixed=False):
     p, ref = references()
-    configs = configurations(p)
+    configs = configurations(p, fixed=fixed)
     dev, confirm = pilot_scenes(3), pilot_scenes(2)
     scene_ids = [s.name for s in dev + confirm] + p["scenes"]
     if len(set(scene_ids)) != len(scene_ids):
@@ -177,7 +208,7 @@ def run(drive, stage):
     if stage == "check":
         means = scene_means(ref)
         print(means.to_string(), flush=True)
-        print(f"Đã kiểm tra {len(dev)} cảnh chọn cấu hình, {len(confirm)} cảnh xác nhận và {len(ref)} dòng đối chứng gốc. "
+        print(f"Đã kiểm tra {len(dev)} cảnh phát triển, {len(confirm)} cảnh xác nhận và {len(ref)} dòng đối chứng gốc. "
               f"OCSD trên biểu đồ đạt {means.loc[REF, 'opr']:.2%}. "
               f"Mốc 80% cao hơn {100 * (TARGET_OPR - means.loc[REF, 'opr']):.2f} điểm phần trăm. "
               "Bước kiểm tra này chỉ đọc số liệu đã có. OPR của ứng viên cần được đo bằng trọng số thật.")
@@ -189,21 +220,37 @@ def run(drive, stage):
                            models=revisions, libraries=runtime_versions(), reference=p, seeds=SEEDS,
                            development=file_hash(ROOT / "assets/heldout_v3/manifest.json"),
                            confirmation=file_hash(ROOT / "assets/heldout_v2/manifest.json")))
-    folder = Path(drive) / "dense_sd15_v1" / contract[:16]
+    folder = Path(drive) / ("instance_sd15_v1" if fixed else "dense_sd15_v1") / contract[:16]
+    if fixed:
+        plan = dict(contract=contract, candidate=ALTERNATE, arms={a: c.to_dict() for a, c in configs.items()},
+                    development=[s.name for s in dev], confirmation=[s.name for s in confirm], paper=p["scenes"],
+                    seeds=list(SEEDS), target_opr=TARGET_OPR, evaluator="owlv2", det_thr=.3, iou_thr=.1,
+                    proceed_if="development OPR > 0.80 and > OCSD reference, confirmation OPR > 0.80",
+                    donor_hypothesis="alternate minus primary, paired by scene; report even on failure")
+        plan_path = folder / "protocol.json"
+        if plan_path.exists():
+            if digest(json.loads(plan_path.read_text())) != digest(plan):
+                raise ValueError("Stored protocol differs from the predefined experiment")
+        else:
+            atomic_json(plan_path, plan)
     lock_path = folder / "selection.json"
     print(f"Run directory: {folder}", flush=True)
     if lock_path.exists():
         lock = json.loads(lock_path.read_text())
-        if lock["contract"] != contract or lock["chosen"] not in CANDIDATES:
+        if lock["contract"] != contract or lock["chosen"] not in ((ALTERNATE,) if fixed else CANDIDATES):
             raise ValueError("Selection does not match this experiment")
     elif stage == "paper":
-        raise FileNotFoundError("Run the dev stage to select the strength before paper evaluation")
+        raise FileNotFoundError("Run the dev stage before paper evaluation")
     else:
         frame = generate_and_score(folder / "dev", dev, configs)
-        chosen = select(frame, [s.name for s in dev])
+        dev_ids = [s.name for s in dev]
+        check_panel(frame, dev_ids, configs)
+        chosen = ALTERNATE if fixed else select(frame, dev_ids)
         means = scene_means(frame).to_dict("index")
         lock = dict(contract=contract, chosen=chosen, config=configs[chosen].to_dict(),
                     development=means, gate=development_gate(means, chosen, dev))
+        if fixed:
+            lock["paired_slot_effects"] = {a: paired_slot_effect(frame, a, chosen) for a in (REF, PRIMARY)}
         atomic_json(lock_path, lock)
     if digest(lock["config"]) != digest(configs[lock["chosen"]].to_dict()):
         raise ValueError("Frozen settings differ from the selected candidate")
@@ -214,6 +261,10 @@ def run(drive, stage):
           f"OPR của ứng viên là {gate['candidate_opr']:.4%}, OCSD đối chứng {gate['reference_opr']:.4%}. "
           f"Cường độ đã khóa {lock['config']['dense_canvas_strength']}.", flush=True)
     print(pd.DataFrame(lock["development"]).T.to_string())
+    if fixed:
+        effect = lock["paired_slot_effects"][PRIMARY]
+        print(f"Hiệu ứng đổi mẫu M2 trong M5, ghép cặp theo cảnh: {effect['delta']:+.2%}. "
+              f"Khoảng bootstrap 95%: {effect['scene_bootstrap_ci95']}.")
     if not gate["passed"]:
         print(f"Dừng trước lượt đánh giá 18 cảnh. {'. '.join(gate['reasons'])}. "
               f"Kết quả đã lưu tại {lock_path}", flush=True)
@@ -264,5 +315,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--drive-root", type=Path, default=Path("/content/drive/MyDrive/KLTN_OCSD"))
     parser.add_argument("--stage", choices=("check", "dev", "paper", "all"), default="dev")
+    parser.add_argument("--fixed", action="store_true", help="verify the predefined M5 donor experiment")
     args = parser.parse_args()
-    run(args.drive_root, args.stage)
+    run(args.drive_root, args.stage, fixed=args.fixed)

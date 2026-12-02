@@ -22,7 +22,7 @@ import torch
 from .config import OCSDConfig
 from .data import load_scene
 from .engine import Engine
-from .method import ObjectResult, Prepared, compose_foreground, generate, learn_identity, object_branch
+from .method import ObjectResult, Prepared, RankedCrop, compose_foreground, generate, learn_identity, object_branch
 from .methods import BASELINES, COLLAGE_BASELINES, OCSD_VARIANTS, m2_dir_key, m3_key, run_baseline, run_collage
 from .sketch import CropInfo, Scene
 from .provenance import MODEL_REVISIONS, atomic_json, digest, file_hash, source_identity
@@ -32,7 +32,8 @@ def _save_png(path, img):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + "." + uuid.uuid4().hex + ".png"
     try:
-        if not cv2.imwrite(tmp, cv2.cvtColor(img, cv2.COLOR_RGB2BGR)):
+        pixels = cv2.cvtColor(img, cv2.COLOR_RGB2BGR) if img.ndim == 3 else img
+        if not cv2.imwrite(tmp, pixels):
             raise OSError(f"Cannot write image {path}")
         os.replace(tmp, path)
     finally:
@@ -112,24 +113,36 @@ class Runner:
         meta = os.path.join(d, "objects.json")
         if not os.path.exists(meta):
             return None
-        m = json.load(open(meta))
+        m = json.loads(Path(meta).read_text())
         out = []
         for i, r in enumerate(m["objects"]):
             img = cv2.cvtColor(cv2.imread(os.path.join(d, f"obj_{i:02d}.png")), cv2.COLOR_BGR2RGB)
             mask = cv2.imread(os.path.join(d, f"mask_{i:02d}.png"), cv2.IMREAD_GRAYSCALE) > 127
             sk = cv2.imread(os.path.join(d, f"sk_{i:02d}.png"), cv2.IMREAD_GRAYSCALE)
-            out.append(ObjectResult(img, mask, CropInfo(**r["info"]), r["score"], r["candidates"], sk))
+            alternate = None
+            if "alternate" in r:
+                alt_img = cv2.cvtColor(cv2.imread(os.path.join(d, f"alt_{i:02d}.png")), cv2.COLOR_BGR2RGB)
+                alt_mask = cv2.imread(os.path.join(d, f"altmask_{i:02d}.png"), cv2.IMREAD_GRAYSCALE) > 127
+                alternate = RankedCrop(alt_img, alt_mask, **r["alternate"])
+            out.append(ObjectResult(img, mask, CropInfo(**r["info"]), r["score"], r["candidates"], sk,
+                                    r.get("candidate_index"), alternate))
         return out
 
     def _save_objs(self, split, key, scene: Scene, objs: List[ObjectResult], m2_time: float):
         d = self.obj_dir(split, key, scene.sid)
         os.makedirs(d, exist_ok=True)
+        records = []
         for i, r in enumerate(objs):
             _save_png(os.path.join(d, f"obj_{i:02d}.png"), r.img)
-            cv2.imwrite(os.path.join(d, f"mask_{i:02d}.png"), (r.mask * 255).astype(np.uint8))
-            cv2.imwrite(os.path.join(d, f"sk_{i:02d}.png"), r.sketch_crop)
-        json.dump(dict(m2_time=m2_time, objects=[dict(info=r.info.__dict__, score=r.score, candidates=r.candidates)
-                                                 for r in objs]), open(os.path.join(d, "objects.json"), "w"))
+            _save_png(os.path.join(d, f"mask_{i:02d}.png"), (r.mask * 255).astype(np.uint8))
+            _save_png(os.path.join(d, f"sk_{i:02d}.png"), r.sketch_crop)
+            record = dict(info=r.info.__dict__, score=r.score, candidates=r.candidates, candidate_index=r.candidate_index)
+            if r.alternate is not None:
+                _save_png(os.path.join(d, f"alt_{i:02d}.png"), r.alternate.img)
+                _save_png(os.path.join(d, f"altmask_{i:02d}.png"), (r.alternate.mask * 255).astype(np.uint8))
+                record["alternate"] = dict(score=r.alternate.score, candidate_index=r.alternate.candidate_index)
+            records.append(record)
+        atomic_json(os.path.join(d, "objects.json"), dict(m2_time=m2_time, objects=records))
 
     # ------------------------------------------------------------------ main loop
     def run(self, scene_dirs: Sequence[str], methods: Sequence[str], seeds: Sequence[int], split: str,
@@ -205,11 +218,23 @@ class Runner:
         meta_path = os.path.join(self.obj_dir(split, key, scene.sid), 'objects.json')
         sig = digest(dict(context=self.identity, scene=self.scene_identity(scene), key=key))
         try:
-            meta = json.load(open(meta_path))
-            valid = meta.get('signature') == sig and all(file_hash(os.path.join(os.path.dirname(meta_path), f)) == h
-                                                         for f, h in meta.get('checksums', {}).items())
-            valid = valid and bool(meta.get('checksums'))
-        except (OSError, ValueError):
+            meta = json.loads(Path(meta_path).read_text())
+            count = scene.n if indices is None else len(indices)
+            checksums = meta["checksums"]
+            prefixes = ["obj", "mask", "sk"]
+            valid = meta.get('signature') == sig and len(meta["objects"]) == count
+            if scene.n >= 8 and cfg.K >= 2:
+                prefixes.extend(["alt", "altmask"])
+                valid = valid and meta.get("ranked_objects_digest") == digest(meta["objects"])
+                for record in meta["objects"]:
+                    first, second = record["candidate_index"], record["alternate"]["candidate_index"]
+                    valid = (valid and type(first) is int and type(second) is int and first != second
+                             and 0 <= first < cfg.K and 0 <= second < cfg.K and record["candidates"] == cfg.K
+                             and record["score"] >= record["alternate"]["score"])
+            valid = valid and all(f"{prefix}_{i:02d}.png" in checksums for i in range(count) for prefix in prefixes)
+            valid = valid and all(file_hash(os.path.join(os.path.dirname(meta_path), f)) == h
+                                  for f, h in checksums.items())
+        except (OSError, ValueError, KeyError, TypeError):
             valid = False
         if not valid:
             self.archive([self.obj_dir(split, key, scene.sid)])
@@ -221,11 +246,15 @@ class Runner:
                                  **({} if indices is None else dict(object_indices=indices)))
             m2_time = time.time() - t0
             self._save_objs(split, key, scene, objs, m2_time)
-            meta = json.load(open(meta_path))
+            meta = json.loads(Path(meta_path).read_text())
+            if scene.n >= 8 and cfg.K >= 2:
+                if any(r.alternate is None for r in objs):
+                    raise ValueError("M2 produced an incomplete dense donor bank")
+                meta["ranked_objects_digest"] = digest(meta["objects"])
             meta.update(object_indices=indices, compute=self.eng.compute_delta(compute_before), signature=sig, checksums={p.name:file_hash(p) for p in Path(meta_path).parent.glob('*.png')})
             atomic_json(meta_path, meta)
         else:
-            m2_time = json.load(open(os.path.join(self.obj_dir(split, key, scene.sid), "objects.json"))).get("m2_time")
+            m2_time = meta.get("m2_time")
         if indices is not None:
             sparse = [None] * scene.n
             for i, obj in zip(indices, objs):

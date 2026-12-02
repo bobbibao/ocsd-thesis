@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import random
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Dict, List, Optional, Sequence, Tuple
 
 import cv2
@@ -95,6 +95,14 @@ def sample(eng: Engine, prompts: Sequence[str], seeds: Sequence[int], cfg: OCSDC
 
 # ============================================================================ M2
 @dataclass
+class RankedCrop:
+    img: np.ndarray
+    mask: np.ndarray
+    score: float
+    candidate_index: int
+
+
+@dataclass
 class ObjectResult:
     img: np.ndarray        # ảnh đối tượng 512x512 (khung crop)
     mask: np.ndarray       # mặt nạ SAM (khung crop)
@@ -102,6 +110,8 @@ class ObjectResult:
     score: float
     candidates: int
     sketch_crop: np.ndarray
+    candidate_index: Optional[int] = None
+    alternate: Optional[RankedCrop] = None
 
 
 def object_branch(eng: Engine, vis, scene: Scene, cfg: OCSDConfig, seed: int = 0,
@@ -125,7 +135,8 @@ def object_branch(eng: Engine, vis, scene: Scene, cfg: OCSDConfig, seed: int = 0
         seeds = [seed * 1000 + 17 * i + k for k in range(cfg.K)]
         imgs = sample(eng, [prompt] * cfg.K, seeds, cfg, control, cfg.obj_cn_scale, steps=cfg.obj_steps,
                       neg=cfg.obj_negative_prompt, cn_end=cfg.obj_cn_end)
-        best, best_s = None, -1e9
+        best, alternate = None, None
+        retain_alternate = scene.n >= 8 and cfg.K >= 2
         for k in range(cfg.K):
             img = imgs[k]
             dets = vis.gdino(img, [o.cls], thr=0.25) if vis is not None else []
@@ -143,9 +154,14 @@ def object_branch(eng: Engine, vis, scene: Scene, cfg: OCSDConfig, seed: int = 0
                 clip = float(vis.clip.score([_on_white(img, mask)], [f"a photo of a {phrase}"])[0]) / 100 \
                     if vis is not None else 0.0
                 s = l1 * clip + l2 * mask_iou(mask, m_crop) + l3 * conf
-            if s > best_s:
-                best, best_s = (img, mask), s
-        out.append(ObjectResult(best[0], best[1], info, float(best_s), cfg.K, sk_crop))
+            crop = RankedCrop(img, mask, float(s), k)
+            if best is None or crop.score > best.score:
+                if retain_alternate:
+                    alternate = best
+                best = crop
+            elif retain_alternate and (alternate is None or crop.score > alternate.score):
+                alternate = crop
+        out.append(ObjectResult(best.img, best.mask, info, best.score, cfg.K, sk_crop, best.candidate_index, alternate))
     return out
 
 
@@ -725,7 +741,8 @@ def repair_regions(scene: Scene, ctx: SceneCond, c: Dict, dets: Sequence[dict], 
 
 def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, img: np.ndarray, c: Dict,
                  dets: Sequence[dict], seed: int, lambda0: float, log: Optional[dict] = None,
-                 protect_matched: bool = False, diagnose=None, replacement_ids=None, focus_ids=None, isolate_replacement=False, replacement_extra_ids=None, clean_init=False, clean_blend=False, foreground_override=None, context_anchor=False) -> Optional[np.ndarray]:
+                 protect_matched: bool = False, diagnose=None, replacement_ids=None, focus_ids=None, isolate_replacement=False, replacement_extra_ids=None, clean_init=False, clean_blend=False, foreground_override=None, context_anchor=False,
+                 previous_masks=None) -> Optional[np.ndarray]:
     """M5(d) repair (joint mode): re-noise `img` to (1 - repair_strength) of the trajectory and denoise again only
     inside repair_regions - the rest is held to the previous image at every step (and pasted back at the end), and a
     missing object's M2 latent is re-imposed for the same alpha fraction of the remaining steps. Region attention
@@ -782,9 +799,17 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
             x0,y0=max(0,int(np.floor(x0))),max(0,int(np.floor(y0)))
             x1,y1=min(H,int(np.ceil(x1))),min(H,int(np.ceil(y1)))
             M[y0:y1,x0:x1]=True
+    if previous_masks is not None:
+        # prep.fg now uses the proposed donors. Include the prior silhouette in the edit, so
+        # a change of placement can erase the edge of the previous crop.
+        for i in missing:
+            M |= previous_masks[i]
     proposed = M.copy()
     if protect_matched:
         M = protect_regions(M, ctx.region_masks, c, dets)
+        if previous_masks is not None:
+            # Overlaps may expose different pixels of a verified slot under the two placements.
+            M = protect_regions(M, previous_masks, c, dets)
     if diagnose is not None:
         diagnose('edit_mask', np.repeat((M * 255).astype(np.uint8)[..., None], 3, axis=2))
         excluded = proposed & ~M
@@ -796,6 +821,13 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
     if not M.any():
         return None
     seed_image=img
+    donor_mask = None
+    if previous_masks is not None and missing:
+        donor_mask = np.any([prep.fg[1][i] for i in missing], axis=0) & M
+        seed_image = np.where(donor_mask[..., None], prep.fg[0], img)
+        if log is not None:
+            log["repair_regions"][-1]["donor_pixels"] = {
+                str(i): int((prep.fg[1][i] & M).sum()) for i in missing}
     if clean_init or clean_blend:
         if not protect_matched or not isolate_replacement or len(replacement_ids or ())!=1 or prep.fg is None:
             raise ValueError('Clean repair requires one isolated protected M2 target')
@@ -820,13 +852,17 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
     if log is not None:
         log['repair_canvas']=dict(clean_init=bool(clean_init),clean_blend=bool(clean_blend),
                                   extra_vae_encodes=int(clean_init and not context_anchor),context_anchor=bool(context_anchor),background_fill='telea_radius_3' if clean_init or clean_blend else None)
+        if previous_masks is not None:
+            log["repair_canvas"] = dict(context_anchor=donor_mask is not None, donor=cfg.m5_repair_donor,
+                                        initialization="donors_in_previous_scene",
+                                        vae_encodes=1 + int(donor_mask is not None))
     ts = eng.set_timesteps(cfg.steps)
     T = len(ts)
     start = img2img_start(T, cfg.repair_strength)
     z0 = eng.to_latent(img)
     noise = eng.randn(seed + 31337, 1, H, H)
     anchors = [(z0, noise, 1 - _lat_mask(M, lh, lh, eng.device, eng.dtype)[None, None], T)]
-    start_latent=eng.to_latent(seed_image) if clean_init else z0
+    start_latent=eng.to_latent(seed_image) if clean_init or donor_mask is not None else z0
     if context_anchor and not (clean_init and clean_blend):
         raise ValueError('Context anchor requires a clean canvas in both factors')
     if foreground_override is not None and not context_anchor:
@@ -838,7 +874,9 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
         if protect_matched:
             miss *= M
         if miss.any() and until > start:
-            anchors.append((start_latent if context_anchor else eng.to_latent(prep.fg[0]), eng.randn(seed + 7919, 1, H, H),
+            source = start_latent if context_anchor or donor_mask is not None else eng.to_latent(prep.fg[0])
+            anchor_noise = noise if donor_mask is not None else eng.randn(seed + 7919, 1, H, H)
+            anchors.append((source, anchor_noise,
                             _lat_mask(miss, lh, lh, eng.device, eng.dtype)[None, None], until))
     energy_E = []
     with torch.no_grad(), _SceneRun(eng, ctx, cfg, use_id):
@@ -849,7 +887,7 @@ def repair_scene(eng: Engine, scene: Scene, prep: "Prepared", cfg: OCSDConfig, i
         soft *= M[..., None]  # preserve every pixel outside the permitted edit region exactly
     if log is not None:
         log.setdefault("repairs", []).append(dict(missing=len(missing), area=float(M.mean()), start=start))
-    composite_base=seed_image if clean_blend else img
+    composite_base=seed_image if clean_blend or donor_mask is not None else img
     if diagnose is not None and isolate_replacement:
         diagnose("decoded_candidate",out.round().clip(0,255).astype(np.uint8))
     return (composite_base.astype(np.float32) * (1 - soft) + out * soft).round().clip(0, 255).astype(np.uint8)
@@ -896,6 +934,24 @@ def prepare(eng: Engine, vis, scene: Scene, cfg: OCSDConfig, objs: Optional[List
     return Prepared(objs, fg, id_tokens, times)
 
 
+def _donor_proposal(scene, original, current, cfg, missing):
+    """Replace the missing slots as a group; keep donors from earlier accepted repairs at all other slots."""
+    assets = list(current.objs)
+    donors = []
+    for i in missing:
+        first = original.objs[i]
+        if cfg.m5_repair_donor == "alternate":
+            crop = first.alternate
+            assets[i] = replace(first, img=crop.img, mask=crop.mask, score=crop.score,
+                                candidate_index=crop.candidate_index)
+        else:
+            assets[i] = first
+        donors.append(dict(slot=i, rank=2 if cfg.m5_repair_donor == "alternate" else 1,
+                           candidate_index=assets[i].candidate_index, score=assets[i].score))
+    fg = compose_foreground(scene, assets, cfg) if missing else current.fg
+    return replace(current, objs=assets, fg=fg), donors
+
+
 def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, seed: int,
              eval_iou: float = 0.1, log: Optional[dict] = None) -> np.ndarray:
     """M4 + M5 với vòng kiểm tra hậu sinh M5(d): sinh lại (seed mới, lambda0 tăng) tối đa R lần.
@@ -905,6 +961,20 @@ def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, se
     t0 = time.time()
     tries = []
     dense = cfg.uses_dense_canvas(scene.n) and prep.fg is not None
+    donor_repair = scene.n >= 8 and cfg.m5_repair_donor != "legacy"
+    if donor_repair:
+        if not (cfg.use_blend and cfg.use_verify and cfg.repair and cfg.blend_mode in ("joint", "harmonized")
+                and vis is not None and prep.fg is not None):
+            raise ValueError("Dense donor repair requires M2 foregrounds, joint scene sampling and M5 verification")
+        if (cfg.K < 2 or prep.objs is None or len(prep.objs) != scene.n
+                or any(r is None or r.candidate_index is None or r.alternate is None for r in prep.objs)):
+            raise ValueError("Dense donor repair requires two ranked M2 crops for every scene slot")
+        best_prep = prep
+        previous_masks = prep.fg[1]
+        donor_log = log["donor_repair"] = dict(
+            mode=cfg.m5_repair_donor, m2_candidates=cfg.K * scene.n, extra_m2_samples=0,
+            max_attempts=cfg.R, max_steps_per_attempt=cfg.steps - img2img_start(cfg.steps, cfg.repair_strength),
+            repair_steps=0, attempts=[])
     if cfg.blend_mode in ("joint", "harmonized") and cfg.repair:
         best_img = build_scene(eng, scene, prep.objs, cfg, seed, prep.id_tokens, cfg.lambda0, prep.fg, log)
         if cfg.use_verify and vis is not None:
@@ -913,27 +983,51 @@ def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, se
             best_c = consistency(scene, dets, eval_iou)
             best_s = verify_score(best_c)
             tries.append(dict(score=best_s, opr=best_c["opr"], oce_c=best_c["oce_c"], kind="full"))
+            if donor_repair:
+                donor_log["initial_missing_ids"] = [i for i, (j, _) in enumerate(best_c["matched"]) if j < 0]
             for r in range(cfg.R):
                 if verify_pass(best_c):
                     break
-                img = repair_scene(eng, scene, prep, cfg, best_img, best_c, dets, seed + 100003 * (r + 1),
-                                   cfg.lambda0 * cfg.lambda0_boost ** (r + 1), log, protect_matched=dense)
+                proposal, repair_kwargs = prep, dict(protect_matched=dense)
+                repair_seed = seed + 100003 * (r + 1)
+                if donor_repair:
+                    missing = [i for i, (j, _) in enumerate(best_c["matched"]) if j < 0]
+                    proposal, donors = _donor_proposal(scene, prep, best_prep, cfg, missing)
+                    repair_kwargs = dict(protect_matched=True, previous_masks=previous_masks)
+                    audit = dict(seed=repair_seed, missing_ids=missing, donors=donors,
+                                 recovered_ids=[], lost_ids=[], accepted=False, steps=0)
+                    donor_log["attempts"].append(audit)
+                img = repair_scene(eng, scene, proposal, cfg, best_img, best_c, dets, repair_seed,
+                                   cfg.lambda0 * cfg.lambda0_boost ** (r + 1), log, **repair_kwargs)
                 if img is None:
+                    if donor_repair:
+                        audit["skip"] = "empty_edit_mask"
                     break
                 d2 = vis.gdino(img, classes, thr=cfg.verify_thr)
                 c = consistency(scene, d2, eval_iou)
                 s = verify_score(c)
                 attempt = dict(score=s, opr=c["opr"], oce_c=c["oce_c"], kind="repair")
                 accept = s > best_s
-                if dense:
+                if dense or donor_repair:
                     # Scene object indices survive re-detection; detection-list indices may be reordered.
                     lost = [i for i, ((prev, _), (cur, _)) in enumerate(zip(best_c["matched"], c["matched"]))
                             if prev >= 0 and cur < 0]
                     accept = accept and not lost
                     attempt.update(lost_object_indices=lost, accepted=accept)
+                if donor_repair:
+                    steps = cfg.steps - log["repairs"][-1]["start"]
+                    audit.update(recovered_ids=[i for i in missing if c["matched"][i][0] >= 0],
+                                 lost_ids=lost, accepted=accept, steps=steps,
+                                 donor_pixels=log["repair_regions"][-1].get("donor_pixels", {}))
+                    donor_log["repair_steps"] += steps
+                    if accept:
+                        best_prep = proposal
+                        previous_masks = [old | new for old, new in zip(previous_masks, proposal.fg[1])]
                 tries.append(attempt)
                 if accept:
                     best_img, best_s, best_c, dets = img, s, c, d2
+            if donor_repair:
+                donor_log["final_missing_ids"] = [i for i, (j, _) in enumerate(best_c["matched"]) if j < 0]
     else:
         lam = cfg.lambda0
         best_img, best_s = None, -1e9
