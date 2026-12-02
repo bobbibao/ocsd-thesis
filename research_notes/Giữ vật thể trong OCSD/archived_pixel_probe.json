@@ -1,0 +1,124 @@
+{
+  "model": "google/owlv2-base-patch16-ensemble",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "weights_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "device": "mps",
+  "torch_version": "2.15.0",
+  "transformers": "5.17.0",
+  "score_threshold": 0.3,
+  "matching_iou_threshold": 0.1,
+  "archive_sha256": {
+    "bgswap_qd_3_medium_003_s0_final.zip": "b4d79706d882d74828005d2a9fddc13b223b8e2f17db1edb8b91859d1f590b97",
+    "slide_images_m4_study_v1.zip": "999e60587b3429c361da462d1c449247b99ca61e32f079e2e2932fe3834f60b4"
+  },
+  "crop_probe": {
+    "sid": "qd_3_medium_003",
+    "seed": 0,
+    "raw_crops": [
+      {
+        "slot": 1,
+        "cls": "bus",
+        "candidate": 1,
+        "primary": true,
+        "m2_gdino": 0.6046,
+        "m2_total": 1.1598,
+        "owl_same_class_boxes": 4,
+        "owl_top_score": 0.76096
+      },
+      {
+        "slot": 1,
+        "cls": "bus",
+        "candidate": 2,
+        "primary": false,
+        "m2_gdino": 0.3655,
+        "m2_total": 0.8751,
+        "owl_same_class_boxes": 1,
+        "owl_top_score": 0.71093
+      },
+      {
+        "slot": 2,
+        "cls": "bench",
+        "candidate": 1,
+        "primary": false,
+        "m2_gdino": 0.8158,
+        "m2_total": 1.4885,
+        "owl_same_class_boxes": 1,
+        "owl_top_score": 0.82938
+      },
+      {
+        "slot": 2,
+        "cls": "bench",
+        "candidate": 2,
+        "primary": true,
+        "m2_gdino": 0.8461,
+        "m2_total": 1.5531,
+        "owl_same_class_boxes": 1,
+        "owl_top_score": 0.826
+      },
+      {
+        "slot": 3,
+        "cls": "bus",
+        "candidate": 1,
+        "primary": false,
+        "m2_gdino": 0.9012,
+        "m2_total": 1.9206,
+        "owl_same_class_boxes": 1,
+        "owl_top_score": 0.82852
+      },
+      {
+        "slot": 3,
+        "cls": "bus",
+        "candidate": 2,
+        "primary": true,
+        "m2_gdino": 0.9352,
+        "m2_total": 1.9464,
+        "owl_same_class_boxes": 1,
+        "owl_top_score": 0.85251
+      }
+    ],
+    "thumbnail_canvas_matched_slot_ids_1based": {
+      "all_primary": [
+        1,
+        2,
+        3
+      ],
+      "all_runner_up": [
+        1,
+        2,
+        3
+      ],
+      "only_slot_1_runner_up": [
+        1,
+        2,
+        3
+      ],
+      "only_slot_2_runner_up": [
+        1,
+        2,
+        3
+      ],
+      "only_slot_3_runner_up": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "dense_jpeg_probe": {
+    "jpegs_per_method": 9,
+    "resolution": 384,
+    "counts": {
+      "slots": 81,
+      "both": 46,
+      "only_ocsd": 5,
+      "only_collage": 9,
+      "neither": 21
+    },
+    "scene_macro": {
+      "ocsd": 0.6339506172839506,
+      "collage": 0.6839506172839507,
+      "best_whole_image": 0.7197530864197531,
+      "slot_union": 0.7419753086419754
+    }
+  }
+}

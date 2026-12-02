@@ -1,0 +1,43 @@
+{
+  "source_archive_sha256": "68424ca0ba35a89d2e370c1f898888ca2b2144a5ea1debfdf2f8c7a8300413f6",
+  "source_csv_sha256": "50b12aa27d98e19461398ece1d7e87501e5884ba78244ee061f4bd737043b66d",
+  "scenes": 18,
+  "seeds": [
+    0,
+    1
+  ],
+  "outputs_per_arm": 36,
+  "aggregation": "Mean OPR over scene-seed rows; balanced two seeds per scene.",
+  "metric": "OPR (Object Preservation Rate)",
+  "macro_opr": {
+    "ocsd_final": 0.6246913580246913,
+    "collage": 0.6857253086419753,
+    "gligen": 0.5520833333333334,
+    "controlnet": 0.3915895061728395
+  },
+  "ocsd_final_counts": {
+    "targets": 324,
+    "matched": 201,
+    "unmatched": 123,
+    "forced_by_class_count": 107,
+    "unmatched_above_count_deficit": 16,
+    "internal_gt80_outputs": 8,
+    "both_gt80_outputs": 3
+  },
+  "fixed_external_detection_counts_ceiling": 0.6719907407407407,
+  "selected_gdino_macro_opr": 0.7271604938271605,
+  "evaluator_owl_macro_opr": 0.6246913580246913,
+  "strict_gt80_external_outputs": 5,
+  "oracle_whole_image_four_existing_arms": 0.758179012345679,
+  "perfect_rescue_up_to_one_slot_per_output": 0.726929012345679,
+  "perfect_rescue_up_to_two_slots_per_output": 0.822608024691358,
+  "internal_routing_marginal_bounds": {
+    "max_simultaneous_miss_mass": 0.25123456790123455,
+    "min_external_only_miss_mass": 0.12407407407407411,
+    "min_recovery_of_max_routed_mass_for_80": 0.6977886977886981
+  },
+  "break_even_recovery_of_old_miss_mass": {
+    "no_lost_matches": 0.4671052631578949,
+    "5pct_of_matched_mass_lost": 0.5503289473684212
+  }
+}

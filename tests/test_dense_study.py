@@ -22,6 +22,35 @@ from ocsd.method import generate, prepare
 
 
 class DenseStudyTests(unittest.TestCase):
+    def test_fixed_donor_predeclared_and_not_selected_from_scores(self):
+        def score(folder, paths, configs):
+            protocol = json.loads((folder.parent / "protocol.json").read_text())
+            self.assertEqual(protocol["candidate"], study.ALTERNATE)
+            self.assertEqual(folder.name, "dev")
+            self.assertEqual(configs[study.PRIMARY].replace(m5_repair_donor="alternate").to_dict(),
+                             configs[study.ALTERNATE].to_dict())
+            # A better ablation cannot become the candidate.
+            matched = {study.REF: [0, 1, 2, 3], study.PRIMARY: list(range(8)),
+                       study.ALTERNATE: [0, 1, 2, 4, 5, 6]}
+            return pd.DataFrame([
+                dict(method=a, sid=s.name, seed=k, n_obj=8, opr=len(slots)/8,
+                     matched_slots=json.dumps(slots), ra=.5, miou=.5, count_acc=0.)
+                for a, slots in matched.items() for s in paths for k in study.SEEDS])
+
+        with TemporaryDirectory() as dest, patch.object(study, "generate_and_score", side_effect=score) as gen, \
+             patch.dict(study.MODEL_REVISIONS, clear=True):
+            path = study.run(dest, "all", fixed=True)
+            lock = json.loads(path.read_text())
+            self.assertFalse(lock["gate"]["passed"])
+            self.assertEqual(lock["chosen"], study.ALTERNATE)
+            ref_effect = lock["paired_slot_effects"][study.REF]
+            self.assertEqual(ref_effect["gained_opr_mass"], 3/8)
+            self.assertEqual(ref_effect["lost_opr_mass"], 1/8)
+            self.assertEqual(ref_effect["scene_bootstrap_ci95"], [.25, .25])
+            self.assertEqual(lock["paired_slot_effects"][study.PRIMARY]["delta"], -.25)
+            self.assertEqual(path, study.run(dest, "all", fixed=True))
+            gen.assert_called_once()
+
     def test_complete_pairs_and_ranking(self):
         p, ref = study.references()
         rows = ref[ref.method == "collage"].assign(method=study.FINAL)

@@ -110,7 +110,8 @@ def _eval_one(m, sid, s, sdir, p, split, vis, det_fn, det_thr, iou_thr, out_root
                count_bin=scene.meta["count_bin"], complexity=scene.meta["complexity"],
                opr=c["opr"], oce=c["oce"], oce_c=c["oce_c"], count_acc=c["count_acc"], miou=c["miou"],
                ra=c["ra"], ra_cond=c["ra_cond"], miou_matched=c["miou_matched"], n_gen=c["n_gen"],
-               n_preserved=c["n_preserved"], missing="|".join(c["missing"]))
+               n_preserved=c["n_preserved"], missing="|".join(c["missing"]),
+               matched_slots=json.dumps([i for i, (j, _) in enumerate(c["matched"]) if j >= 0]))
     from .matching import joint_layout_success
     row['joint_layout_success'] = joint_layout_success(c)
     row['min_instance_iou'] = min((iou if j >= 0 else 0.0 for j,iou in c['matched']), default=0.)
