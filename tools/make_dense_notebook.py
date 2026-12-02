@@ -1,6 +1,5 @@
-"""Pack the local SD 1.5 study into a single uploadable Colab notebook."""
+"""Build the SD 1.5 Colab launcher and its separately downloadable study files."""
 import argparse
-import base64
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
@@ -35,6 +34,10 @@ with ZipFile(payload, "w", compression=ZIP_DEFLATED) as archive:
         archive.writestr(ZipInfo(path.relative_to(ROOT).as_posix()), path.read_bytes(), compress_type=ZIP_DEFLATED)
 packed = payload.getvalue()
 code_id = sha256(packed).hexdigest()
+bundle_path = Path("assets/dense_sd15_v1/colab") / f"{code_id}.zip"
+(ROOT / bundle_path).parent.mkdir(parents=True, exist_ok=True)
+(ROOT / bundle_path).write_bytes(packed)
+bundle_url = f"https://raw.githubusercontent.com/bobbibao/ocsd-thesis/main/{bundle_path.as_posix()}"
 intro = """# OCSD trên cảnh có từ 8 vật thể
 
 **Mục tiêu là OPR trên 80% ở nhóm 8+ vật thể.** OCSD đã đo được 62,47% trên 18 cảnh của biểu đồ. Bản sửa M4 và M5 giữ SD 1.5 + ControlNet, hai nhánh và năm module. OPR của bản sửa cần đo bằng ảnh mới.
@@ -63,14 +66,17 @@ if STAGE != "check":
 os.environ["HF_HOME"] = "/content/hf_cache"
 '''
 bundle = f'''#@title Nạp mã OCSD và các cảnh phát triển
-import base64
 import hashlib
 import io
 import zipfile
+from urllib.request import urlopen
 
 code_id = "{code_id}"
-data = base64.b64decode("{base64.b64encode(packed).decode('ascii')}")
-assert hashlib.sha256(data).hexdigest() == code_id
+bundle_url = "{bundle_url}"
+with urlopen(bundle_url, timeout=60) as response:
+    data = response.read()
+if hashlib.sha256(data).hexdigest() != code_id:
+    raise ValueError("Gói tải về không khớp bản đã khóa. Hãy chạy lại ô này để tải lại.")
 project = Path("/content") / ("ocsd_dense_" + code_id[:12])
 with zipfile.ZipFile(io.BytesIO(data)) as archive:
     archive.extractall(project)
