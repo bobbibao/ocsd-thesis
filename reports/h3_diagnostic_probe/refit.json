@@ -1,0 +1,358 @@
+{
+  "source_sha256": "85fbea14a90da953731ffa9f04625fc97ed1f5675c8e99848e49bbda7f3fa8e9",
+  "weights_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "device": "mps",
+  "cases": [
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "seed": 0,
+      "eligible": [
+        4,
+        6
+      ],
+      "archived_matched": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "opr": 0.625,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "opr": 0.625,
+          "changed_pixels": 3323
+        },
+        "alternate": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "opr": 0.625,
+          "changed_pixels": 2962
+        }
+      }
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "seed": 1,
+      "eligible": [
+        4,
+        6
+      ],
+      "archived_matched": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "opr": 0.75,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "opr": 0.75,
+          "changed_pixels": 3343
+        },
+        "alternate": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "opr": 0.75,
+          "changed_pixels": 2978
+        }
+      }
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "seed": 0,
+      "eligible": [],
+      "archived_matched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        },
+        "alternate": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        }
+      }
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "seed": 1,
+      "eligible": [],
+      "archived_matched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        },
+        "alternate": {
+          "matched": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 1.0,
+          "changed_pixels": 0
+        }
+      }
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "seed": 0,
+      "eligible": [],
+      "archived_matched": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "opr": 0.7,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "opr": 0.7,
+          "changed_pixels": 0
+        },
+        "alternate": {
+          "matched": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "opr": 0.7,
+          "changed_pixels": 0
+        }
+      }
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "seed": 1,
+      "eligible": [
+        9
+      ],
+      "archived_matched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "metrics": {
+        "original": {
+          "matched": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 0.8,
+          "changed_pixels": 0
+        },
+        "primary": {
+          "matched": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 0.8,
+          "changed_pixels": 791
+        },
+        "alternate": {
+          "matched": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "opr": 0.8,
+          "changed_pixels": 807
+        }
+      }
+    }
+  ],
+  "scene_seed_macro": {
+    "original": 0.8125,
+    "primary": 0.8125,
+    "alternate": 0.8125
+  }
+}

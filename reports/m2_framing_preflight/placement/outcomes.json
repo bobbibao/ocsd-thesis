@@ -1,0 +1,140 @@
+[
+  {
+    "sid": "h3_qd_8p_complex_001",
+    "slots": [
+      4,
+      6
+    ],
+    "n": 8,
+    "masked_crops": [
+      {
+        "slot": 4,
+        "arm": "old",
+        "matched": true,
+        "iou": 0.8167439003026818,
+        "mask_fraction": 0.07353591918945312
+      },
+      {
+        "slot": 6,
+        "arm": "old",
+        "matched": true,
+        "iou": 0.8357628473167156,
+        "mask_fraction": 0.3400154113769531
+      },
+      {
+        "slot": 4,
+        "arm": "framed",
+        "matched": true,
+        "iou": 0.8571481000178394,
+        "mask_fraction": 0.043304443359375
+      },
+      {
+        "slot": 6,
+        "arm": "framed",
+        "matched": true,
+        "iou": 0.7906832420238618,
+        "mask_fraction": 0.15211868286132812
+      }
+    ],
+    "matched_slots": {
+      "backdrop": [
+        2,
+        3
+      ],
+      "old": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "framed": [
+        2,
+        3,
+        6
+      ]
+    }
+  },
+  {
+    "sid": "h3_qd_8p_medium_001",
+    "slots": [
+      9
+    ],
+    "n": 10,
+    "masked_crops": [
+      {
+        "slot": 9,
+        "arm": "old",
+        "matched": true,
+        "iou": 0.6507139768966991,
+        "mask_fraction": 0.046382904052734375
+      },
+      {
+        "slot": 9,
+        "arm": "framed",
+        "matched": true,
+        "iou": 0.8445330544968851,
+        "mask_fraction": 0.035366058349609375
+      }
+    ],
+    "matched_slots": {
+      "backdrop": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "old": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "framed": [
+        0,
+        3,
+        6,
+        9
+      ]
+    }
+  },
+  {
+    "sid": "h3_qd_8p_medium_000",
+    "slots": [
+      6
+    ],
+    "n": 9,
+    "masked_crops": [
+      {
+        "slot": 6,
+        "arm": "old",
+        "matched": true,
+        "iou": 0.9576347934536056,
+        "mask_fraction": 0.3200531005859375
+      },
+      {
+        "slot": 6,
+        "arm": "framed",
+        "matched": true,
+        "iou": 0.6641781490775616,
+        "mask_fraction": 0.13626480102539062
+      }
+    ],
+    "matched_slots": {
+      "backdrop": [
+        4,
+        6,
+        8
+      ],
+      "old": [
+        4,
+        6,
+        8
+      ],
+      "framed": [
+        4,
+        6,
+        8
+      ]
+    }
+  }
+]

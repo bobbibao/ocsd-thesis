@@ -1,0 +1,220 @@
+{
+  "analysis": "post-hoc H3 replay",
+  "contract": "a4b64a6a4314d1d46d1e2fc9b274f2504bd176903158ee4a2135315264d40817",
+  "tie_break": "ocsd_primary_donor",
+  "means": {
+    "opr": 0.8013888888888889,
+    "miou": 0.5963139500579295,
+    "ra": 0.6515272786520538,
+    "count_acc": 0.0
+  },
+  "raw_matched": 84,
+  "raw_requested": 104,
+  "selected_counts": {
+    "ocsd_primary_donor": 6,
+    "ocsd_alternate_donor": 6
+  },
+  "opr_ci95": [
+    0.7076388888888889,
+    0.8944444444444445
+  ],
+  "delta_vs_alternate": 0.006250000000000015,
+  "delta_ci95": [
+    -0.03125,
+    0.050000000000000044
+  ],
+  "rows": [
+    {
+      "sid": "h3_qd_8p_complex_000",
+      "seed": 0,
+      "n_obj": 8,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.3714505078271932,
+        "ocsd_alternate_donor": 1.3496279205246837
+      },
+      "image_sha256": "c9bed64b28352af1a14d7622f165fcf522789718b988e4c1807f06e9e3670a32",
+      "opr": 0.75,
+      "miou": 0.5022385819219102,
+      "ra": 0.5555555555555556,
+      "count_acc": 0.0,
+      "n_preserved": 6
+    },
+    {
+      "sid": "h3_qd_8p_complex_000",
+      "seed": 1,
+      "n_obj": 8,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.1851608434563778,
+        "ocsd_alternate_donor": 1.4719706492342282
+      },
+      "image_sha256": "2112feed27c600354c4bc3968bf12cafdb17215b598b1a1096f38511024c8e38",
+      "opr": 0.875,
+      "miou": 0.5643781184113379,
+      "ra": 0.7555555555555555,
+      "count_acc": 0.0,
+      "n_preserved": 7
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "seed": 0,
+      "n_obj": 8,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 0.82068923048373,
+        "ocsd_alternate_donor": 0.8183340587453765
+      },
+      "image_sha256": "35bf2b580c70502d235bb27063563c7a3f6c1e663b6acfde3781a7dc4ed2d146",
+      "opr": 0.75,
+      "miou": 0.549230690950744,
+      "ra": 0.5185185185185185,
+      "count_acc": 0.0,
+      "n_preserved": 6
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "seed": 1,
+      "n_obj": 8,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.2981745234785642,
+        "ocsd_alternate_donor": 0.86020631951718
+      },
+      "image_sha256": "429da8997a971b51ca6732141e9e46bbdd72214b24c313d63f291d3719f5a60e",
+      "opr": 0.5,
+      "miou": 0.40411593630122455,
+      "ra": 0.2222222222222222,
+      "count_acc": 0.0,
+      "n_preserved": 4
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "seed": 0,
+      "n_obj": 9,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.6304702729505411,
+        "ocsd_alternate_donor": 1.6303590026344366
+      },
+      "image_sha256": "b67cdb715ab8d265ef13150693b76c94c024dbdf269b294da83a615fe2a3dc63",
+      "opr": 1.0,
+      "miou": 0.8286436271546855,
+      "ra": 1.0,
+      "count_acc": 0.0,
+      "n_preserved": 9
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "seed": 1,
+      "n_obj": 9,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.6515655597610646,
+        "ocsd_alternate_donor": 1.65113139181438
+      },
+      "image_sha256": "435a2b0457dc1b393647bcc120c9805fa8070dafdfe6d498eb200d0766bd3daf",
+      "opr": 1.0,
+      "miou": 0.8577261064960766,
+      "ra": 1.0,
+      "count_acc": 0.0,
+      "n_preserved": 9
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "seed": 0,
+      "n_obj": 10,
+      "selected": "ocsd_primary_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.5660403072473934,
+        "ocsd_alternate_donor": 1.4082534212974211
+      },
+      "image_sha256": "830ded7c507de9ab1f5fe1142a9f173366f6e9d91ed4a1e1fdb9f02ff5d7cef4",
+      "opr": 0.9,
+      "miou": 0.6041651863998742,
+      "ra": 0.8089887640449438,
+      "count_acc": 0.0,
+      "n_preserved": 9
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "seed": 1,
+      "n_obj": 10,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.3082403154329656,
+        "ocsd_alternate_donor": 1.332637568660524
+      },
+      "image_sha256": "960cf7ef71bf25083d1740d0f1bc2b1524124a3b16c62a67f50b0294df3876ff",
+      "opr": 0.8,
+      "miou": 0.4829358031208093,
+      "ra": 0.6292134831460674,
+      "count_acc": 0.0,
+      "n_preserved": 8
+    },
+    {
+      "sid": "h3_qd_8p_simple_000",
+      "seed": 0,
+      "n_obj": 9,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.5374035765428196,
+        "ocsd_alternate_donor": 1.5374631184398493
+      },
+      "image_sha256": "9e2daea8631f2c209d746656ae2ffcd4c71a2d1fa5930c365411fe1b798f36c2",
+      "opr": 0.7777777777777778,
+      "miou": 0.5879810793758266,
+      "ra": 0.5967741935483871,
+      "count_acc": 0.0,
+      "n_preserved": 7
+    },
+    {
+      "sid": "h3_qd_8p_simple_000",
+      "seed": 1,
+      "n_obj": 9,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.640660933239918,
+        "ocsd_alternate_donor": 1.640663907421715
+      },
+      "image_sha256": "24c05baf3b5c197458762ee83d09128d953ccf87a18c5f767f9a062540816c7f",
+      "opr": 0.8888888888888888,
+      "miou": 0.7150556823770494,
+      "ra": 0.7903225806451613,
+      "count_acc": 0.0,
+      "n_preserved": 8
+    },
+    {
+      "sid": "h3_qd_8p_simple_001",
+      "seed": 0,
+      "n_obj": 8,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.4151355638441132,
+        "ocsd_alternate_donor": 1.6432304012756598
+      },
+      "image_sha256": "6833fa4c3a0fb126926e284ac9b62c710d4d8255aa635930f0c69f4551fce88e",
+      "opr": 0.75,
+      "miou": 0.6041114424141656,
+      "ra": 0.5686274509803921,
+      "count_acc": 0.0,
+      "n_preserved": 6
+    },
+    {
+      "sid": "h3_qd_8p_simple_001",
+      "seed": 1,
+      "n_obj": 8,
+      "selected": "ocsd_alternate_donor",
+      "internal_scores": {
+        "ocsd_primary_donor": 1.356844461903757,
+        "ocsd_alternate_donor": 1.3571561720726322
+      },
+      "image_sha256": "596683e1f764078677d2f89e839337daf47c76f75530001ad86cab91128b2ac1",
+      "opr": 0.625,
+      "miou": 0.45518514577145053,
+      "ra": 0.37254901960784315,
+      "count_acc": 0.0,
+      "n_preserved": 5
+    }
+  ]
+}

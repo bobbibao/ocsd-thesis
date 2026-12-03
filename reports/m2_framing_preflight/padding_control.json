@@ -1,0 +1,38 @@
+[
+  {
+    "sid": "h3_qd_8p_complex_001",
+    "slot": 4,
+    "cls": "tree",
+    "matched": true,
+    "clearance": 0.20719271898269653,
+    "passes": true,
+    "iou": 0.8665712177728867
+  },
+  {
+    "sid": "h3_qd_8p_complex_001",
+    "slot": 6,
+    "cls": "tree",
+    "matched": true,
+    "clearance": 0.13214850425720215,
+    "passes": true,
+    "iou": 0.5768302748894585
+  },
+  {
+    "sid": "h3_qd_8p_medium_001",
+    "slot": 9,
+    "cls": "chair",
+    "matched": true,
+    "clearance": 0.17800763249397278,
+    "passes": true,
+    "iou": 0.6486899773155896
+  },
+  {
+    "sid": "h3_qd_8p_medium_000",
+    "slot": 6,
+    "cls": "bird",
+    "matched": true,
+    "clearance": 0.20126253366470337,
+    "passes": true,
+    "iou": 0.9610980963864273
+  }
+]

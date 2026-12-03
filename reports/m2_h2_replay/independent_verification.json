@@ -1,0 +1,1311 @@
+{
+  "scope": "H2 retrospective pixel replay",
+  "device": "mps",
+  "evidence_sha256": "90bb90a0f2d52721a81a92faf12f6a66cd161be54bb43ee5ce42b2954528e3f7",
+  "total_requested": 104,
+  "model_revisions": {
+    "IDEA-Research/grounding-dino-base": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+    "google/owlv2-base-patch16-ensemble": "cfd3195ba4ea9592eec887ded089f4c08eff231d"
+  },
+  "source_gdino_discrepancies": [],
+  "decisions": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.3638755335717772
+      },
+      "archived_source_slots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.364143469762231
+        },
+        "accepted": true
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5438719463447519
+        },
+        "accepted": true
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.4675396413578194
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.4675396413578194
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.4675396413578194
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.087248494828025
+      },
+      "archived_source_slots": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.0849742166010148
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.085962094847081
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.1257536512252386
+      },
+      "archived_source_slots": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.1258009049728226
+        },
+        "accepted": true
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.1240434168579319
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "score": 1.648158958734365
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.648158958734365
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.648158958734365
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "score": 1.6198126350339463
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.6198126350339463
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.6198126350339463
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.406089249512944
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.4061142282068864
+        },
+        "accepted": true
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.4062015626604445
+        },
+        "accepted": true
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.5912872856341727
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5912872856341727
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5912872856341727
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.5431730353429198
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5431730353429198
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5431730353429198
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "score": 1.5912745598916038
+      },
+      "archived_source_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5912745598916038
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "score": 1.5912745598916038
+        },
+        "accepted": false
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "measured_source": {
+        "slots": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "score": 1.1428766745168657
+      },
+      "archived_source_slots": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 0.8247087580427581
+        },
+        "accepted": false
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.3489168109789464
+        },
+        "accepted": true
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "measured_source": {
+        "slots": [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        "score": 0.8807130012814663
+      },
+      "archived_source_slots": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "source_slots_reproduced": true,
+      "old": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.380562016714378
+        },
+        "accepted": true
+      },
+      "framed": {
+        "proposal": {
+          "slots": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "score": 1.383318814272124
+        },
+        "accepted": true
+      }
+    }
+  ],
+  "metrics": {
+    "original": {
+      "opr": 0.693287037037037,
+      "raw": 72,
+      "gained": 0,
+      "lost": 0
+    },
+    "old": {
+      "opr": 0.7025462962962963,
+      "raw": 73,
+      "gained": 1,
+      "lost": 0
+    },
+    "framed": {
+      "opr": 0.7326388888888888,
+      "raw": 76,
+      "gained": 4,
+      "lost": 0
+    },
+    "old_proposal": {
+      "opr": 0.7025462962962963,
+      "raw": 73,
+      "gained": 1,
+      "lost": 0
+    },
+    "framed_proposal": {
+      "opr": 0.7418981481481481,
+      "raw": 77,
+      "gained": 5,
+      "lost": 0
+    }
+  },
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "original": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old_proposal": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "n": 9,
+      "original": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "old_proposal": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "framed": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "n": 9,
+      "original": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "old_proposal": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "old": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "framed_proposal": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "framed": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "original": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "old_proposal": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "old": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "framed": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "n": 8,
+      "original": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "old_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "framed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "original": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "old_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "framed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "n": 9,
+      "original": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old_proposal": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "original": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old_proposal": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "framed": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "original": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "old_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "framed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "n": 9,
+      "original": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "old_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "framed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "n": 8,
+      "original": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "old_proposal": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "old": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "framed": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "original": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "old_proposal": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "old": [
+        0,
+        5,
+        6,
+        7
+      ],
+      "framed_proposal": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "framed": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

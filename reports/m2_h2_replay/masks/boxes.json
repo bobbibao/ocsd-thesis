@@ -1,0 +1,316 @@
+{
+  "checkpoint": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+  "device": "mps fp32",
+  "generation_sha256": "daf20fb5e5446716d1dcc10d891518f933c95862fee7bf89d39a91c511dfa8d8",
+  "boxes_sha256": null,
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 0,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h2_qd_8p_complex_000_0_old_1",
+      "image_sha256": "3e0b9b736af02f6c747455692ae90706945092c06b30fb7ae7d2fa035dd24648",
+      "frame": {
+        "x0": 192,
+        "y0": 116,
+        "side": 109,
+        "size": 512
+      },
+      "box": [
+        0.008209228515625,
+        0.09088134765625,
+        512.0030517578125,
+        511.9327392578125
+      ],
+      "confidence": 0.42601272463798523,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 0,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h2_qd_8p_complex_000_0_framed_1",
+      "image_sha256": "923c79ff62b8d5bbb1711a854c66be9f67fb4d8c7c89284a0235437d52fb51a4",
+      "frame": {
+        "x0": 171,
+        "y0": 96,
+        "side": 150,
+        "size": 512
+      },
+      "box": [
+        0.07061767578125,
+        0.22467041015625,
+        512.0345458984375,
+        422.02166748046875
+      ],
+      "confidence": 0.578478991985321,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "cls": "cat",
+      "arm": "old",
+      "stem": "h2_qd_8p_complex_001_1_old_1",
+      "image_sha256": "53183011b224bc44226852c37707cf06e905c572ba0de1a3c18ab584984341be",
+      "frame": {
+        "x0": 101,
+        "y0": 290,
+        "side": 157,
+        "size": 512
+      },
+      "box": [
+        92.519287109375,
+        166.59317016601562,
+        453.66656494140625,
+        400.6333923339844
+      ],
+      "confidence": 0.7847247123718262,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "cls": "cat",
+      "arm": "framed",
+      "stem": "h2_qd_8p_complex_001_1_framed_1",
+      "image_sha256": "76c1d459f98c88385713871a8a4a9c78680739cbd48a23224e6829470f6dab65",
+      "frame": {
+        "x0": 72,
+        "y0": 261,
+        "side": 216,
+        "size": 512
+      },
+      "box": [
+        137.0133056640625,
+        176.28855895996094,
+        388.93328857421875,
+        375.1170654296875
+      ],
+      "confidence": 0.8716973066329956,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "cls": "cat",
+      "arm": "old",
+      "stem": "h2_qd_8p_complex_001_3_old_1",
+      "image_sha256": "35eabf61c3c179e3ca0c4efd1a5e54dbed3bf23ab41a9a82fdd0fd2d76eeede7",
+      "frame": {
+        "x0": 162,
+        "y0": 162,
+        "side": 104,
+        "size": 512
+      },
+      "box": [
+        3.4210662841796875,
+        128.94149780273438,
+        510.342041015625,
+        453.2065124511719
+      ],
+      "confidence": 0.5853073000907898,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "cls": "cat",
+      "arm": "framed",
+      "stem": "h2_qd_8p_complex_001_3_framed_1",
+      "image_sha256": "9186d60a02459c952ad0be5ceb64a8fc133e1063676f5bfc2a735161ee1b7ce0",
+      "frame": {
+        "x0": 142,
+        "y0": 142,
+        "side": 143,
+        "size": 512
+      },
+      "box": [
+        63.65577697753906,
+        157.74954223632812,
+        512.4710083007812,
+        435.9516906738281
+      ],
+      "confidence": 0.4906531274318695,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h2_qd_8p_medium_001_3_old_1",
+      "image_sha256": "447b94950a48e21b4d7761c11e8127e1900006a31f9d8652c48b33adfeaa24fd",
+      "frame": {
+        "x0": 256,
+        "y0": 256,
+        "side": 155,
+        "size": 512
+      },
+      "box": [
+        96.39120483398438,
+        52.37727355957031,
+        413.01519775390625,
+        455.44696044921875
+      ],
+      "confidence": 0.4425596296787262,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h2_qd_8p_medium_001_3_framed_1",
+      "image_sha256": "8f343ff553f3c34cb26c3fa1ff28186966bb62220c111ea9f20a40e65607344b",
+      "frame": {
+        "x0": 227,
+        "y0": 228,
+        "side": 212,
+        "size": 512
+      },
+      "box": [
+        139.37417602539062,
+        98.64810180664062,
+        374.5840759277344,
+        401.3673095703125
+      ],
+      "confidence": 0.8487100601196289,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 1,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h2_qd_8p_simple_001_1_old_1",
+      "image_sha256": "e10c410f28c486c9396a375ac39430d2c39d079b3d8fdcd7231462b198f8945e",
+      "frame": {
+        "x0": 115,
+        "y0": 164,
+        "side": 108,
+        "size": 512
+      },
+      "box": [
+        0.0875701904296875,
+        -0.778533935546875,
+        511.95086669921875,
+        406.004638671875
+      ],
+      "confidence": 0.37554293870925903,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 1,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h2_qd_8p_simple_001_1_framed_1",
+      "image_sha256": "a46211c30e837665c40c56133fbb30d4209b1d7d508f6911e5f872a8e38a8cee",
+      "frame": {
+        "x0": 95,
+        "y0": 144,
+        "side": 148,
+        "size": 512
+      },
+      "box": [
+        0.1018829345703125,
+        -0.5628662109375,
+        511.80987548828125,
+        396.6388244628906
+      ],
+      "confidence": 0.8622353076934814,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h2_qd_8p_simple_001_2_old_1",
+      "image_sha256": "2d74fae76819656788cb2b442657c30bec0cba827607b05314bc5997b70fe367",
+      "frame": {
+        "x0": 309,
+        "y0": 166,
+        "side": 126,
+        "size": 512
+      },
+      "box": [
+        0.3537139892578125,
+        -0.1954498291015625,
+        511.14813232421875,
+        511.644775390625
+      ],
+      "confidence": 0.5114054679870605,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h2_qd_8p_simple_001_2_framed_1",
+      "image_sha256": "4912b27529ba9f12be161c2aebdd95b220c5ea37225e103d4f02015f36b691f3",
+      "frame": {
+        "x0": 286,
+        "y0": 142,
+        "side": 173,
+        "size": 512
+      },
+      "box": [
+        103.73866271972656,
+        108.1493148803711,
+        397.24774169921875,
+        270.504638671875
+      ],
+      "confidence": 0.3889016807079315,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 4,
+      "cls": "dog",
+      "arm": "old",
+      "stem": "h2_qd_8p_simple_001_4_old_1",
+      "image_sha256": "0408321b401d2cf901f9fe8f5b162ae45251c23fb9ad3c9bac1c677fb8de01cb",
+      "frame": {
+        "x0": 24,
+        "y0": 237,
+        "side": 118,
+        "size": 512
+      },
+      "box": [
+        64.6009521484375,
+        93.90880584716797,
+        235.03704833984375,
+        244.98388671875
+      ],
+      "confidence": 0.42030656337738037,
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 4,
+      "cls": "dog",
+      "arm": "framed",
+      "stem": "h2_qd_8p_simple_001_4_framed_1",
+      "image_sha256": "2df544c57fde7a2fa5088ade0d5c24f19df970e2875844cab8327132f25594da",
+      "frame": {
+        "x0": 2,
+        "y0": 215,
+        "side": 162,
+        "size": 512
+      },
+      "box": [
+        108.34097290039062,
+        133.33099365234375,
+        395.28424072265625,
+        375.3943176269531
+      ],
+      "confidence": 0.5861754417419434,
+      "fallback_box": false
+    }
+  ]
+}

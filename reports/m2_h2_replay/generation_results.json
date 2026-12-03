@@ -1,0 +1,243 @@
+{
+  "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 0,
+      "cls": "tree",
+      "arm": "old",
+      "filename": "h2_qd_8p_complex_000_0_old_1.png",
+      "sha256": "3e0b9b736af02f6c747455692ae90706945092c06b30fb7ae7d2fa035dd24648",
+      "seed": 1,
+      "prompt": "a photo of a leafy tree, simple white background, high quality",
+      "crop_info": {
+        "x0": 192,
+        "y0": 116,
+        "side": 109,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 0,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_0_framed_1.png",
+      "sha256": "923c79ff62b8d5bbb1711a854c66be9f67fb4d8c7c89284a0235437d52fb51a4",
+      "seed": 1,
+      "prompt": "a photo of a leafy tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 171,
+        "y0": 96,
+        "side": 150,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "cls": "cat",
+      "arm": "old",
+      "filename": "h2_qd_8p_complex_001_1_old_1.png",
+      "sha256": "53183011b224bc44226852c37707cf06e905c572ba0de1a3c18ab584984341be",
+      "seed": 18,
+      "prompt": "a photo of a brown cat, simple white background, high quality",
+      "crop_info": {
+        "x0": 101,
+        "y0": 290,
+        "side": 157,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_1_framed_1.png",
+      "sha256": "76c1d459f98c88385713871a8a4a9c78680739cbd48a23224e6829470f6dab65",
+      "seed": 18,
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 72,
+        "y0": 261,
+        "side": 216,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "cls": "cat",
+      "arm": "old",
+      "filename": "h2_qd_8p_complex_001_3_old_1.png",
+      "sha256": "35eabf61c3c179e3ca0c4efd1a5e54dbed3bf23ab41a9a82fdd0fd2d76eeede7",
+      "seed": 52,
+      "prompt": "a photo of a brown cat, simple white background, high quality",
+      "crop_info": {
+        "x0": 162,
+        "y0": 162,
+        "side": 104,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_3_framed_1.png",
+      "sha256": "9186d60a02459c952ad0be5ceb64a8fc133e1063676f5bfc2a735161ee1b7ce0",
+      "seed": 52,
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 142,
+        "y0": 142,
+        "side": 143,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "cls": "tree",
+      "arm": "old",
+      "filename": "h2_qd_8p_medium_001_3_old_1.png",
+      "sha256": "447b94950a48e21b4d7761c11e8127e1900006a31f9d8652c48b33adfeaa24fd",
+      "seed": 52,
+      "prompt": "a photo of a small tree, simple white background, high quality",
+      "crop_info": {
+        "x0": 256,
+        "y0": 256,
+        "side": 155,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_3_framed_1.png",
+      "sha256": "8f343ff553f3c34cb26c3fa1ff28186966bb62220c111ea9f20a40e65607344b",
+      "seed": 52,
+      "prompt": "a photo of a small tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 227,
+        "y0": 228,
+        "side": 212,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 1,
+      "cls": "tree",
+      "arm": "old",
+      "filename": "h2_qd_8p_simple_001_1_old_1.png",
+      "sha256": "e10c410f28c486c9396a375ac39430d2c39d079b3d8fdcd7231462b198f8945e",
+      "seed": 18,
+      "prompt": "a photo of a leafy tree, simple white background, high quality",
+      "crop_info": {
+        "x0": 115,
+        "y0": 164,
+        "side": 108,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 1,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_1_framed_1.png",
+      "sha256": "a46211c30e837665c40c56133fbb30d4209b1d7d508f6911e5f872a8e38a8cee",
+      "seed": 18,
+      "prompt": "a photo of a leafy tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 95,
+        "y0": 144,
+        "side": 148,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "cls": "tree",
+      "arm": "old",
+      "filename": "h2_qd_8p_simple_001_2_old_1.png",
+      "sha256": "2d74fae76819656788cb2b442657c30bec0cba827607b05314bc5997b70fe367",
+      "seed": 35,
+      "prompt": "a photo of a leafy tree, simple white background, high quality",
+      "crop_info": {
+        "x0": 309,
+        "y0": 166,
+        "side": 126,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_2_framed_1.png",
+      "sha256": "4912b27529ba9f12be161c2aebdd95b220c5ea37225e103d4f02015f36b691f3",
+      "seed": 35,
+      "prompt": "a photo of a leafy tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 286,
+        "y0": 142,
+        "side": 173,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 4,
+      "cls": "dog",
+      "arm": "old",
+      "filename": "h2_qd_8p_simple_001_4_old_1.png",
+      "sha256": "0408321b401d2cf901f9fe8f5b162ae45251c23fb9ad3c9bac1c677fb8de01cb",
+      "seed": 69,
+      "prompt": "a photo of a white dog, simple white background, high quality",
+      "crop_info": {
+        "x0": 24,
+        "y0": 237,
+        "side": 118,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 4,
+      "cls": "dog",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_4_framed_1.png",
+      "sha256": "2df544c57fde7a2fa5088ade0d5c24f19df970e2875844cab8327132f25594da",
+      "seed": 69,
+      "prompt": "a photo of a white dog, simple white background, high quality, one complete dog, entire subject visible, empty space on all sides",
+      "crop_info": {
+        "x0": 2,
+        "y0": 215,
+        "side": 162,
+        "size": 512
+      },
+      "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+    }
+  ]
+}

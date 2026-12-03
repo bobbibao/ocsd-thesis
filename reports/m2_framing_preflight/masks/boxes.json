@@ -1,0 +1,182 @@
+{
+  "checkpoint": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+  "device": "mps fp32",
+  "rows": [
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "slot": 4,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h3_qd_8p_complex_001_4_old_1",
+      "image_sha256": "1790048e6c839fad0abc64b51e3fdfe5ea1d59f04a743eb0bcebf94f26bb2122",
+      "frame": {
+        "x0": 258,
+        "y0": 164,
+        "side": 103,
+        "size": 512
+      },
+      "box": [
+        172.77093505859375,
+        46.85203552246094,
+        331.6656494140625,
+        456.06573486328125
+      ],
+      "confidence": 0.43077901005744934,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "slot": 4,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h3_qd_8p_complex_001_4_framed_1",
+      "image_sha256": "8b153dd564d1f6f48e427347b334be3f30071e424a198442e938ef06bd6aaa14",
+      "frame": {
+        "x0": 238,
+        "y0": 145,
+        "side": 141,
+        "size": 512
+      },
+      "box": [
+        197.580078125,
+        105.02595520019531,
+        317.62774658203125,
+        412.96319580078125
+      ],
+      "confidence": 0.8536614179611206,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "slot": 6,
+      "cls": "tree",
+      "arm": "old",
+      "stem": "h3_qd_8p_complex_001_6_old_1",
+      "image_sha256": "5bf415106970bee9f6c7c667fcb2721a1f41b259cd6d76a97f1f9af8b7f69305",
+      "frame": {
+        "x0": 180,
+        "y0": 236,
+        "side": 119,
+        "size": 512
+      },
+      "box": [
+        2.1946868896484375,
+        49.39109802246094,
+        485.76165771484375,
+        508.21246337890625
+      ],
+      "confidence": 0.4941180646419525,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_complex_001",
+      "slot": 6,
+      "cls": "tree",
+      "arm": "framed",
+      "stem": "h3_qd_8p_complex_001_6_framed_1",
+      "image_sha256": "b474ee8f233657efb5482bd8431b38ecee58d6a53b0d018d230d1aebf6b3b12e",
+      "frame": {
+        "x0": 158,
+        "y0": 214,
+        "side": 163,
+        "size": 512
+      },
+      "box": [
+        85.58430480957031,
+        110.04417419433594,
+        397.96197509765625,
+        440.92401123046875
+      ],
+      "confidence": 0.8837321996688843,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "slot": 9,
+      "cls": "chair",
+      "arm": "old",
+      "stem": "h3_qd_8p_medium_001_9_old_1",
+      "image_sha256": "635f375abed0075697e8e36101ef823f3acf160471cddf101bb4fc519c6a2ef3",
+      "frame": {
+        "x0": 183,
+        "y0": 160,
+        "side": 130,
+        "size": 512
+      },
+      "box": [
+        200.7826385498047,
+        30.53680419921875,
+        393.6815185546875,
+        446.37994384765625
+      ],
+      "confidence": 0.8040419816970825,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_medium_001",
+      "slot": 9,
+      "cls": "chair",
+      "arm": "framed",
+      "stem": "h3_qd_8p_medium_001_9_framed_1",
+      "image_sha256": "dd43428aabe29b7201e536f4230bd6ab59f5b6a92d13da3f8ff35851da681280",
+      "frame": {
+        "x0": 159,
+        "y0": 136,
+        "side": 178,
+        "size": 512
+      },
+      "box": [
+        177.6627197265625,
+        107.64707946777344,
+        349.43890380859375,
+        408.652587890625
+      ],
+      "confidence": 0.8455188274383545,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "slot": 6,
+      "cls": "bird",
+      "arm": "old",
+      "stem": "h3_qd_8p_medium_000_6_old_1",
+      "image_sha256": "f66566d6f4bf989be3d6e8a093476ce10d8c979305c85821cd44e04d5c5bdcd8",
+      "frame": {
+        "x0": 46,
+        "y0": 134,
+        "side": 102,
+        "size": 512
+      },
+      "box": [
+        53.649322509765625,
+        58.1123046875,
+        466.5926818847656,
+        455.73114013671875
+      ],
+      "confidence": 0.8937180042266846,
+      "fallback_box": false
+    },
+    {
+      "sid": "h3_qd_8p_medium_000",
+      "slot": 6,
+      "cls": "bird",
+      "arm": "framed",
+      "stem": "h3_qd_8p_medium_000_6_framed_1",
+      "image_sha256": "3ec88e3bf9cdff6a526a9719e5b164ea49c83f733f1321299f5ebbff7bc052af",
+      "frame": {
+        "x0": 28,
+        "y0": 115,
+        "side": 139,
+        "size": 512
+      },
+      "box": [
+        106.22976684570312,
+        111.85508728027344,
+        405.56707763671875,
+        394.6527099609375
+      ],
+      "confidence": 0.9017218947410583,
+      "fallback_box": false
+    }
+  ]
+}

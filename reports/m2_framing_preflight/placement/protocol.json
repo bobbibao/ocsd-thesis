@@ -1,0 +1,23 @@
+{
+  "cases": {
+    "h3_qd_8p_complex_001": [
+      4,
+      6
+    ],
+    "h3_qd_8p_medium_001": [
+      9
+    ],
+    "h3_qd_8p_medium_000": [
+      6
+    ]
+  },
+  "seed": 0,
+  "steps": 30,
+  "arms": [
+    "backdrop",
+    "old",
+    "framed"
+  ],
+  "rule": "Each scene starts from one shared SD1.5 + scribble ControlNet scene-caption backdrop. Overlay fixed M2 draw 1 for all specified slots in that scene using their actual GDINO+SAM masks and production occlusion/placement grid. Other slots have no M2 overlay. No M3, M4 refinement or M5 repair.",
+  "endpoint": "Full 512x512 OWLv2 .30; canonical one-to-one same-class matching IoU .10 for all slots. Prespecified useful direction: framed gains more target slots than it loses vs old and preserves all previously matched nontargets. Report cases and both gains/losses regardless. This is a stage-level mechanistic test."
+}

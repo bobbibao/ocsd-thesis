@@ -1,0 +1,17 @@
+{
+  "sid": "h2_qd_8p_simple_001",
+  "slot": 2,
+  "cls": "tree",
+  "arm": "old",
+  "filename": "h2_qd_8p_simple_001_2_old_1.png",
+  "sha256": "2d74fae76819656788cb2b442657c30bec0cba827607b05314bc5997b70fe367",
+  "seed": 35,
+  "prompt": "a photo of a leafy tree, simple white background, high quality",
+  "crop_info": {
+    "x0": 309,
+    "y0": 166,
+    "side": 126,
+    "size": 512
+  },
+  "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+}

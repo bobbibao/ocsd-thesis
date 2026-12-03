@@ -1,0 +1,9 @@
+{
+  "source": "3844b809c0eb74d8bdf3f7ad2cc7ee6adca4fd3b985de56519af879cc9c4754e",
+  "scope": "H2 retrospective diagnostic after failed H2 gate. Twelve selected final images, no overwriting originals.",
+  "input_rule": "All and only final_missing_ids in each locked Grounding DINO log; no external detector used to target or to choose a proposal.",
+  "objects": "Use raw draw 1, M2 seed 0, each target from its own H2 sketch. Compare ordinary and framed second-draw sources, production GDINO/SAM masks, own crop coordinates, production placement search and overlap order.",
+  "operation": "Paste the new foreground into the archived complete image, protecting matched sketch masks and Grounding DINO boxes. This local test omits latent denoising and the primary/alternate ranker. Each arm tested independently.",
+  "acceptance": "Accept one grouped insertion only when internal Grounding DINO verify_score strictly increases and no previously matched slot is lost. Empty target set returns archived image. Lock all decisions before external scoring.",
+  "endpoint": "Same full-image OWLv2 0.30, same class matching IoU 0.10, equal weight per scene after averaging its two seeds. Report ungated diagnosis and accepted images. Stronger signal needs framed > old and > archived, with no claim of fresh holdout performance."
+}
