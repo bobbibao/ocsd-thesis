@@ -100,6 +100,8 @@ class RankedCrop:
     mask: np.ndarray
     score: float
     candidate_index: int
+    info: Optional[CropInfo] = None
+    sketch_crop: Optional[np.ndarray] = None
 
 
 @dataclass
@@ -131,37 +133,50 @@ def object_branch(eng: Engine, vis, scene: Scene, cfg: OCSDConfig, seed: int = 0
         m_crop = m_crop > 127
         phrase = o.phrase if cfg.use_user_phrase else o.cls
         prompt = cfg.obj_prompt_tmpl.format(phrase=phrase, bg=scene.bg)
+        prompts = [prompt] * cfg.K
+        sketches, infos, targets = [sk_crop] * cfg.K, [info] * cfg.K, [m_crop] * cfg.K
         control = eng.control_tensor(sketch_to_control(sk_crop), cfg.K)
+        frame_second = cfg.m2_frame_second and scene.n >= 8
+        if frame_second:
+            sketches[1], infos[1] = square_crop(o.sketch, o.box, cfg.height, margin=.35)
+            target, _ = square_crop((o.mask * 255).astype(np.uint8), o.box, cfg.height, margin=.35, fill=0)
+            targets[1] = target > 127
+            prompts[1] = f"{prompt}, one complete {o.cls}, entire subject visible, empty space on all sides"
+            control[1:2] = eng.control_tensor(sketch_to_control(sketches[1]))
         seeds = [seed * 1000 + 17 * i + k for k in range(cfg.K)]
-        imgs = sample(eng, [prompt] * cfg.K, seeds, cfg, control, cfg.obj_cn_scale, steps=cfg.obj_steps,
+        imgs = sample(eng, prompts, seeds, cfg, control, cfg.obj_cn_scale, steps=cfg.obj_steps,
                       neg=cfg.obj_negative_prompt, cn_end=cfg.obj_cn_end)
         best, alternate = None, None
         retain_alternate = scene.n >= 8 and cfg.K >= 2
         for k in range(cfg.K):
             img = imgs[k]
+            target = targets[k]
             dets = vis.gdino(img, [o.cls], thr=0.25) if vis is not None else []
             if dets:
                 d = max(dets, key=lambda d: d["score"])
                 box, conf = d["box"], d["score"]
             else:
-                box, conf = bbox_of(m_crop), 0.0
-            mask = vis.sam(img, box) if vis is not None else m_crop.copy()
+                box, conf = bbox_of(target), 0.0
+            mask = vis.sam(img, box) if vis is not None else target.copy()
             if mask.sum() < 50:
-                mask = m_crop.copy()
+                mask = target.copy()
             if cfg.K == 1:
                 s = 0.0
             else:
                 clip = float(vis.clip.score([_on_white(img, mask)], [f"a photo of a {phrase}"])[0]) / 100 \
                     if vis is not None else 0.0
-                s = l1 * clip + l2 * mask_iou(mask, m_crop) + l3 * conf
+                s = l1 * clip + l2 * mask_iou(mask, target) + l3 * conf
             crop = RankedCrop(img, mask, float(s), k)
+            if frame_second:
+                crop.info, crop.sketch_crop = infos[k], sketches[k]
             if best is None or crop.score > best.score:
                 if retain_alternate:
                     alternate = best
                 best = crop
             elif retain_alternate and (alternate is None or crop.score > alternate.score):
                 alternate = crop
-        out.append(ObjectResult(best.img, best.mask, info, best.score, cfg.K, sk_crop, best.candidate_index, alternate))
+        k = best.candidate_index
+        out.append(ObjectResult(best.img, best.mask, infos[k], best.score, cfg.K, sketches[k], k, alternate))
     return out
 
 
@@ -625,7 +640,7 @@ class _SceneRun:
 
 def build_scene(eng: Engine, scene: Scene, objs: Optional[List[ObjectResult]], cfg: OCSDConfig, seed: int,
                 id_tokens: Optional[List[str]], lambda0: Optional[float] = None, fg=None,
-                log: Optional[dict] = None) -> np.ndarray:
+                log: Optional[dict] = None, diagnose=None) -> np.ndarray:
     H = cfg.height
     lh = H // eng.vae_factor
     lambda0 = cfg.lambda0 if lambda0 is None else lambda0
@@ -640,6 +655,8 @@ def build_scene(eng: Engine, scene: Scene, objs: Optional[List[ObjectResult]], c
         eng.lora(False)
         backdrop = sample(eng, [scene.caption], [seed], cfg, ctx.control, cfg.cn_scale)[0]
         canvas = np.where(fg[2][..., None], fg[0], backdrop)
+        if diagnose is not None:
+            diagnose("m4_canvas", canvas)
     ts = eng.set_timesteps(cfg.steps)
     T = len(ts)
     k = int(round((1 - cfg.alpha) * T)) if (cfg.use_blend and fg is not None) else 0
@@ -943,7 +960,8 @@ def _donor_proposal(scene, original, current, cfg, missing):
         if cfg.m5_repair_donor == "alternate":
             crop = first.alternate
             assets[i] = replace(first, img=crop.img, mask=crop.mask, score=crop.score,
-                                candidate_index=crop.candidate_index)
+                                candidate_index=crop.candidate_index, info=crop.info if crop.info is not None else first.info,
+                                sketch_crop=crop.sketch_crop if crop.sketch_crop is not None else first.sketch_crop)
         else:
             assets[i] = first
         donors.append(dict(slot=i, rank=2 if cfg.m5_repair_donor == "alternate" else 1,
@@ -953,7 +971,7 @@ def _donor_proposal(scene, original, current, cfg, missing):
 
 
 def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, seed: int,
-             eval_iou: float = 0.1, log: Optional[dict] = None) -> np.ndarray:
+             eval_iou: float = 0.1, log: Optional[dict] = None, diagnose=None) -> np.ndarray:
     """M4 + M5 với vòng kiểm tra hậu sinh M5(d): sinh lại (seed mới, lambda0 tăng) tối đa R lần.
     With blend_mode "joint" and repair, a failed check re-denoises only the failing regions (repair_scene) of the
     best image so far, up to R times, instead of generating the whole image again."""
@@ -976,7 +994,10 @@ def generate(eng: Engine, vis, scene: Scene, prep: Prepared, cfg: OCSDConfig, se
             max_attempts=cfg.R, max_steps_per_attempt=cfg.steps - img2img_start(cfg.steps, cfg.repair_strength),
             repair_steps=0, attempts=[])
     if cfg.blend_mode in ("joint", "harmonized") and cfg.repair:
-        best_img = build_scene(eng, scene, prep.objs, cfg, seed, prep.id_tokens, cfg.lambda0, prep.fg, log)
+        best_img = build_scene(eng, scene, prep.objs, cfg, seed, prep.id_tokens, cfg.lambda0, prep.fg, log,
+                               **({"diagnose": diagnose} if diagnose is not None else {}))
+        if diagnose is not None:
+            diagnose("m4_refined", best_img)
         if cfg.use_verify and vis is not None:
             classes = [o.cls for o in scene.objects]
             dets = vis.gdino(best_img, classes, thr=cfg.verify_thr)

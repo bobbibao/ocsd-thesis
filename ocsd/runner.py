@@ -56,12 +56,13 @@ def _jsonable(o):
 class Runner:
     def __init__(self, eng: Engine, vis, out_root: str, backbone: str = "sd15", cache_dir: Optional[str] = None,
                  variants: Optional[Dict[str, OCSDConfig]] = None, base_cfg: Optional[OCSDConfig] = None,
-                 baselines: Optional[Dict[str, Tuple[str, OCSDConfig]]] = None):
+                 baselines: Optional[Dict[str, Tuple[str, OCSDConfig]]] = None, capture_dense_stages: bool = False):
         """variants: OCSD-family method -> config. baselines: method -> (baseline kind, config), e.g. a tuned
         baseline, a sweep point "pcn_s0.7" -> ("controlnet", cfg with cn_scale 0.7) or a tuning-grid entry
         (default: every kind in methods.BASELINES with base_cfg)."""
         self.eng, self.vis, self.out_root = eng, vis, out_root
         self.backbone, self.cache_dir = backbone, cache_dir
+        self.capture_dense_stages = capture_dense_stages
         self.identity = dict(code={k:v for k,v in source_identity().items()
                                    if k not in ('ocsd/report.py', 'ocsd/metrics.py', 'tools/make_notebooks.py')},
                              models=dict(MODEL_REVISIONS), backbone=backbone, dtype=str(eng.dtype),
@@ -94,6 +95,17 @@ class Runner:
         p = self.img_path(split, method, scene.sid, seed)
         try:
             meta = json.load(open(p[:-4] + '.json'))
+            if self.capture_dense_stages and method in self.variants:
+                relative = os.path.join(split, method, "_diagnostics", f"{scene.sid}_s{seed}")
+                expected = {os.path.join(relative, name + ".png") for name in ("m4_canvas", "m4_refined")}
+                if expected != set(meta.get("diagnostics", {})):
+                    return False
+                bank = Path(self.obj_dir(split, meta["m2_key"], scene.sid))
+                if file_hash(bank / "objects.json") != meta["m2_bank_sha256"]:
+                    return False
+                checksums = json.loads((bank / "objects.json").read_text())["checksums"]
+                if any(file_hash(bank / name) != sha for name, sha in checksums.items()):
+                    return False
             return meta.get('signature') == self.signature(scene, method, seed) and meta.get('sha256') == file_hash(p) and all(
                 file_hash(os.path.join(self.out_root, rel)) == h for rel, h in meta.get('diagnostics', {}).items())
         except (OSError, ValueError, KeyError):
@@ -123,7 +135,11 @@ class Runner:
             if "alternate" in r:
                 alt_img = cv2.cvtColor(cv2.imread(os.path.join(d, f"alt_{i:02d}.png")), cv2.COLOR_BGR2RGB)
                 alt_mask = cv2.imread(os.path.join(d, f"altmask_{i:02d}.png"), cv2.IMREAD_GRAYSCALE) > 127
-                alternate = RankedCrop(alt_img, alt_mask, **r["alternate"])
+                alt = dict(r["alternate"])
+                if "info" in alt:
+                    alt["info"] = CropInfo(**alt["info"])
+                    alt["sketch_crop"] = cv2.imread(os.path.join(d, f"altsk_{i:02d}.png"), cv2.IMREAD_GRAYSCALE)
+                alternate = RankedCrop(alt_img, alt_mask, **alt)
             out.append(ObjectResult(img, mask, CropInfo(**r["info"]), r["score"], r["candidates"], sk,
                                     r.get("candidate_index"), alternate))
         return out
@@ -141,6 +157,9 @@ class Runner:
                 _save_png(os.path.join(d, f"alt_{i:02d}.png"), r.alternate.img)
                 _save_png(os.path.join(d, f"altmask_{i:02d}.png"), (r.alternate.mask * 255).astype(np.uint8))
                 record["alternate"] = dict(score=r.alternate.score, candidate_index=r.alternate.candidate_index)
+                if r.alternate.info is not None:
+                    record["alternate"]["info"] = r.alternate.info.__dict__
+                    _save_png(os.path.join(d, f"altsk_{i:02d}.png"), r.alternate.sketch_crop)
             records.append(record)
         atomic_json(os.path.join(d, "objects.json"), dict(m2_time=m2_time, objects=records))
 
@@ -206,6 +225,14 @@ class Runner:
         rec.update(signature=self.signature(scene, method, seed), sha256=file_hash(p))
         atomic_json(p[:-4] + '.json', _jsonable(rec))
 
+    def _diagnostic(self, split, method, sid, seed, log):
+        def save(name, image):
+            rel = os.path.join(split, method, '_diagnostics', f'{sid}_s{seed}', name + '.png')
+            dest = os.path.join(self.out_root, rel)
+            _save_png(dest, image)
+            log.setdefault('diagnostics', {})[rel] = file_hash(dest)
+        return save
+
     def _objects(self, split, scene: Scene, cfg: OCSDConfig, seed: int, object_indices=None):
         """M2 objects of `cfg` for this scene (cached on disk); drawn again per seed when cfg.m2_per_seed.
         Returns (cache key, objects, M2 time of the cached set)."""
@@ -225,12 +252,16 @@ class Runner:
             valid = meta.get('signature') == sig and len(meta["objects"]) == count
             if scene.n >= 8 and cfg.K >= 2:
                 prefixes.extend(["alt", "altmask"])
+                if cfg.m2_frame_second:
+                    prefixes.append("altsk")
                 valid = valid and meta.get("ranked_objects_digest") == digest(meta["objects"])
                 for record in meta["objects"]:
                     first, second = record["candidate_index"], record["alternate"]["candidate_index"]
                     valid = (valid and type(first) is int and type(second) is int and first != second
                              and 0 <= first < cfg.K and 0 <= second < cfg.K and record["candidates"] == cfg.K
                              and record["score"] >= record["alternate"]["score"])
+                    if cfg.m2_frame_second:
+                        valid = valid and "info" in record["alternate"]
             valid = valid and all(f"{prefix}_{i:02d}.png" in checksums for i in range(count) for prefix in prefixes)
             valid = valid and all(file_hash(os.path.join(os.path.dirname(meta_path), f)) == h
                                   for f, h in checksums.items())
@@ -292,10 +323,7 @@ class Runner:
                     log['m2_compute'] = cache_meta.get('compute', {})
                     log['m2_compute_in_this_call'] = eng.compute_delta(m2_before)
                     return objs
-                def diagnose(name, image):
-                    path = os.path.join(self.out_root, split, m, '_diagnostics', f'{scene.sid}_s{s}', name + '.png')
-                    _save_png(path, image)
-                    log.setdefault('diagnostics', {})[os.path.relpath(path, self.out_root)] = file_hash(path)
+                diagnose = self._diagnostic(split, m, scene.sid, s, log)
                 if kind in ("gligen_layout5", "gligen_semantic5", "semantic_repair", "instance_repair", "instance_repair_focus", "instance_repair_count", "instance_repair_count_global", "instance_repair_count_init", "instance_repair_count_blend", "instance_repair_count_clean", "instance_repair_count_context", "instance_repair_count_matte_hard", "instance_repair_count_matte_soft"):
                     from .semantic import generate as semantic_generate, _gligen
                     def make_gligen(sample_seed):
@@ -365,7 +393,11 @@ class Runner:
                     if torch.cuda.is_available():
                         torch.cuda.reset_peak_memory_stats()
                     compute_before = dict(eng.compute)
-                    img = generate(eng, vis, scene, prep, cfg, s, log=log)
+                    details = {}
+                    if self.capture_dense_stages:
+                        details["diagnose"] = self._diagnostic(split, m, scene.sid, s, log)
+                        log["m2_bank_sha256"] = file_hash(Path(self.obj_dir(split, k2, scene.sid)) / "objects.json")
+                    img = generate(eng, vis, scene, prep, cfg, s, log=log, **details)
                     log["compute"] = eng.compute_delta(compute_before)
                     log["prep_compute"] = dict(m3=m3_compute, m2=json.load(open(os.path.join(self.obj_dir(split, k2, scene.sid), "objects.json"))).get("compute", {}))
                     self._write(split, m, scene, s, img, log, cfg)

@@ -45,6 +45,53 @@ class RankedDonors(unittest.TestCase):
     def samples(self, eng, prompts, seeds, *args, **kw):
         return [np.full((64,64,3), value, np.uint8) for value in (12,90,70,90)[:len(seeds)]]
 
+    def test_second_view_budget_ranking_cache_and_scene_coordinates(self):
+        base = self.cfg.replace(K=2, m5_repair_donor="alternate")
+        framed = base.replace(m2_frame_second=True)
+        self.assertNotIn("m2_frame_second", base.to_dict())
+        self.assertTrue(framed.to_dict()["m2_frame_second"])
+        with self.assertRaisesRegex(ValueError, "K=2"):
+            framed.replace(K=3)
+        self.assertNotEqual(m2_dir_key(base, 0), m2_dir_key(framed, 0))
+        self.assertNotEqual(m3_key(base), m3_key(framed))
+        self.eng.control_tensor = lambda rgb, batch=1: torch.from_numpy(rgb).permute(2,0,1)[None].repeat(batch,1,1,1)
+        # Keep the sketch mask via the production fallback, but rank the second draw first.
+        self.vis.sam = lambda img, box: np.zeros(img.shape[:2], bool)
+        with TemporaryDirectory() as path, patch.object(method, "sample", side_effect=self.samples) as sampler:
+            runner = Runner(self.eng, self.vis, path)
+            _, old, _ = runner._objects("dev", self.scene, base, 0)
+            base_calls = sampler.call_args_list.copy()
+            sampler.reset_mock()
+            key, new, _ = runner._objects("dev", self.scene, framed, 0)
+            self.assertEqual(len(base_calls), self.scene.n)
+            self.assertEqual(sampler.call_count, self.scene.n)
+            for a, b in zip(base_calls, sampler.call_args_list):
+                self.assertEqual(a.args[2], b.args[2])
+                self.assertEqual(len(b.args[2]), 2)
+                self.assertEqual(a.kwargs["steps"], b.kwargs["steps"])
+                self.assertEqual(a.args[1][0], b.args[1][0])
+                self.assertNotEqual(a.args[1][1], b.args[1][1])
+                torch.testing.assert_close(a.args[4][0], b.args[4][0])
+                self.assertLess(b.args[4][1].count_nonzero(), b.args[4][0].count_nonzero())
+            sampler.reset_mock()
+            _, loaded, _ = runner._objects("dev", self.scene, framed, 1)
+            sampler.assert_not_called()
+            prep = method.Prepared(loaded, method.compose_foreground(self.scene, loaded, framed), None)
+            swapped, _ = method._donor_proposal(self.scene, prep, prep, framed, list(range(self.scene.n)))
+            for i, entry in enumerate(loaded):
+                self.assertEqual((entry.candidate_index, entry.alternate.candidate_index), (1,0))
+                self.assertEqual(entry.info, new[i].info)
+                self.assertGreater(entry.info.side, entry.alternate.info.side)
+                self.assertEqual(entry.alternate.info, old[i].info)
+                np.testing.assert_array_equal(entry.alternate.sketch_crop, old[i].sketch_crop)
+                self.assertEqual(swapped.objs[i].info, entry.alternate.info)
+                np.testing.assert_array_equal(swapped.objs[i].sketch_crop, entry.alternate.sketch_crop)
+                self.assertGreater(method.mask_iou(prep.fg[1][i], self.scene.objects[i].mask), .8)
+                self.assertGreater(method.mask_iou(swapped.fg[1][i], self.scene.objects[i].mask), .8)
+            (Path(runner.obj_dir("dev",key,self.scene.sid))/"altsk_00.png").unlink()
+            runner._objects("dev", self.scene, framed, 0)
+            self.assertEqual(sampler.call_count, self.scene.n)
+
     def test_shared_ranked_cache_recovers_missing_and_unchecked_sidecars(self):
         alternate = self.cfg.replace(m5_repair_donor="alternate")
         primary = self.cfg.replace(m5_repair_donor="primary")
