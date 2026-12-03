@@ -1,0 +1,89 @@
+{
+  "rule": "one additional originally matched slot per image with lowest GDINO confidence times matched IoU; tie by slot; score external coverage only after freezing the list",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 1,
+      "cls": "tree",
+      "internal_support": 0.18978968636697494
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 5,
+      "cls": "truck",
+      "internal_support": 0.0784972113154605
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 0,
+      "cls": "cat",
+      "internal_support": 0.09081258700226347
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 0,
+      "cls": "cat",
+      "internal_support": 0.11159967453061681
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 5,
+      "cls": "house",
+      "internal_support": 0.4088621053842612
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 4,
+      "cls": "cat",
+      "internal_support": 0.27367911535844347
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 5,
+      "cls": "cow",
+      "internal_support": 0.3506463507951929
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 2,
+      "cls": "truck",
+      "internal_support": 0.30370125861467356
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 6,
+      "cls": "cat",
+      "internal_support": 0.1577654969116774
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 7,
+      "cls": "bicycle",
+      "internal_support": 0.2090741754139642
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 5,
+      "cls": "rabbit",
+      "internal_support": 0.2607656764963227
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 5,
+      "cls": "rabbit",
+      "internal_support": 0.49772620765762804
+    }
+  ]
+}

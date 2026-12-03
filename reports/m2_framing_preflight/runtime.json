@@ -1,0 +1,18 @@
+{
+  "source_files": {
+    "ocsd/method.py": "50b11f6a948ad692411997083c0ed48dfc9d43c1916d144bad6a62eb28ac5d86",
+    "ocsd/sketch.py": "a83b3578e259adba4498b938a70fb36f6c50f29a9e00fdd664952b9f4c57d2a7",
+    "ocsd/config.py": "3c792da45d6b3ebad49288133354bf54e73c7629d8ee50813f0ee03f6cabe9e1",
+    "ocsd/engine.py": "424460415fc742f347f7a45bcd0aa538aa7c5368dcd8ccbf75687b7e4ebad97c",
+    "ocsd/matching.py": "86b6097d14f666801bb5cf9db7090f2f3e93be19415e65e792f633b914f15039",
+    "ocsd/vision.py": "4d5aebe4c23a16d25c3ffa7bfac432d1910224504997a01a58c1db2c1f5e7e31"
+  },
+  "runtime": {
+    "torch": "2.15.0",
+    "transformers": "5.17.0",
+    "diffusers": "0.40.0",
+    "Pillow": "13.0.0"
+  },
+  "device": "MPS; serial conditional/unconditional and sequential draws; cached candidate 0 for the framed arm; single-head-sliced UNet/CN self-attention. FP16 sources; text encoder weights upcast to fp32 locally instead of loading the published full-precision text encoder.",
+  "probe": "Raw M2 sampling only; GDINO/SAM and CLIP selection do not alter these saved photos. Score with checkpoint-matched OWLv2 on generated crops; output is not a scene."
+}

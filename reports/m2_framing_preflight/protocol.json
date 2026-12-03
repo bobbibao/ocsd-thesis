@@ -1,0 +1,12 @@
+{
+ "split": "H3 development only",
+ "cases": [["h3_qd_8p_complex_001",4],["h3_qd_8p_complex_001",6],["h3_qd_8p_medium_001",9],["h3_qd_8p_medium_000",6]],
+ "reason": "Two previously missed tree positions, one previously missed chair and a matched bird control. Purposeful, small sample.",
+ "seed": 0,
+ "paired_arms": ["old", "framed"],
+ "treatment": "Only candidate index 1 of the K=2 M2 batch receives wider framing and whole-subject text in framed arm.",
+ "endpoint": "Raw candidate index 1, correctly classified object with IoU >=0.10 to the requested object box in that candidate's actual frame and all four predicted box edges at least 5% of image side from the image edge. Scene class queries OWLv2 0.3. Hungarian matching to one requested object. Candidate zero checked separately.",
+ "decision": "Mechanistic support only when at least one net additional complete detected candidate is gained and original passing controls are preserved. Always report each outcome. No claim for OPR.",
+ "budget": "4 positions, 2 arms, 2 candidates per arm, 20 M2 DDIM steps and 512x512 per candidate as locked by the protocol. No M3-M5 or candidate selection in this probe.",
+ "source_files": "Pinned SD1.5 451f4fe16113bff5a5d2269ed5ad43b0592e9a14, scribble 3564ec7b87dd706d5fc760d21c9e90bb160d1e9f, real fp16 tensors, OWLv2 cfd3195ba4ea9592eec887ded089f4c08eff231d"
+}

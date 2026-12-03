@@ -1,0 +1,1359 @@
+{
+  "weights_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "archive_sha256": "3844b809c0eb74d8bdf3f7ad2cc7ee6adca4fd3b985de56519af879cc9c4754e",
+  "device": "mps",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 0,
+      "cls": "tree",
+      "crop": [
+        180,
+        105,
+        132
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 1,
+      "cls": "tree",
+      "crop": [
+        112,
+        154,
+        128
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 2,
+      "cls": "bird",
+      "crop": [
+        361,
+        118,
+        132
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 3,
+      "cls": "truck",
+      "crop": [
+        26,
+        234,
+        182
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 4,
+      "cls": "tree",
+      "crop": [
+        288,
+        269,
+        162
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 5,
+      "cls": "truck",
+      "crop": [
+        74,
+        164,
+        152
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 6,
+      "cls": "giraffe",
+      "crop": [
+        160,
+        196,
+        132
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 7,
+      "cls": "tree",
+      "crop": [
+        336,
+        316,
+        176
+      ],
+      "full": true,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "slot": 8,
+      "cls": "bird",
+      "crop": [
+        360,
+        270,
+        152
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 0,
+      "cls": "tree",
+      "crop": [
+        180,
+        105,
+        132
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 1,
+      "cls": "tree",
+      "crop": [
+        112,
+        154,
+        128
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 2,
+      "cls": "bird",
+      "crop": [
+        361,
+        118,
+        132
+      ],
+      "full": true,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 3,
+      "cls": "truck",
+      "crop": [
+        26,
+        234,
+        182
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 4,
+      "cls": "tree",
+      "crop": [
+        288,
+        269,
+        162
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 5,
+      "cls": "truck",
+      "crop": [
+        74,
+        164,
+        152
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 6,
+      "cls": "giraffe",
+      "crop": [
+        160,
+        196,
+        132
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 7,
+      "cls": "tree",
+      "crop": [
+        336,
+        316,
+        176
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "slot": 8,
+      "cls": "bird",
+      "crop": [
+        360,
+        270,
+        152
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 0,
+      "cls": "cat",
+      "crop": [
+        233,
+        282,
+        174
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 1,
+      "cls": "cat",
+      "crop": [
+        84,
+        274,
+        191
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 2,
+      "cls": "cat",
+      "crop": [
+        186,
+        137,
+        126
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 3,
+      "cls": "cat",
+      "crop": [
+        151,
+        151,
+        126
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        133,
+        98,
+        113
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 5,
+      "cls": "teddy bear",
+      "crop": [
+        0,
+        300,
+        212
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 6,
+      "cls": "chair",
+      "crop": [
+        164,
+        290,
+        156
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 7,
+      "cls": "cat",
+      "crop": [
+        279,
+        298,
+        198
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "slot": 8,
+      "cls": "dog",
+      "crop": [
+        3,
+        237,
+        168
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 0,
+      "cls": "cat",
+      "crop": [
+        233,
+        282,
+        174
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 1,
+      "cls": "cat",
+      "crop": [
+        84,
+        274,
+        191
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 2,
+      "cls": "cat",
+      "crop": [
+        186,
+        137,
+        126
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 3,
+      "cls": "cat",
+      "crop": [
+        151,
+        151,
+        126
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        133,
+        98,
+        113
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 5,
+      "cls": "teddy bear",
+      "crop": [
+        0,
+        300,
+        212
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 6,
+      "cls": "chair",
+      "crop": [
+        164,
+        290,
+        156
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 7,
+      "cls": "cat",
+      "crop": [
+        279,
+        298,
+        198
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "slot": 8,
+      "cls": "dog",
+      "crop": [
+        3,
+        237,
+        168
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 0,
+      "cls": "umbrella",
+      "crop": [
+        170,
+        265,
+        174
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 1,
+      "cls": "umbrella",
+      "crop": [
+        304,
+        220,
+        161
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 2,
+      "cls": "dog",
+      "crop": [
+        340,
+        174,
+        147
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 3,
+      "cls": "sailboat",
+      "crop": [
+        0,
+        136,
+        144
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        58,
+        254,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 5,
+      "cls": "house",
+      "crop": [
+        146,
+        96,
+        140
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 6,
+      "cls": "cat",
+      "crop": [
+        200,
+        146,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "slot": 7,
+      "cls": "dog",
+      "crop": [
+        123,
+        170,
+        150
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 0,
+      "cls": "umbrella",
+      "crop": [
+        170,
+        265,
+        174
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 1,
+      "cls": "umbrella",
+      "crop": [
+        304,
+        220,
+        161
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 2,
+      "cls": "dog",
+      "crop": [
+        340,
+        174,
+        147
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 3,
+      "cls": "sailboat",
+      "crop": [
+        0,
+        136,
+        144
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        58,
+        254,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 5,
+      "cls": "house",
+      "crop": [
+        146,
+        96,
+        140
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 6,
+      "cls": "cat",
+      "crop": [
+        200,
+        146,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "slot": 7,
+      "cls": "dog",
+      "crop": [
+        123,
+        170,
+        150
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 0,
+      "cls": "duck",
+      "crop": [
+        8,
+        176,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 1,
+      "cls": "truck",
+      "crop": [
+        362,
+        200,
+        150
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 2,
+      "cls": "truck",
+      "crop": [
+        153,
+        266,
+        192
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 3,
+      "cls": "tree",
+      "crop": [
+        239,
+        240,
+        188
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        296,
+        278,
+        204
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 5,
+      "cls": "cow",
+      "crop": [
+        157,
+        211,
+        173
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 6,
+      "cls": "truck",
+      "crop": [
+        392,
+        98,
+        120
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 7,
+      "cls": "truck",
+      "crop": [
+        283,
+        148,
+        156
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "slot": 8,
+      "cls": "cow",
+      "crop": [
+        218,
+        314,
+        189
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 0,
+      "cls": "duck",
+      "crop": [
+        8,
+        176,
+        165
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 1,
+      "cls": "truck",
+      "crop": [
+        362,
+        200,
+        150
+      ],
+      "full": true,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 2,
+      "cls": "truck",
+      "crop": [
+        153,
+        266,
+        192
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 3,
+      "cls": "tree",
+      "crop": [
+        239,
+        240,
+        188
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 4,
+      "cls": "cat",
+      "crop": [
+        296,
+        278,
+        204
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 5,
+      "cls": "cow",
+      "crop": [
+        157,
+        211,
+        173
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 6,
+      "cls": "truck",
+      "crop": [
+        392,
+        98,
+        120
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 7,
+      "cls": "truck",
+      "crop": [
+        283,
+        148,
+        156
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "slot": 8,
+      "cls": "cow",
+      "crop": [
+        218,
+        314,
+        189
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 0,
+      "cls": "bicycle",
+      "crop": [
+        321,
+        144,
+        161
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 1,
+      "cls": "bicycle",
+      "crop": [
+        183,
+        182,
+        173
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 2,
+      "cls": "bicycle",
+      "crop": [
+        87,
+        282,
+        168
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 3,
+      "cls": "bench",
+      "crop": [
+        323,
+        239,
+        189
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 4,
+      "cls": "bicycle",
+      "crop": [
+        0,
+        126,
+        149
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 5,
+      "cls": "bicycle",
+      "crop": [
+        58,
+        184,
+        176
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 6,
+      "cls": "cat",
+      "crop": [
+        271,
+        98,
+        137
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 7,
+      "cls": "bicycle",
+      "crop": [
+        98,
+        108,
+        141
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "slot": 8,
+      "cls": "bird",
+      "crop": [
+        0,
+        288,
+        182
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 0,
+      "cls": "bicycle",
+      "crop": [
+        321,
+        144,
+        161
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 1,
+      "cls": "bicycle",
+      "crop": [
+        183,
+        182,
+        173
+      ],
+      "full": true,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 2,
+      "cls": "bicycle",
+      "crop": [
+        87,
+        282,
+        168
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 3,
+      "cls": "bench",
+      "crop": [
+        323,
+        239,
+        189
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 4,
+      "cls": "bicycle",
+      "crop": [
+        0,
+        126,
+        149
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 5,
+      "cls": "bicycle",
+      "crop": [
+        58,
+        184,
+        176
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 6,
+      "cls": "cat",
+      "crop": [
+        271,
+        98,
+        137
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 7,
+      "cls": "bicycle",
+      "crop": [
+        98,
+        108,
+        141
+      ],
+      "full": true,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "slot": 8,
+      "cls": "bird",
+      "crop": [
+        0,
+        288,
+        182
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 0,
+      "cls": "rabbit",
+      "crop": [
+        252,
+        292,
+        179
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 1,
+      "cls": "tree",
+      "crop": [
+        104,
+        153,
+        131
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 2,
+      "cls": "tree",
+      "crop": [
+        296,
+        152,
+        153
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 3,
+      "cls": "bear",
+      "crop": [
+        192,
+        178,
+        143
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 4,
+      "cls": "dog",
+      "crop": [
+        11,
+        224,
+        143
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 5,
+      "cls": "rabbit",
+      "crop": [
+        104,
+        296,
+        176
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 6,
+      "cls": "rabbit",
+      "crop": [
+        188,
+        89,
+        144
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "slot": 7,
+      "cls": "rabbit",
+      "crop": [
+        7,
+        132,
+        143
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 0,
+      "cls": "rabbit",
+      "crop": [
+        252,
+        292,
+        179
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 1,
+      "cls": "tree",
+      "crop": [
+        104,
+        153,
+        131
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 2,
+      "cls": "tree",
+      "crop": [
+        296,
+        152,
+        153
+      ],
+      "full": false,
+      "zoom": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 3,
+      "cls": "bear",
+      "crop": [
+        192,
+        178,
+        143
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 4,
+      "cls": "dog",
+      "crop": [
+        11,
+        224,
+        143
+      ],
+      "full": false,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 5,
+      "cls": "rabbit",
+      "crop": [
+        104,
+        296,
+        176
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 6,
+      "cls": "rabbit",
+      "crop": [
+        188,
+        89,
+        144
+      ],
+      "full": true,
+      "zoom": true
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "slot": 7,
+      "cls": "rabbit",
+      "crop": [
+        7,
+        132,
+        143
+      ],
+      "full": true,
+      "zoom": true
+    }
+  ]
+}

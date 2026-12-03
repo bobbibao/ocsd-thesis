@@ -1,0 +1,275 @@
+{
+  "archive_sha256": "3844b809c0eb74d8bdf3f7ad2cc7ee6adca4fd3b985de56519af879cc9c4754e",
+  "source_protocol_sha256": "e8c9a1d9f3710f5505adbc1f5bceca22761b07ec7572050a9c6aecd950369261",
+  "split": "H2 retrospective development",
+  "definition": "All final_missing_ids in selected Grounding DINO logs. Draw index 1, scene-bank seed 0, before scoring/ranking.",
+  "backend": "Pinned fp16 SD1.5+scribble CN on Metal, fp16 CLIP source upcast to fp32, serial CFG and single-head-sliced self-attention. Draw 0 not generated, since the M2 draws denoise independently.",
+  "selected_logs": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [
+        0
+      ],
+      "image_sha256": "ffd1c063fbc506fd1a971a12d539252de3b28a6b704d86803acd0f812401e109",
+      "log_sha256": "d408385658e496260e3bceed17d6d0f6da4646fe6cc1f43b479f3a072eae11b5"
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [],
+      "image_sha256": "d8c2db508e7638d7fded72f5d67bb7801af5f93383ba719f84176d327c046ab3",
+      "log_sha256": "215e754cf973c1f89662f0fd5d151e95f1757ef5ab281db4f919a3d243085715"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [
+        1,
+        3
+      ],
+      "image_sha256": "c7bd4211458dd5de6089bfb2fdde4452c9a0fdf97632baf36f6e217de84636eb",
+      "log_sha256": "4f87a7fb1ffe256f07cc4f541d83ae2257e44cf49adbbacae1ef381ad903fe4a"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [
+        1,
+        3
+      ],
+      "image_sha256": "48b9a84709baeb29406fb63163c9416bb2c0002c41f880aba7e9aaaa04d667d9",
+      "log_sha256": "a83d9d78218346598aa7b98a39ffe5840a25560124d960af00c01bd420b55d63"
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "selected": "ocsd_primary_donor",
+      "final_missing_ids": [],
+      "image_sha256": "110e41c42943ecfac95e508fded1f6c96c9039d08e2e2d60a974b8f2e22c471d",
+      "log_sha256": "c37580e26932b8ae74991f229c92498a47814ad83fb69cf71678939d9b62d6e0"
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "selected": "ocsd_primary_donor",
+      "final_missing_ids": [],
+      "image_sha256": "b5b635ef3f370857d105a109f356f2067a39099e95f60bcb78c701a5737110eb",
+      "log_sha256": "8865593ee90581bcd2e9d664937c6c2717cc342598e9ed2bcd5876c426bfd317"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "selected": "ocsd_primary_donor",
+      "final_missing_ids": [
+        3
+      ],
+      "image_sha256": "6100a6ca2a9a3637bd13710af8474c4d5db2258247e680e95d58c4a91843fe74",
+      "log_sha256": "11d1a95842d388aea962fc42647845f6b0bd2d5dbf391fe3781a6316e73b229b"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [],
+      "image_sha256": "dc3cf61149a9d0f1e9e45b0d1904807af552655fddfc115afaf7dfe5ebd24c33",
+      "log_sha256": "b00d49d5999202fdacfa1abe56130130146a137abda9eeb49ff041032b1c6470"
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [],
+      "image_sha256": "4f19643380030c4a60e3c2acda8ab6ae2ded10954c1b92c8aff401900c11671f",
+      "log_sha256": "b3767f91ab598e9dd9c64927dfbc6bb5c4bae9a9ea70c1a56d2bce82b28ee270"
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "selected": "ocsd_alternate_donor",
+      "final_missing_ids": [],
+      "image_sha256": "14bd86fd4ffa6c000af78f98c1dadaf7c4bc514be46a086e6a5868c4229df3d8",
+      "log_sha256": "cd9936b8df9baac2079c53e1fa8232b36523c65fea9d662c4995aa00eb200a96"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "selected": "ocsd_primary_donor",
+      "final_missing_ids": [
+        1,
+        2
+      ],
+      "image_sha256": "60646dfdf196c1b3d6848fe0b4910b1db182d62f4551414340c8ac30998810c9",
+      "log_sha256": "77358c077d8275846a529ab8d21990059d016a0314e48ccc52d232e906c7a0f4"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "selected": "ocsd_primary_donor",
+      "final_missing_ids": [
+        1,
+        2,
+        4
+      ],
+      "image_sha256": "8df820a9c723c2913d22941df7ad11f2ce26a8ec338648de796168364601c495",
+      "log_sha256": "4f9c37697c0389bf35a091e873c21bc507c82e40640259465bb3522f0288043e"
+    }
+  ],
+  "targets": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 0,
+      "cls": "tree",
+      "phrase": "leafy tree",
+      "draw_seed": 1,
+      "scene_meta_sha256": "49776e6ea6180ae0a55d48e4b99b9b2850686e6b906df9f37fe22c8595cb5fb1"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "cls": "cat",
+      "phrase": "brown cat",
+      "draw_seed": 18,
+      "scene_meta_sha256": "d31359e3154400545d8b7788ba4b650ddf636fdb5a4a9484b7c546055d8c8864"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "cls": "cat",
+      "phrase": "brown cat",
+      "draw_seed": 52,
+      "scene_meta_sha256": "d31359e3154400545d8b7788ba4b650ddf636fdb5a4a9484b7c546055d8c8864"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "cls": "tree",
+      "phrase": "small tree",
+      "draw_seed": 52,
+      "scene_meta_sha256": "e8dfc9542a517cc058e9670a469665b5aa14232fd564dd4eaadbe41c27dd23aa"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 1,
+      "cls": "tree",
+      "phrase": "leafy tree",
+      "draw_seed": 18,
+      "scene_meta_sha256": "be831027f8232009d3fabf038f5375217b18f081a3d4e12967f7008b812f857d"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "cls": "tree",
+      "phrase": "leafy tree",
+      "draw_seed": 35,
+      "scene_meta_sha256": "be831027f8232009d3fabf038f5375217b18f081a3d4e12967f7008b812f857d"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 4,
+      "cls": "dog",
+      "phrase": "white dog",
+      "draw_seed": 69,
+      "scene_meta_sha256": "be831027f8232009d3fabf038f5375217b18f081a3d4e12967f7008b812f857d"
+    }
+  ],
+  "config": {
+    "steps": 30,
+    "guidance": 7.5,
+    "height": 512,
+    "width": 512,
+    "negative_prompt": "lowres, blurry, deformed, bad anatomy, extra limbs, watermark, text",
+    "K": 2,
+    "obj_steps": 20,
+    "obj_cn_scale": 1.0,
+    "obj_prompt_tmpl": "a photo of a {phrase}, simple white background, high quality",
+    "use_user_phrase": true,
+    "select_weights": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "use_identity": true,
+    "S1": 100,
+    "S2": 100,
+    "lora_scale": 0.5,
+    "lr_emb1": 0.005,
+    "lr_emb2": 5e-05,
+    "lr_lora": 0.0001,
+    "lora_rank": 16,
+    "lambda_att": 0.01,
+    "use_att_sep": true,
+    "use_blend": true,
+    "alpha": 0.2,
+    "bg_prompt_tmpl": "a photo of {bg}, high quality",
+    "placement_search": true,
+    "use_caption": true,
+    "blend_mode": "harmonized",
+    "anchor_shrink": 0.3,
+    "m2_per_seed": false,
+    "collage_strength": 0.3,
+    "use_region_attn": true,
+    "lambda0": 8.0,
+    "gamma": 1.0,
+    "use_energy": true,
+    "beta": 1.0,
+    "eta": 20.0,
+    "tau": 10,
+    "energy_tokens": "phrase",
+    "use_scene_cn": true,
+    "omega": 0.6,
+    "use_verify": true,
+    "R": 2,
+    "lambda0_boost": 1.5,
+    "verify_thr": 0.35,
+    "repair": true,
+    "repair_strength": 0.5,
+    "region_min_cell": true,
+    "caption_class_masks": true,
+    "energy_reduce": "mean",
+    "energy_grad_norm": false,
+    "cn_scale": 1.0,
+    "adapter_scale": 1.0,
+    "gligen_beta": 0.3,
+    "bo_n": 8,
+    "prompt_mode": "both",
+    "m4_fill": true,
+    "m4_erode_px": 2,
+    "m4_feather_px": 4.0,
+    "m4_release": 0.4,
+    "m4_lowpass": true,
+    "m4_shared_noise": true,
+    "m4_lora_start": 0.45,
+    "dense_canvas_strength": 0.2,
+    "m5_repair_donor": "alternate"
+  },
+  "framed_option": {
+    "m2_frame_second": true
+  },
+  "generation_sha256": "a1b566d5b53ea4cc27299f4ea95c3073b35e3f0d77329be15885e4bfb0bef072",
+  "production_sha256": "50b11f6a948ad692411997083c0ed48dfc9d43c1916d144bad6a62eb28ac5d86",
+  "local_engine_sha256": "e58e52f5ef60fa8064dc301cc8bd7c50d0726382330f909b223aed8b6028cd89",
+  "model_revisions": {
+    "IDEA-Research/grounding-dino-base": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+    "TencentARC/t2iadapter_sketch_sd15v2": "a73a564e35b0956deffd164e1ee463f967c3f952",
+    "facebook/detr-resnet-50": "1d5f47bd3bdd2c4bbfa585418ffe6da5028b4c0b",
+    "facebook/dinov2-base": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "facebook/sam-vit-huge": "87aecf0df4ce6b30cd7de76e87673c49644bdf67",
+    "google/owlv2-base-patch16-ensemble": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+    "lllyasviel/Annotators": "982e7edaec38759d914a963c48c4726685de7d96",
+    "lllyasviel/control_v11p_sd15_scribble": "3564ec7b87dd706d5fc760d21c9e90bb160d1e9f",
+    "masterful/gligen-1-4-generation-text-box": "d2820dc1e9ba6ca082051ce79cfd3eb468ae2c83",
+    "openai/clip-vit-large-patch14": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "stable-diffusion-v1-5/stable-diffusion-v1-5": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+  },
+  "files": {
+    "cn/diffusion_pytorch_model.fp16.safetensors": "46be9cc44d61ed0a0bed0b34746541c1b274e7194f2262dca7671048562bdfa1",
+    "sd/text_encoder/model.fp16.safetensors": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e",
+    "sd/unet/diffusion_pytorch_model.fp16.safetensors": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21",
+    "sd/vae/diffusion_pytorch_model.fp16.safetensors": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+  }
+}

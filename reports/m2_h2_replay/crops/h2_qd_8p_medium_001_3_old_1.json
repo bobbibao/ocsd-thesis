@@ -1,0 +1,17 @@
+{
+  "sid": "h2_qd_8p_medium_001",
+  "slot": 3,
+  "cls": "tree",
+  "arm": "old",
+  "filename": "h2_qd_8p_medium_001_3_old_1.png",
+  "sha256": "447b94950a48e21b4d7761c11e8127e1900006a31f9d8652c48b33adfeaa24fd",
+  "seed": 52,
+  "prompt": "a photo of a small tree, simple white background, high quality",
+  "crop_info": {
+    "x0": 256,
+    "y0": 256,
+    "side": 155,
+    "size": 512
+  },
+  "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+}

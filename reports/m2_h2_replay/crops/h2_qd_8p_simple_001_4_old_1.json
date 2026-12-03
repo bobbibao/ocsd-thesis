@@ -1,0 +1,17 @@
+{
+  "sid": "h2_qd_8p_simple_001",
+  "slot": 4,
+  "cls": "dog",
+  "arm": "old",
+  "filename": "h2_qd_8p_simple_001_4_old_1.png",
+  "sha256": "0408321b401d2cf901f9fe8f5b162ae45251c23fb9ad3c9bac1c677fb8de01cb",
+  "seed": 69,
+  "prompt": "a photo of a white dog, simple white background, high quality",
+  "crop_info": {
+    "x0": 24,
+    "y0": 237,
+    "side": 118,
+    "size": 512
+  },
+  "generation_protocol_sha256": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e"
+}
