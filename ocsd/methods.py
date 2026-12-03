@@ -209,6 +209,8 @@ LABELS.update({k: f"{'ControlNet, scale' if b == 'controlnet' else 'GLIGEN, β'}
 def m2_key(c: OCSDConfig) -> str:
     fields = ("K", "use_user_phrase", "obj_steps", "obj_cn_scale", "obj_prompt_tmpl", "select_weights",
               "height", "width", "guidance", "negative_prompt")
+    if c.m2_frame_second:
+        fields += ("m2_frame_second", "obj_negative_prompt", "obj_cn_end")
     return f"K{c.K}_{'phrase' if c.use_user_phrase else 'cls'}_" + digest({k: getattr(c, k) for k in fields})[:16]
 
 
