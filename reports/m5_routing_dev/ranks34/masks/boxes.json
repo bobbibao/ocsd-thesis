@@ -1,0 +1,286 @@
+{
+  "input_sha256": "c279ed71338f1479cd2e93b392aabdfa35d366abf2d2d26f6dce53adf9bfbbba",
+  "checkpoint": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 2,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_2_framed_1.png",
+      "image_sha256": "929210bfacdb7ea147ac56fbc194fb18649d07792278f719b08a31a7e96f53e9",
+      "box": [
+        108.57960510253906,
+        168.7017822265625,
+        396.2626953125,
+        329.4232177734375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 4,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_4_framed_1.png",
+      "image_sha256": "16c4f25c58cec17fc949e5fa19f5e8bb4c7859ad427875b2e9ec9023ba9a087d",
+      "box": [
+        136.81764221191406,
+        104.68753051757812,
+        369.8525390625,
+        418.7193298339844
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 7,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_7_framed_1.png",
+      "image_sha256": "c8c4c1719b31ff948ac9a4e61398090abba7f95e7ea9ad3bfc940317212028b3",
+      "box": [
+        157.53834533691406,
+        103.15826416015625,
+        356.00213623046875,
+        399.5870361328125
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 8,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_8_framed_1.png",
+      "image_sha256": "a346a077e089eb6889b90076c8d09af4533d7482f731e9f5a7ff07e31c36b2f9",
+      "box": [
+        79.6617431640625,
+        202.42245483398438,
+        399.2138671875,
+        427.5824890136719
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 0,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_0_framed_1.png",
+      "image_sha256": "99ca924110c0dd7710dc4e8dafbff7da0b2573902784f417ef0c36c92b829bc2",
+      "box": [
+        0.052154541015625,
+        -0.09344482421875,
+        512.0391845703125,
+        511.90142822265625
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 4,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_4_framed_1.png",
+      "image_sha256": "979be147eea5af9893644cdf2729ee47306daf3f336c992883462585b9b4b7e1",
+      "box": [
+        0.060455322265625,
+        60.040496826171875,
+        511.9922790527344,
+        509.8879699707031
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 5,
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_5_framed_1.png",
+      "image_sha256": "b7f087d779918f3ebbac43b6b6c143f1b6c574c72d34dcb3857d279d27c88adc",
+      "box": [
+        124.40738677978516,
+        102.26400756835938,
+        376.53558349609375,
+        399.6448059082031
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 3,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_3_framed_1.png",
+      "image_sha256": "d2868acc4a1cc7d452585069f5528bfe84bddb76c4b2954f95a545053106e06c",
+      "box": [
+        147.10000610351562,
+        81.89393615722656,
+        373.2572326660156,
+        403.38629150390625
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 6,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_6_framed_1.png",
+      "image_sha256": "30dd4bb44820752b82b02c286eba079c89a52b03b4e438607511e527013a88a2",
+      "box": [
+        97.69242858886719,
+        119.87835693359375,
+        401.17584228515625,
+        399.867431640625
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 7,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_7_framed_1.png",
+      "image_sha256": "bba8ba3a7b7ed659e2a5afe4edad559d42d76e464c2293d4e6b2f41ead32d976",
+      "box": [
+        310.0122375488281,
+        101.309814453125,
+        404.0450744628906,
+        198.05267333984375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 1,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_1_framed_1.png",
+      "image_sha256": "d4fa53b1407bf51ed5f68b4c5ed5ac73328e4bd058825d2eff7fce4ece6398a5",
+      "box": [
+        112.54743957519531,
+        173.20672607421875,
+        395.95233154296875,
+        346.5618896484375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 4,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_4_framed_1.png",
+      "image_sha256": "817d572471361a583a39a7e0f2d8cf74f7d6a4f216b372b86840553730c1de94",
+      "box": [
+        105.87840270996094,
+        123.46928405761719,
+        409.4931640625,
+        418.60699462890625
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 5,
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_5_framed_1.png",
+      "image_sha256": "3addaa54ee929f7856aa9774aaa4f89f8df2f64f7b97b59248717bba8adfee67",
+      "box": [
+        107.89466857910156,
+        171.30264282226562,
+        399.556396484375,
+        335.814453125
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 3,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_3_framed_1.png",
+      "image_sha256": "70b5324896d412057d8e21c576797a5c233d495a47a35c68ede8d8e5c01a4646",
+      "box": [
+        110.11465454101562,
+        155.72994995117188,
+        402.0793762207031,
+        363.3753967285156
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 5,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_5_framed_1.png",
+      "image_sha256": "2bd986f1266ed2bedc311d3c2b17b8c25e46bf9a5324e25e0762333f13f40f09",
+      "box": [
+        147.69236755371094,
+        182.06185913085938,
+        405.85552978515625,
+        317.8818359375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 6,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_6_framed_1.png",
+      "image_sha256": "444a329852a79abb569123fc6207de5f4c368c3ef2c125e0eeaf98cf2ead3a35",
+      "box": [
+        119.5987548828125,
+        146.08416748046875,
+        280.6222229003906,
+        299.3553771972656
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 7,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_7_framed_1.png",
+      "image_sha256": "17cffb326398ffeab9c934de778666d4d4f73103d51898dcd28b2e2f8a2be5ab",
+      "box": [
+        107.63174438476562,
+        154.51608276367188,
+        402.3393859863281,
+        315.7707824707031
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 5,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_5_framed_1.png",
+      "image_sha256": "6ae96da30536c6987c39ce4ec7893cf0c4b33384ae9d73222228c15624cd8292",
+      "box": [
+        148.20350646972656,
+        111.97720336914062,
+        332.2147216796875,
+        416.9996032714844
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 6,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_6_framed_1.png",
+      "image_sha256": "bb80433a98ae061a31ec8d44587393a30c8238c467d15262f1a9bc00ac0e201e",
+      "box": [
+        155.47593688964844,
+        136.61976623535156,
+        405.02008056640625,
+        387.76214599609375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 7,
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_7_framed_1.png",
+      "image_sha256": "83550221d38a4c7ade35b3dd2dbecc3f0b0eb6a0e93cc7ecd7c3dc454cfd23f7",
+      "box": [
+        149.9572296142578,
+        108.33782958984375,
+        360.44500732421875,
+        395.10546875
+      ],
+      "fallback_box": false
+    }
+  ]
+}

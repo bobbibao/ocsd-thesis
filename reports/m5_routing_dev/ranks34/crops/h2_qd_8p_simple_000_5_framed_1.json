@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_simple_000",
+  "slot": 5,
+  "cls": "bicycle",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_000_5_framed_1.png",
+  "seed": 86,
+  "crop_info": {
+    "x0": 46,
+    "y0": 173,
+    "side": 199,
+    "size": 512
+  },
+  "prompt": "a photo of a shiny bicycle, simple white background, high quality, one complete bicycle, entire subject visible, empty space on all sides",
+  "sha256": "2bd986f1266ed2bedc311d3c2b17b8c25e46bf9a5324e25e0762333f13f40f09",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

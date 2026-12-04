@@ -1,0 +1,372 @@
+{
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 2,
+      "cls": "bird",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_2_framed_1.png",
+      "seed": 35,
+      "crop_info": {
+        "x0": 352,
+        "y0": 110,
+        "side": 150,
+        "size": 512
+      },
+      "prompt": "a photo of a white bird, simple white background, high quality, one complete bird, entire subject visible, empty space on all sides",
+      "sha256": "929210bfacdb7ea147ac56fbc194fb18649d07792278f719b08a31a7e96f53e9",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 4,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_4_framed_1.png",
+      "seed": 69,
+      "crop_info": {
+        "x0": 277,
+        "y0": 258,
+        "side": 184,
+        "size": 512
+      },
+      "prompt": "a photo of a green tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "sha256": "16c4f25c58cec17fc949e5fa19f5e8bb4c7859ad427875b2e9ec9023ba9a087d",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 7,
+      "cls": "tree",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_7_framed_1.png",
+      "seed": 120,
+      "crop_info": {
+        "x0": 363,
+        "y0": 304,
+        "side": 199,
+        "size": 512
+      },
+      "prompt": "a photo of a green tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+      "sha256": "c8c4c1719b31ff948ac9a4e61398090abba7f95e7ea9ad3bfc940317212028b3",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "slot": 8,
+      "cls": "bird",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_000_8_framed_1.png",
+      "seed": 137,
+      "crop_info": {
+        "x0": 368,
+        "y0": 260,
+        "side": 172,
+        "size": 512
+      },
+      "prompt": "a photo of a white bird, simple white background, high quality, one complete bird, entire subject visible, empty space on all sides",
+      "sha256": "a346a077e089eb6889b90076c8d09af4533d7482f731e9f5a7ff07e31c36b2f9",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 0,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_0_framed_1.png",
+      "seed": 1,
+      "crop_info": {
+        "x0": 222,
+        "y0": 270,
+        "side": 197,
+        "size": 512
+      },
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "sha256": "99ca924110c0dd7710dc4e8dafbff7da0b2573902784f417ef0c36c92b829bc2",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 4,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_4_framed_1.png",
+      "seed": 69,
+      "crop_info": {
+        "x0": 126,
+        "y0": 91,
+        "side": 128,
+        "size": 512
+      },
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "sha256": "979be147eea5af9893644cdf2729ee47306daf3f336c992883462585b9b4b7e1",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 5,
+      "cls": "teddy bear",
+      "arm": "framed",
+      "filename": "h2_qd_8p_complex_001_5_framed_1.png",
+      "seed": 86,
+      "crop_info": {
+        "x0": -28,
+        "y0": 286,
+        "side": 240,
+        "size": 512
+      },
+      "prompt": "a photo of a golden teddy bear, simple white background, high quality, one complete teddy bear, entire subject visible, empty space on all sides",
+      "sha256": "b7f087d779918f3ebbac43b6b6c143f1b6c574c72d34dcb3857d279d27c88adc",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 3,
+      "cls": "sailboat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_3_framed_1.png",
+      "seed": 52,
+      "crop_info": {
+        "x0": -19,
+        "y0": 126,
+        "side": 163,
+        "size": 512
+      },
+      "prompt": "a photo of a black sailboat, simple white background, high quality, one complete sailboat, entire subject visible, empty space on all sides",
+      "sha256": "d2868acc4a1cc7d452585069f5528bfe84bddb76c4b2954f95a545053106e06c",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 6,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_6_framed_1.png",
+      "seed": 103,
+      "crop_info": {
+        "x0": 190,
+        "y0": 135,
+        "side": 187,
+        "size": 512
+      },
+      "prompt": "a photo of a black cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "sha256": "30dd4bb44820752b82b02c286eba079c89a52b03b4e438607511e527013a88a2",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "slot": 7,
+      "cls": "dog",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_000_7_framed_1.png",
+      "seed": 120,
+      "crop_info": {
+        "x0": 113,
+        "y0": 160,
+        "side": 170,
+        "size": 512
+      },
+      "prompt": "a photo of a dog, simple white background, high quality, one complete dog, entire subject visible, empty space on all sides",
+      "sha256": "bba8ba3a7b7ed659e2a5afe4edad559d42d76e464c2293d4e6b2f41ead32d976",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 1,
+      "cls": "truck",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_1_framed_1.png",
+      "seed": 18,
+      "crop_info": {
+        "x0": 369,
+        "y0": 190,
+        "side": 170,
+        "size": 512
+      },
+      "prompt": "a photo of a blue truck, simple white background, high quality, one complete truck, entire subject visible, empty space on all sides",
+      "sha256": "d4fa53b1407bf51ed5f68b4c5ed5ac73328e4bd058825d2eff7fce4ece6398a5",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 4,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_4_framed_1.png",
+      "seed": 69,
+      "crop_info": {
+        "x0": 282,
+        "y0": 264,
+        "side": 231,
+        "size": 512
+      },
+      "prompt": "a photo of a black cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "sha256": "817d572471361a583a39a7e0f2d8cf74f7d6a4f216b372b86840553730c1de94",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 5,
+      "cls": "cow",
+      "arm": "framed",
+      "filename": "h2_qd_8p_medium_001_5_framed_1.png",
+      "seed": 86,
+      "crop_info": {
+        "x0": 146,
+        "y0": 200,
+        "side": 196,
+        "size": 512
+      },
+      "prompt": "a photo of a big cow, simple white background, high quality, one complete cow, entire subject visible, empty space on all sides",
+      "sha256": "3addaa54ee929f7856aa9774aaa4f89f8df2f64f7b97b59248717bba8adfee67",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 3,
+      "cls": "bench",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_3_framed_1.png",
+      "seed": 52,
+      "crop_info": {
+        "x0": 316,
+        "y0": 226,
+        "side": 214,
+        "size": 512
+      },
+      "prompt": "a photo of a green bench, simple white background, high quality, one complete bench, entire subject visible, empty space on all sides",
+      "sha256": "70b5324896d412057d8e21c576797a5c233d495a47a35c68ede8d8e5c01a4646",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 5,
+      "cls": "bicycle",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_5_framed_1.png",
+      "seed": 86,
+      "crop_info": {
+        "x0": 46,
+        "y0": 173,
+        "side": 199,
+        "size": 512
+      },
+      "prompt": "a photo of a shiny bicycle, simple white background, high quality, one complete bicycle, entire subject visible, empty space on all sides",
+      "sha256": "2bd986f1266ed2bedc311d3c2b17b8c25e46bf9a5324e25e0762333f13f40f09",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 6,
+      "cls": "cat",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_6_framed_1.png",
+      "seed": 103,
+      "crop_info": {
+        "x0": 262,
+        "y0": 88,
+        "side": 155,
+        "size": 512
+      },
+      "prompt": "a photo of a gray cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+      "sha256": "444a329852a79abb569123fc6207de5f4c368c3ef2c125e0eeaf98cf2ead3a35",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "slot": 7,
+      "cls": "bicycle",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_000_7_framed_1.png",
+      "seed": 120,
+      "crop_info": {
+        "x0": 89,
+        "y0": 98,
+        "side": 160,
+        "size": 512
+      },
+      "prompt": "a photo of a white bicycle, simple white background, high quality, one complete bicycle, entire subject visible, empty space on all sides",
+      "sha256": "17cffb326398ffeab9c934de778666d4d4f73103d51898dcd28b2e2f8a2be5ab",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 5,
+      "cls": "rabbit",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_5_framed_1.png",
+      "seed": 86,
+      "crop_info": {
+        "x0": 92,
+        "y0": 285,
+        "side": 199,
+        "size": 512
+      },
+      "prompt": "a photo of a gray rabbit, simple white background, high quality, one complete rabbit, entire subject visible, empty space on all sides",
+      "sha256": "6ae96da30536c6987c39ce4ec7893cf0c4b33384ae9d73222228c15624cd8292",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 6,
+      "cls": "rabbit",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_6_framed_1.png",
+      "seed": 103,
+      "crop_info": {
+        "x0": 178,
+        "y0": 80,
+        "side": 163,
+        "size": 512
+      },
+      "prompt": "a photo of a big rabbit, simple white background, high quality, one complete rabbit, entire subject visible, empty space on all sides",
+      "sha256": "bb80433a98ae061a31ec8d44587393a30c8238c467d15262f1a9bc00ac0e201e",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": true,
+      "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 7,
+      "cls": "rabbit",
+      "arm": "framed",
+      "filename": "h2_qd_8p_simple_001_7_framed_1.png",
+      "seed": 120,
+      "crop_info": {
+        "x0": -2,
+        "y0": 122,
+        "side": 162,
+        "size": 512
+      },
+      "prompt": "a photo of a big rabbit, simple white background, high quality, one complete rabbit, entire subject visible, empty space on all sides",
+      "sha256": "83550221d38a4c7ade35b3dd2dbecc3f0b0eb6a0e93cc7ecd7c3dc454cfd23f7",
+      "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+      "reused": false
+    }
+  ]
+}

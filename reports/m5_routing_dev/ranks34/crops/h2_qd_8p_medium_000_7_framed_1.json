@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_000",
+  "slot": 7,
+  "cls": "dog",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_000_7_framed_1.png",
+  "seed": 120,
+  "crop_info": {
+    "x0": 113,
+    "y0": 160,
+    "side": 170,
+    "size": 512
+  },
+  "prompt": "a photo of a dog, simple white background, high quality, one complete dog, entire subject visible, empty space on all sides",
+  "sha256": "bba8ba3a7b7ed659e2a5afe4edad559d42d76e464c2293d4e6b2f41ead32d976",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

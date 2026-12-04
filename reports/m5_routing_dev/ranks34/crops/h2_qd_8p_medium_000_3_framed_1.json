@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_000",
+  "slot": 3,
+  "cls": "sailboat",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_000_3_framed_1.png",
+  "seed": 52,
+  "crop_info": {
+    "x0": -19,
+    "y0": 126,
+    "side": 163,
+    "size": 512
+  },
+  "prompt": "a photo of a black sailboat, simple white background, high quality, one complete sailboat, entire subject visible, empty space on all sides",
+  "sha256": "d2868acc4a1cc7d452585069f5528bfe84bddb76c4b2954f95a545053106e06c",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

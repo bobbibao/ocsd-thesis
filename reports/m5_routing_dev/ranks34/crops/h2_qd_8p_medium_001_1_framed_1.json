@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_001",
+  "slot": 1,
+  "cls": "truck",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_001_1_framed_1.png",
+  "seed": 18,
+  "crop_info": {
+    "x0": 369,
+    "y0": 190,
+    "side": 170,
+    "size": 512
+  },
+  "prompt": "a photo of a blue truck, simple white background, high quality, one complete truck, entire subject visible, empty space on all sides",
+  "sha256": "d4fa53b1407bf51ed5f68b4c5ed5ac73328e4bd058825d2eff7fce4ece6398a5",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

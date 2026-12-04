@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_000",
+  "slot": 8,
+  "cls": "bird",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_000_8_framed_1.png",
+  "seed": 137,
+  "crop_info": {
+    "x0": 368,
+    "y0": 260,
+    "side": 172,
+    "size": 512
+  },
+  "prompt": "a photo of a white bird, simple white background, high quality, one complete bird, entire subject visible, empty space on all sides",
+  "sha256": "a346a077e089eb6889b90076c8d09af4533d7482f731e9f5a7ff07e31c36b2f9",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

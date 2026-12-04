@@ -1,0 +1,24 @@
+{
+  "scope": "Prospectively fixed next-two-rank ablation on the same six H2 development scenes and two seeds.",
+  "baseline": "Full-scene pixels selected by the prior two-rank CLIP acceptance study, with its final GDINO slot identities.",
+  "route": "Take ranks three and four from the original eligible margin ordering, sorting ascending by margin and slot ID. Never rescore order. One attempt per rank.",
+  "proposal": "Seed-shared raw M2 draw index 1, original slot, margin 0.35, fixed frame text. Use GDINO/SAM, baseline mask-IoU placement, hard pixel insertion, no refinement.",
+  "protection": "Exclude the current target from the protection map. Protect every other currently GDINO-matched target sketch mask and detector box.",
+  "acceptance": "Apply an edit only if pixels change, the edited slot's CLIP margin (expected class cosine minus strongest other class/background cosine) strictly increases, and the full-scene GDINO .35 retains every previously matched ID including the edited slot. CLIP scoring is identical to the route, with text classes and crop geometry fixed. One proposal per slot, no resorting or retries.",
+  "scoring": "Seal all final PNG digests before scoring. Reproduce every previous matched slot for the starting images using full-scene OWLv2 at 0.30 and IoU 0.10. Report scene-macro OPR, paired gain/loss, and scene-bootstrap paired interval.",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "source_files": {
+    "choices.json": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+    "protocol.json": "767d633bdeecf6e2ec2bb6551b106761b1040fb1968c7ee2e374fc065a53586a",
+    "clip_accept_decisions.json": "71e23c9edfbc883ad8a88ffd54f45b761d12ad8647c7b5e50bab03407778d4b0",
+    "clip_accept_tree.json": "08bcf2d21bf544315575ac9fe362710b111638bc42fd555e2cd4e5c5a21dd6a3",
+    "clip_accept_protocol.json": "6a86f2d7a92877db8b3a4ab99d070dc870572c31124c7a3eb529f4861826ec5f"
+  },
+  "code_sha256": "c5c203902dd8386ec70bb959d6e3943477090b2de80909a767ca65fe3a96837e",
+  "reused_implementations": {
+    "clip_accept.py": "9e38ed6fec54f91aadae82b411db4cc8867f881b27a590efd22b9788423dfff1",
+    "repair.py": "b6a1c1cc11d0ab84f9ea74170f0f75eab63dede9b568b7f9acd93dc84cefbf25",
+    "clip_router.py": "099b72e005efffa4a16fe7b2f26b6a072ae9fee7278d259f0761ad437d2f50e4",
+    "donors.py": "29cdc6c42866b030bc0b77c9a4c8c9af5affc97777512d7d72b84525fd0e26b7"
+  }
+}

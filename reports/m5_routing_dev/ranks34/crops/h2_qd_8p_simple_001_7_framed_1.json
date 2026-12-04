@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_simple_001",
+  "slot": 7,
+  "cls": "rabbit",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_001_7_framed_1.png",
+  "seed": 120,
+  "crop_info": {
+    "x0": -2,
+    "y0": 122,
+    "side": 162,
+    "size": 512
+  },
+  "prompt": "a photo of a big rabbit, simple white background, high quality, one complete rabbit, entire subject visible, empty space on all sides",
+  "sha256": "83550221d38a4c7ade35b3dd2dbecc3f0b0eb6a0e93cc7ecd7c3dc454cfd23f7",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}
