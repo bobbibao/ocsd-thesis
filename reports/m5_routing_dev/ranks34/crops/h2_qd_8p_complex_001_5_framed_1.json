@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_001",
+  "slot": 5,
+  "cls": "teddy bear",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_001_5_framed_1.png",
+  "seed": 86,
+  "crop_info": {
+    "x0": -28,
+    "y0": 286,
+    "side": 240,
+    "size": 512
+  },
+  "prompt": "a photo of a golden teddy bear, simple white background, high quality, one complete teddy bear, entire subject visible, empty space on all sides",
+  "sha256": "b7f087d779918f3ebbac43b6b6c143f1b6c574c72d34dcb3857d279d27c88adc",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

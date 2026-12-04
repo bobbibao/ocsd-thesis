@@ -1,0 +1,395 @@
+{
+  "protocol_sha256": "e0c12f785b0d91670bbe9e9ea9b678b517f5b66b0d5df20153bc61d989df480a",
+  "final_manifest_sha256": "0fb540b5b32ce778e11ee1a4cead84a4965548d3feec70d571b04be50ac25a4f",
+  "decisions_sha256": "487a350f191b7d354e63590d3b62b6708d54388021eae716570d00af9cff3dc6",
+  "old_result_sha256": "7f4065894c97114bdda79ae0517501cb42cf339f1883227d62529620ae89c536",
+  "metrics": {
+    "baseline": {
+      "opr": 0.7696759259259259,
+      "raw": 80,
+      "requested": 104,
+      "gained": 0,
+      "lost": 0,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6666666666666667,
+          "delta": 0.0
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.6111111111111112,
+          "opr": 0.6111111111111112,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.9375,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.7777777777777778,
+          "opr": 0.7777777777777778,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.625,
+          "opr": 0.625,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "ranks34": {
+      "opr": 0.7789351851851852,
+      "raw": 81,
+      "requested": 104,
+      "gained": 1,
+      "lost": 0,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6666666666666667,
+          "delta": 0.0
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.6111111111111112,
+          "opr": 0.6111111111111112,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.9375,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.7777777777777778,
+          "opr": 0.8333333333333333,
+          "delta": 0.05555555555555547
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.625,
+          "opr": 0.625,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        0.0,
+        0.027777777777777735
+      ]
+    }
+  },
+  "attempts": 24,
+  "accepted": 11,
+  "unique_donors": 20,
+  "reused_donors": 7,
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ranks34": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "ranks34": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ranks34": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "ranks34": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [
+        1
+      ],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ranks34": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "ranks34": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "ranks34": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    }
+  ]
+}

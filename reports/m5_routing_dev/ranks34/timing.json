@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "lock",
+    "seconds": 0.928985,
+    "status": 0
+  },
+  {
+    "stage": "generate",
+    "seconds": 168.56461025,
+    "status": 0
+  },
+  {
+    "stage": "boxes",
+    "seconds": 21.408976334000016,
+    "status": 0
+  },
+  {
+    "stage": "masks",
+    "seconds": 80.82942016700002,
+    "status": 0
+  },
+  {
+    "stage": "prepare",
+    "seconds": 43.362690875,
+    "status": 0
+  },
+  {
+    "stage": "choose",
+    "seconds": 36.022475708,
+    "status": 0
+  },
+  {
+    "stage": "score",
+    "seconds": 18.683676790999982,
+    "status": 0
+  }
+]

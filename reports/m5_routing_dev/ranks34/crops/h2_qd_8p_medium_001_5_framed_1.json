@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_001",
+  "slot": 5,
+  "cls": "cow",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_001_5_framed_1.png",
+  "seed": 86,
+  "crop_info": {
+    "x0": 146,
+    "y0": 200,
+    "side": 196,
+    "size": 512
+  },
+  "prompt": "a photo of a big cow, simple white background, high quality, one complete cow, entire subject visible, empty space on all sides",
+  "sha256": "3addaa54ee929f7856aa9774aaa4f89f8df2f64f7b97b59248717bba8adfee67",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": false
+}

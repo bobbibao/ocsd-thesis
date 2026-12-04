@@ -1,0 +1,19 @@
+{
+  "sid": "h2_qd_8p_simple_000",
+  "slot": 6,
+  "cls": "cat",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_000_6_framed_1.png",
+  "seed": 103,
+  "crop_info": {
+    "x0": 262,
+    "y0": 88,
+    "side": 155,
+    "size": 512
+  },
+  "prompt": "a photo of a gray cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+  "sha256": "444a329852a79abb569123fc6207de5f4c368c3ef2c125e0eeaf98cf2ead3a35",
+  "choices_sha256": "7e3a2d5657b2d5ae813565c0fb800e8ef6014d4aaa1de1cf3d3a38fb82150609",
+  "reused": true,
+  "source_choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178"
+}
