@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_simple_000",
+  "slot": 1,
+  "cls": "bicycle",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_000_1_framed_1.png",
+  "seed": 18,
+  "crop_info": {
+    "x0": 172,
+    "y0": 171,
+    "side": 196,
+    "size": 512
+  },
+  "prompt": "a photo of a white bicycle, simple white background, high quality, one complete bicycle, entire subject visible, empty space on all sides",
+  "sha256": "9b3e539028c0662e0181b0988ba2643f7aec712d400b797209627f1b81e11086",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

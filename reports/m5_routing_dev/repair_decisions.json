@@ -1,0 +1,1888 @@
+{
+  "protocol_sha256": "96f1c11e37da6d9293b03a993dc1d5a9359b1e4651851b97f1247a2f25168f14",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "cases": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "source_sha256": "355001becf599cde1f1bca7ed3ddd0bce4bd19c70bf7b2b714e7d5e01b3c5f97",
+      "selected": [
+        1,
+        5
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 1,
+            "cls": "tree",
+            "crop_sha256": "e41b1893976f05fdc1689389a6e4ec3172653966b81cb2c782a6985b81967712",
+            "mask_sha256": "5a5578bed8c84d37faf00feead735166042180de46e5f79d69ca7b5caeb8af18",
+            "covered": 2713,
+            "allowed": 705,
+            "changed_pixels": 705,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5438719463447519,
+            "score_proposed": 1.543022577750005,
+            "passes": false
+          },
+          {
+            "slot": 5,
+            "cls": "truck",
+            "crop_sha256": "b68d780c3f2712d71d0a840bd40f06a078865b532d01b0d8311cc8fcbc56e970",
+            "mask_sha256": "8dee86f4e5af7a657ba5e3e44853cb8ceece0ea336b63f4bdab179e0b6c44245",
+            "covered": 1899,
+            "allowed": 693,
+            "changed_pixels": 693,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5438719463447519,
+            "score_proposed": 1.544594465515636,
+            "passes": true
+          }
+        ],
+        "final_sha256": "ce3e0fff8de492aec2467fb2a194afb40b5d7199e81a80a5201f361c9d63c4d0"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 1,
+            "cls": "tree",
+            "crop_sha256": "e41b1893976f05fdc1689389a6e4ec3172653966b81cb2c782a6985b81967712",
+            "mask_sha256": "5a5578bed8c84d37faf00feead735166042180de46e5f79d69ca7b5caeb8af18",
+            "covered": 2713,
+            "allowed": 705,
+            "changed_pixels": 705,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5438719463447519,
+            "score_proposed": 1.543022577750005,
+            "passes": false
+          },
+          {
+            "slot": 5,
+            "cls": "truck",
+            "crop_sha256": "b68d780c3f2712d71d0a840bd40f06a078865b532d01b0d8311cc8fcbc56e970",
+            "mask_sha256": "8dee86f4e5af7a657ba5e3e44853cb8ceece0ea336b63f4bdab179e0b6c44245",
+            "covered": 1899,
+            "allowed": 693,
+            "changed_pixels": 693,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.543022577750005,
+            "score_proposed": 1.54400355213477,
+            "passes": true
+          }
+        ],
+        "final_sha256": "92f649c209f4777dc43c0fcb57256f41028aa179b324f2f9f4a579bad7ffe783"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "source_sha256": "d8c2db508e7638d7fded72f5d67bb7801af5f93383ba719f84176d327c046ab3",
+      "selected": [
+        7,
+        5
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 7,
+            "cls": "tree",
+            "crop_sha256": "c8c4c1719b31ff948ac9a4e61398090abba7f95e7ea9ad3bfc940317212028b3",
+            "mask_sha256": "51fe2ac7e226e825b00bf696ce9ae6495afdd1571fea5bae0d0bc441374ea824",
+            "covered": 4444,
+            "allowed": 3880,
+            "changed_pixels": 3879,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4675396413578194,
+            "score_proposed": 1.4675220471530157,
+            "passes": false
+          },
+          {
+            "slot": 5,
+            "cls": "truck",
+            "crop_sha256": "b68d780c3f2712d71d0a840bd40f06a078865b532d01b0d8311cc8fcbc56e970",
+            "mask_sha256": "8dee86f4e5af7a657ba5e3e44853cb8ceece0ea336b63f4bdab179e0b6c44245",
+            "covered": 1899,
+            "allowed": 297,
+            "changed_pixels": 297,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4675396413578194,
+            "score_proposed": 1.43985139907006,
+            "passes": false
+          }
+        ],
+        "final_sha256": "44f5e63596060554bc5136bf7135f39b52f2ba426a402062cfd92b29ad42bb47"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 7,
+            "cls": "tree",
+            "crop_sha256": "c8c4c1719b31ff948ac9a4e61398090abba7f95e7ea9ad3bfc940317212028b3",
+            "mask_sha256": "51fe2ac7e226e825b00bf696ce9ae6495afdd1571fea5bae0d0bc441374ea824",
+            "covered": 4444,
+            "allowed": 3880,
+            "changed_pixels": 3879,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4675396413578194,
+            "score_proposed": 1.4675220471530157,
+            "passes": false
+          },
+          {
+            "slot": 5,
+            "cls": "truck",
+            "crop_sha256": "b68d780c3f2712d71d0a840bd40f06a078865b532d01b0d8311cc8fcbc56e970",
+            "mask_sha256": "8dee86f4e5af7a657ba5e3e44853cb8ceece0ea336b63f4bdab179e0b6c44245",
+            "covered": 1899,
+            "allowed": 297,
+            "changed_pixels": 297,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4675220471530157,
+            "score_proposed": 1.4675531537648157,
+            "passes": true
+          }
+        ],
+        "final_sha256": "7e991fa0e83c0779114fbb4047bf55e915f7294728c51603709fe79241dbe97a"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "source_sha256": "c7bd4211458dd5de6089bfb2fdde4452c9a0fdf97632baf36f6e217de84636eb",
+      "selected": [
+        8,
+        6
+      ],
+      "original_gdino": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 8,
+            "cls": "dog",
+            "crop_sha256": "5ae1478590faa53161b7429d82470b153556f9b2720ada80e47a6bede1981e3f",
+            "mask_sha256": "2e78c94fc6f737918d751d7c3c9ce8981208af1b5b2047f92d4494600679ef53",
+            "covered": 2691,
+            "allowed": 2342,
+            "changed_pixels": 2342,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.087248494828025,
+            "score_proposed": 0.8979337710438389,
+            "passes": false
+          },
+          {
+            "slot": 6,
+            "cls": "chair",
+            "crop_sha256": "20b637941ed5c76b5ca8b64227674a78c0f66c0757a79a26588986c8fd2fc138",
+            "mask_sha256": "6fd68328a643de3ce2d290b1df1a2261384a789d63cc2592592ab87efb0ccef4",
+            "covered": 3810,
+            "allowed": 3101,
+            "changed_pixels": 3101,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.087248494828025,
+            "score_proposed": 1.0916848610662733,
+            "passes": true
+          }
+        ],
+        "final_sha256": "8ac4995a5d61d4ece7705a4579b67b7f7b5701c6133c68c7577c0bd62ed6630a"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 8,
+            "cls": "dog",
+            "crop_sha256": "5ae1478590faa53161b7429d82470b153556f9b2720ada80e47a6bede1981e3f",
+            "mask_sha256": "2e78c94fc6f737918d751d7c3c9ce8981208af1b5b2047f92d4494600679ef53",
+            "covered": 2691,
+            "allowed": 2342,
+            "changed_pixels": 2342,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.087248494828025,
+            "score_proposed": 0.8979337710438389,
+            "passes": false
+          },
+          {
+            "slot": 6,
+            "cls": "chair",
+            "crop_sha256": "20b637941ed5c76b5ca8b64227674a78c0f66c0757a79a26588986c8fd2fc138",
+            "mask_sha256": "6fd68328a643de3ce2d290b1df1a2261384a789d63cc2592592ab87efb0ccef4",
+            "covered": 3810,
+            "allowed": 3810,
+            "changed_pixels": 3810,
+            "before": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 0.8979337710438389,
+            "score_proposed": 1.102592073104991,
+            "passes": true
+          }
+        ],
+        "final_sha256": "74bbf315263ebb0f5610b95d3fd876f587c893fd7c69476636682a1a56c8642e"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "source_sha256": "48b9a84709baeb29406fb63163c9416bb2c0002c41f880aba7e9aaaa04d667d9",
+      "selected": [
+        8,
+        0
+      ],
+      "original_gdino": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 8,
+            "cls": "dog",
+            "crop_sha256": "5ae1478590faa53161b7429d82470b153556f9b2720ada80e47a6bede1981e3f",
+            "mask_sha256": "2e78c94fc6f737918d751d7c3c9ce8981208af1b5b2047f92d4494600679ef53",
+            "covered": 2691,
+            "allowed": 2322,
+            "changed_pixels": 2322,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.1257536512252386,
+            "score_proposed": 1.1246774203950805,
+            "passes": false
+          },
+          {
+            "slot": 0,
+            "cls": "cat",
+            "crop_sha256": "99ca924110c0dd7710dc4e8dafbff7da0b2573902784f417ef0c36c92b829bc2",
+            "mask_sha256": "8c51dcf651d37edf64430421e51024d1e2f7fa83ab8431fa11060a70ec708e61",
+            "covered": 28433,
+            "allowed": 12586,
+            "changed_pixels": 12586,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.1257536512252386,
+            "score_proposed": 1.1230973845516303,
+            "passes": false
+          }
+        ],
+        "final_sha256": "d867ec87768bec60ec50c91d89a2ecdf6806900b83eec0a4b2af242ff3c9e28b"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 8,
+            "cls": "dog",
+            "crop_sha256": "5ae1478590faa53161b7429d82470b153556f9b2720ada80e47a6bede1981e3f",
+            "mask_sha256": "2e78c94fc6f737918d751d7c3c9ce8981208af1b5b2047f92d4494600679ef53",
+            "covered": 2691,
+            "allowed": 2322,
+            "changed_pixels": 2322,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.1257536512252386,
+            "score_proposed": 1.1246774203950805,
+            "passes": false
+          },
+          {
+            "slot": 0,
+            "cls": "cat",
+            "crop_sha256": "99ca924110c0dd7710dc4e8dafbff7da0b2573902784f417ef0c36c92b829bc2",
+            "mask_sha256": "8c51dcf651d37edf64430421e51024d1e2f7fa83ab8431fa11060a70ec708e61",
+            "covered": 28433,
+            "allowed": 12657,
+            "changed_pixels": 12657,
+            "before": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.1246774203950805,
+            "score_proposed": 1.1218876187602005,
+            "passes": false
+          }
+        ],
+        "final_sha256": "48df275503fded6d0ba4f92cd6ad42b19fdcb2cb659c270f38e20ca458347789"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "source_sha256": "110e41c42943ecfac95e508fded1f6c96c9039d08e2e2d60a974b8f2e22c471d",
+      "selected": [
+        2,
+        4
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "dog",
+            "crop_sha256": "2ade30ef8620a3716a33379975f9077adc9a5b8d55ee97441c93b7928792befc",
+            "mask_sha256": "213cb87e67252cdbf3159d879a9e6930186f2150c32d364219436ef9a0716394",
+            "covered": 7731,
+            "allowed": 3402,
+            "changed_pixels": 3402,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.648158958734365,
+            "score_proposed": 1.6441237289224861,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "cc0c3ab188cb195b1f3e0750627b78bf61ac180c57951647babfcaf82fb191a4",
+            "mask_sha256": "3b163ed6312db7672d683ec2e0741b2062bff5add294fa282a04f69b55158a7d",
+            "covered": 10768,
+            "allowed": 10764,
+            "changed_pixels": 10764,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.648158958734365,
+            "score_proposed": 1.6291133832830833,
+            "passes": false
+          }
+        ],
+        "final_sha256": "cd4842cb7a1339291e69e6f6921f1755f2297665c999ede9d835b417d9e1bf0c"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "dog",
+            "crop_sha256": "2ade30ef8620a3716a33379975f9077adc9a5b8d55ee97441c93b7928792befc",
+            "mask_sha256": "213cb87e67252cdbf3159d879a9e6930186f2150c32d364219436ef9a0716394",
+            "covered": 7731,
+            "allowed": 3402,
+            "changed_pixels": 3402,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.648158958734365,
+            "score_proposed": 1.6441237289224861,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "cc0c3ab188cb195b1f3e0750627b78bf61ac180c57951647babfcaf82fb191a4",
+            "mask_sha256": "3b163ed6312db7672d683ec2e0741b2062bff5add294fa282a04f69b55158a7d",
+            "covered": 10768,
+            "allowed": 10764,
+            "changed_pixels": 10764,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.6441237289224861,
+            "score_proposed": 1.625020628126054,
+            "passes": false
+          }
+        ],
+        "final_sha256": "aa3c37a325f29251383387f334939e58afe9638b90c5430b46366bcf1eeb7135"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "source_sha256": "b5b635ef3f370857d105a109f356f2067a39099e95f60bcb78c701a5737110eb",
+      "selected": [
+        2,
+        4
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "dog",
+            "crop_sha256": "2ade30ef8620a3716a33379975f9077adc9a5b8d55ee97441c93b7928792befc",
+            "mask_sha256": "213cb87e67252cdbf3159d879a9e6930186f2150c32d364219436ef9a0716394",
+            "covered": 7731,
+            "allowed": 3428,
+            "changed_pixels": 3428,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "score_before": 1.6198126350339463,
+            "score_proposed": 1.3578966217076178,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "cc0c3ab188cb195b1f3e0750627b78bf61ac180c57951647babfcaf82fb191a4",
+            "mask_sha256": "3b163ed6312db7672d683ec2e0741b2062bff5add294fa282a04f69b55158a7d",
+            "covered": 10768,
+            "allowed": 10768,
+            "changed_pixels": 10768,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "score_before": 1.6198126350339463,
+            "score_proposed": 1.321601972133158,
+            "passes": false
+          }
+        ],
+        "final_sha256": "b63f9ba8e63ac8a99e91a30b52083d582fdfba4af7098766ebba06758fae9f7c"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "dog",
+            "crop_sha256": "2ade30ef8620a3716a33379975f9077adc9a5b8d55ee97441c93b7928792befc",
+            "mask_sha256": "213cb87e67252cdbf3159d879a9e6930186f2150c32d364219436ef9a0716394",
+            "covered": 7731,
+            "allowed": 3428,
+            "changed_pixels": 3428,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "score_before": 1.6198126350339463,
+            "score_proposed": 1.3578966217076178,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "cc0c3ab188cb195b1f3e0750627b78bf61ac180c57951647babfcaf82fb191a4",
+            "mask_sha256": "3b163ed6312db7672d683ec2e0741b2062bff5add294fa282a04f69b55158a7d",
+            "covered": 10768,
+            "allowed": 10768,
+            "changed_pixels": 10768,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "score_before": 1.3578966217076178,
+            "score_proposed": 1.3164990197027384,
+            "passes": false
+          }
+        ],
+        "final_sha256": "ef385e2e5c5abc527b62f13631711e24c075fd767343a760251b1f276e7273cb"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "source_sha256": "a37ca84f71dd0559d32bcdf7bd7379b8d440e0af0aa8bb1cb54762c0d9263146",
+      "selected": [
+        2,
+        4
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "truck",
+            "crop_sha256": "77fc6704e26ce7bd313520ced33111ab35333c67bf130da183e1f3f30ebcc623",
+            "mask_sha256": "55334e5073305dba9496ba913b8f5c7abcda7050b1a0a3d0a8f1e7d8ad7dff6d",
+            "covered": 4934,
+            "allowed": 3159,
+            "changed_pixels": 3159,
+            "before": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4062015626604445,
+            "score_proposed": 1.4052111675648593,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "817d572471361a583a39a7e0f2d8cf74f7d6a4f216b372b86840553730c1de94",
+            "mask_sha256": "987cbd36de6f5e0877e4a8f1f1a3e3a843aba4d8bc4ce1bb63d13da590732fec",
+            "covered": 13935,
+            "allowed": 11041,
+            "changed_pixels": 11039,
+            "before": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4062015626604445,
+            "score_proposed": 1.1848356625557461,
+            "passes": false
+          }
+        ],
+        "final_sha256": "a37ca84f71dd0559d32bcdf7bd7379b8d440e0af0aa8bb1cb54762c0d9263146"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 2,
+            "cls": "truck",
+            "crop_sha256": "77fc6704e26ce7bd313520ced33111ab35333c67bf130da183e1f3f30ebcc623",
+            "mask_sha256": "55334e5073305dba9496ba913b8f5c7abcda7050b1a0a3d0a8f1e7d8ad7dff6d",
+            "covered": 4934,
+            "allowed": 3159,
+            "changed_pixels": 3159,
+            "before": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4062015626604445,
+            "score_proposed": 1.4052111675648593,
+            "passes": false
+          },
+          {
+            "slot": 4,
+            "cls": "cat",
+            "crop_sha256": "817d572471361a583a39a7e0f2d8cf74f7d6a4f216b372b86840553730c1de94",
+            "mask_sha256": "987cbd36de6f5e0877e4a8f1f1a3e3a843aba4d8bc4ce1bb63d13da590732fec",
+            "covered": 13935,
+            "allowed": 10954,
+            "changed_pixels": 10952,
+            "before": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.4052111675648593,
+            "score_proposed": 1.1294625293862852,
+            "passes": false
+          }
+        ],
+        "final_sha256": "e737d4070a97c2e5c73cd3f226909ffe0b7203876a9740bcd67151da1a95b0bf"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "source_sha256": "dc3cf61149a9d0f1e9e45b0d1904807af552655fddfc115afaf7dfe5ebd24c33",
+      "selected": [
+        3,
+        2
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 3,
+            "cls": "tree",
+            "crop_sha256": "8f343ff553f3c34cb26c3fa1ff28186966bb62220c111ea9f20a40e65607344b",
+            "mask_sha256": "820c485080c6c220684b76ce2514370cc8aa182a5110b4c61aa7f411f50f4682",
+            "covered": 5445,
+            "allowed": 2790,
+            "changed_pixels": 2790,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912872856341727,
+            "score_proposed": 1.5903412829471837,
+            "passes": false
+          },
+          {
+            "slot": 2,
+            "cls": "truck",
+            "crop_sha256": "77fc6704e26ce7bd313520ced33111ab35333c67bf130da183e1f3f30ebcc623",
+            "mask_sha256": "55334e5073305dba9496ba913b8f5c7abcda7050b1a0a3d0a8f1e7d8ad7dff6d",
+            "covered": 4934,
+            "allowed": 2631,
+            "changed_pixels": 2631,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912872856341727,
+            "score_proposed": 1.5910458930335412,
+            "passes": false
+          }
+        ],
+        "final_sha256": "4034e324d10b31b2e65209abd034be85782437d5b9bac4f810ccd4908a021ec2"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 3,
+            "cls": "tree",
+            "crop_sha256": "8f343ff553f3c34cb26c3fa1ff28186966bb62220c111ea9f20a40e65607344b",
+            "mask_sha256": "820c485080c6c220684b76ce2514370cc8aa182a5110b4c61aa7f411f50f4682",
+            "covered": 5445,
+            "allowed": 2790,
+            "changed_pixels": 2790,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912872856341727,
+            "score_proposed": 1.5903412829471837,
+            "passes": false
+          },
+          {
+            "slot": 2,
+            "cls": "truck",
+            "crop_sha256": "77fc6704e26ce7bd313520ced33111ab35333c67bf130da183e1f3f30ebcc623",
+            "mask_sha256": "55334e5073305dba9496ba913b8f5c7abcda7050b1a0a3d0a8f1e7d8ad7dff6d",
+            "covered": 4934,
+            "allowed": 2660,
+            "changed_pixels": 2660,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5903412829471837,
+            "score_proposed": 1.5908117070649335,
+            "passes": true
+          }
+        ],
+        "final_sha256": "af6a88f3775f0976e70ff8a70baf10ad239759ddb5741e3a843a8aedc1263113"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "source_sha256": "4f19643380030c4a60e3c2acda8ab6ae2ded10954c1b92c8aff401900c11671f",
+      "selected": [
+        6,
+        3
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 6,
+            "cls": "cat",
+            "crop_sha256": "444a329852a79abb569123fc6207de5f4c368c3ef2c125e0eeaf98cf2ead3a35",
+            "mask_sha256": "e3d70d597051c11503de39d8433f40b06893e7b400a35cb490e89890c2f2e891",
+            "covered": 1668,
+            "allowed": 1668,
+            "changed_pixels": 1668,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5431730353429198,
+            "score_proposed": 1.5422684253051724,
+            "passes": false
+          },
+          {
+            "slot": 3,
+            "cls": "bench",
+            "crop_sha256": "70b5324896d412057d8e21c576797a5c233d495a47a35c68ede8d8e5c01a4646",
+            "mask_sha256": "f8a40a5528845877ee4e464acb4ad8223c07e6930f95d3a81f6166fefcbb7511",
+            "covered": 5496,
+            "allowed": 5496,
+            "changed_pixels": 5496,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5431730353429198,
+            "score_proposed": 1.54180659454453,
+            "passes": false
+          }
+        ],
+        "final_sha256": "c6dbbeedc7dd6a29383a176aa9b3cb5eb52772026e6dfa622bce3a30112ec7a0"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 6,
+            "cls": "cat",
+            "crop_sha256": "444a329852a79abb569123fc6207de5f4c368c3ef2c125e0eeaf98cf2ead3a35",
+            "mask_sha256": "e3d70d597051c11503de39d8433f40b06893e7b400a35cb490e89890c2f2e891",
+            "covered": 1668,
+            "allowed": 1668,
+            "changed_pixels": 1668,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5431730353429198,
+            "score_proposed": 1.5422684253051724,
+            "passes": false
+          },
+          {
+            "slot": 3,
+            "cls": "bench",
+            "crop_sha256": "70b5324896d412057d8e21c576797a5c233d495a47a35c68ede8d8e5c01a4646",
+            "mask_sha256": "f8a40a5528845877ee4e464acb4ad8223c07e6930f95d3a81f6166fefcbb7511",
+            "covered": 5496,
+            "allowed": 5496,
+            "changed_pixels": 5496,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5422684253051724,
+            "score_proposed": 1.5411376637330552,
+            "passes": false
+          }
+        ],
+        "final_sha256": "b9b696c1c72d995502f5cf47e2523ec3331ff49c97409348cc0d5886abf9fd39"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "source_sha256": "14bd86fd4ffa6c000af78f98c1dadaf7c4bc514be46a086e6a5868c4229df3d8",
+      "selected": [
+        7,
+        1
+      ],
+      "original_gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 7,
+            "cls": "bicycle",
+            "crop_sha256": "17cffb326398ffeab9c934de778666d4d4f73103d51898dcd28b2e2f8a2be5ab",
+            "mask_sha256": "025c6280111e5ea79cc6c5abebc9d071648a0619f0f7a95c9b6dce9749aec252",
+            "covered": 2912,
+            "allowed": 2900,
+            "changed_pixels": 2900,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912745598916038,
+            "score_proposed": 1.5718609321952235,
+            "passes": false
+          },
+          {
+            "slot": 1,
+            "cls": "bicycle",
+            "crop_sha256": "9b3e539028c0662e0181b0988ba2643f7aec712d400b797209627f1b81e11086",
+            "mask_sha256": "09e78a024b86d75fd5e7c20785933ce54c42ffa61bed84aee9a8802389aeaaab",
+            "covered": 4004,
+            "allowed": 3982,
+            "changed_pixels": 3982,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912745598916038,
+            "score_proposed": 1.562483839408355,
+            "passes": false
+          }
+        ],
+        "final_sha256": "660d8ec59a5219bd0a0c0b6357feba1e80c65908d5a3d0298435888ed450a69a"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 7,
+            "cls": "bicycle",
+            "crop_sha256": "17cffb326398ffeab9c934de778666d4d4f73103d51898dcd28b2e2f8a2be5ab",
+            "mask_sha256": "025c6280111e5ea79cc6c5abebc9d071648a0619f0f7a95c9b6dce9749aec252",
+            "covered": 2912,
+            "allowed": 2900,
+            "changed_pixels": 2900,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5912745598916038,
+            "score_proposed": 1.5718609321952235,
+            "passes": false
+          },
+          {
+            "slot": 1,
+            "cls": "bicycle",
+            "crop_sha256": "9b3e539028c0662e0181b0988ba2643f7aec712d400b797209627f1b81e11086",
+            "mask_sha256": "09e78a024b86d75fd5e7c20785933ce54c42ffa61bed84aee9a8802389aeaaab",
+            "covered": 4004,
+            "allowed": 3982,
+            "changed_pixels": 3982,
+            "before": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "proposed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "score_before": 1.5718609321952235,
+            "score_proposed": 1.5726683130717827,
+            "passes": true
+          }
+        ],
+        "final_sha256": "940db45397326735314b27a3fdd7ee954670981b597cb8fae795fda485c51532"
+      },
+      "gdino_calls_including_diagnostic": 4
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "source_sha256": "b0f39304580b850a56835dc07e7cd7c4c9d34f078167bd54df578d760cc57a33",
+      "selected": [
+        4,
+        3
+      ],
+      "original_gdino": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 4,
+            "cls": "dog",
+            "crop_sha256": "2df544c57fde7a2fa5088ade0d5c24f19df970e2875844cab8327132f25594da",
+            "mask_sha256": "21aa37ea42feeb2ae1b1c312b2683426b8311746b0ac5bc940225d63f9f30a19",
+            "covered": 4003,
+            "allowed": 4003,
+            "changed_pixels": 4003,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.3489168109789464,
+            "score_proposed": 1.3773313918918269,
+            "passes": true
+          },
+          {
+            "slot": 3,
+            "cls": "bear",
+            "crop_sha256": "1eea5e7417e0514ec8f06ed7b1d3a98f063eb096d97159db3688bc2542b18020",
+            "mask_sha256": "8f8bbaaff99030e8c962aee832123c133db1496c801464177076426e0afd78f7",
+            "covered": 3882,
+            "allowed": 3539,
+            "changed_pixels": 3539,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.3773313918918269,
+            "score_proposed": 0.7894491389268101,
+            "passes": false
+          }
+        ],
+        "final_sha256": "4222e796741349f042ef1e5e28ac8c23d976d79d8e771626db8da4ecaca43162"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 4,
+            "cls": "dog",
+            "crop_sha256": "2df544c57fde7a2fa5088ade0d5c24f19df970e2875844cab8327132f25594da",
+            "mask_sha256": "21aa37ea42feeb2ae1b1c312b2683426b8311746b0ac5bc940225d63f9f30a19",
+            "covered": 4003,
+            "allowed": 4003,
+            "changed_pixels": 4003,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.3489168109789464,
+            "score_proposed": 1.3773313918918269,
+            "passes": true
+          },
+          {
+            "slot": 3,
+            "cls": "bear",
+            "crop_sha256": "1eea5e7417e0514ec8f06ed7b1d3a98f063eb096d97159db3688bc2542b18020",
+            "mask_sha256": "8f8bbaaff99030e8c962aee832123c133db1496c801464177076426e0afd78f7",
+            "covered": 3882,
+            "allowed": 3539,
+            "changed_pixels": 3539,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.3773313918918269,
+            "score_proposed": 0.7894491389268101,
+            "passes": false
+          }
+        ],
+        "final_sha256": "417e2915ab77df7f8cd8614a144fe262bc453e7375d2d40829e320ccbe72f488"
+      },
+      "gdino_calls_including_diagnostic": 3
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "source_sha256": "47edc165d398808fa6f96ed5010907234fde600110d861c743a0b672deee41c5",
+      "selected": [
+        3,
+        6
+      ],
+      "original_gdino": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "strict": {
+        "attempts": [
+          {
+            "slot": 3,
+            "cls": "bear",
+            "crop_sha256": "1eea5e7417e0514ec8f06ed7b1d3a98f063eb096d97159db3688bc2542b18020",
+            "mask_sha256": "8f8bbaaff99030e8c962aee832123c133db1496c801464177076426e0afd78f7",
+            "covered": 3882,
+            "allowed": 3566,
+            "changed_pixels": 3566,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.383318814272124,
+            "score_proposed": 0.791061243076294,
+            "passes": false
+          },
+          {
+            "slot": 6,
+            "cls": "rabbit",
+            "crop_sha256": "bb80433a98ae061a31ec8d44587393a30c8238c467d15262f1a9bc00ac0e201e",
+            "mask_sha256": "6e7984381f47cebc3e445c403b3e9a9dd64cd346b140c93dfdc440f76ca5ae75",
+            "covered": 4266,
+            "allowed": 4017,
+            "changed_pixels": 4017,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.383318814272124,
+            "score_proposed": 1.0732117191380857,
+            "passes": false
+          }
+        ],
+        "final_sha256": "47edc165d398808fa6f96ed5010907234fde600110d861c743a0b672deee41c5"
+      },
+      "always": {
+        "attempts": [
+          {
+            "slot": 3,
+            "cls": "bear",
+            "crop_sha256": "1eea5e7417e0514ec8f06ed7b1d3a98f063eb096d97159db3688bc2542b18020",
+            "mask_sha256": "8f8bbaaff99030e8c962aee832123c133db1496c801464177076426e0afd78f7",
+            "covered": 3882,
+            "allowed": 3566,
+            "changed_pixels": 3566,
+            "before": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "score_before": 1.383318814272124,
+            "score_proposed": 0.791061243076294,
+            "passes": false
+          },
+          {
+            "slot": 6,
+            "cls": "rabbit",
+            "crop_sha256": "bb80433a98ae061a31ec8d44587393a30c8238c467d15262f1a9bc00ac0e201e",
+            "mask_sha256": "6e7984381f47cebc3e445c403b3e9a9dd64cd346b140c93dfdc440f76ca5ae75",
+            "covered": 4266,
+            "allowed": 4049,
+            "changed_pixels": 4049,
+            "before": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "proposed": [
+              0,
+              1,
+              5,
+              6,
+              7
+            ],
+            "score_before": 0.791061243076294,
+            "score_proposed": 0.7829811535356016,
+            "passes": false
+          }
+        ],
+        "final_sha256": "4e53b30f8aa6ea5bf4ef6980ea6a0c373e01bfc47605d9d9536084e9655e3cce"
+      },
+      "gdino_calls_including_diagnostic": 4
+    }
+  ]
+}

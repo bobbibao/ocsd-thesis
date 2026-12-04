@@ -1,0 +1,32 @@
+[
+  {
+    "module": "repair",
+    "stage": "repair",
+    "seconds": 47.73550224999781,
+    "exit_code": 0
+  },
+  {
+    "module": "clip_accept",
+    "stage": "prepare",
+    "seconds": 48.88077083299868,
+    "exit_code": 0
+  },
+  {
+    "module": "clip_accept",
+    "stage": "choose",
+    "seconds": 40.334160083992174,
+    "exit_code": 0
+  },
+  {
+    "module": "repair",
+    "stage": "score",
+    "seconds": 21.97415691698552,
+    "exit_code": 0
+  },
+  {
+    "module": "clip_accept",
+    "stage": "score",
+    "seconds": 16.94879191601649,
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_000",
+  "slot": 7,
+  "cls": "tree",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_000_7_framed_1.png",
+  "seed": 120,
+  "crop_info": {
+    "x0": 363,
+    "y0": 304,
+    "side": 199,
+    "size": 512
+  },
+  "prompt": "a photo of a green tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+  "sha256": "c8c4c1719b31ff948ac9a4e61398090abba7f95e7ea9ad3bfc940317212028b3",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

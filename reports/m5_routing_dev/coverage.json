@@ -1,0 +1,179 @@
+{
+  "selection_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "external_sha256": "26299cc6c3dc68c1f5b497ea90cc7c3972829b0db44631e12cf05ab8081593d7",
+  "images": 12,
+  "raw_before": 76,
+  "remaining_misses": 28,
+  "remaining_eligible_misses": 21,
+  "newly_targeted_misses": 12,
+  "previously_matched_at_risk": 12,
+  "precision": 0.5,
+  "eligible_recall": 0.5714285714285714,
+  "remaining_recall": 0.42857142857142855,
+  "starting_opr": 0.7326388888888888,
+  "perfect_repair_without_losses_if_only_selected_slots_change": 0.8472222222222222,
+  "details": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "selected": [
+        1,
+        5
+      ],
+      "already_matched": [
+        5
+      ],
+      "missed_selected": [
+        1
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "selected": [
+        5,
+        7
+      ],
+      "already_matched": [
+        7
+      ],
+      "missed_selected": [
+        5
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "selected": [
+        6,
+        8
+      ],
+      "already_matched": [],
+      "missed_selected": [
+        6,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "selected": [
+        0,
+        8
+      ],
+      "already_matched": [
+        0
+      ],
+      "missed_selected": [
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "selected": [
+        2,
+        4
+      ],
+      "already_matched": [
+        2,
+        4
+      ],
+      "missed_selected": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "selected": [
+        2,
+        4
+      ],
+      "already_matched": [
+        2,
+        4
+      ],
+      "missed_selected": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "selected": [
+        2,
+        4
+      ],
+      "already_matched": [
+        4
+      ],
+      "missed_selected": [
+        2
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "selected": [
+        2,
+        3
+      ],
+      "already_matched": [],
+      "missed_selected": [
+        2,
+        3
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "selected": [
+        3,
+        6
+      ],
+      "already_matched": [
+        3
+      ],
+      "missed_selected": [
+        6
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "selected": [
+        1,
+        7
+      ],
+      "already_matched": [
+        1,
+        7
+      ],
+      "missed_selected": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "selected": [
+        3,
+        4
+      ],
+      "already_matched": [],
+      "missed_selected": [
+        3,
+        4
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "selected": [
+        3,
+        6
+      ],
+      "already_matched": [
+        6
+      ],
+      "missed_selected": [
+        3
+      ]
+    }
+  ]
+}

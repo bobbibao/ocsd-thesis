@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_000",
+  "slot": 1,
+  "cls": "tree",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_000_1_framed_1.png",
+  "seed": 18,
+  "crop_info": {
+    "x0": 104,
+    "y0": 146,
+    "side": 144,
+    "size": 512
+  },
+  "prompt": "a photo of a leafy tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+  "sha256": "e41b1893976f05fdc1689389a6e4ec3172653966b81cb2c782a6985b81967712",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

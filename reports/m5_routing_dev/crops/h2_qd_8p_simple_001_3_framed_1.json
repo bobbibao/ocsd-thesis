@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_simple_001",
+  "slot": 3,
+  "cls": "bear",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_001_3_framed_1.png",
+  "seed": 52,
+  "crop_info": {
+    "x0": 182,
+    "y0": 169,
+    "side": 162,
+    "size": 512
+  },
+  "prompt": "a photo of a bear, simple white background, high quality, one complete bear, entire subject visible, empty space on all sides",
+  "sha256": "1eea5e7417e0514ec8f06ed7b1d3a98f063eb096d97159db3688bc2542b18020",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

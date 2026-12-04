@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_001",
+  "slot": 3,
+  "cls": "tree",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_001_3_framed_1.png",
+  "seed": 52,
+  "crop_info": {
+    "x0": 227,
+    "y0": 228,
+    "side": 212,
+    "size": 512
+  },
+  "prompt": "a photo of a small tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides",
+  "sha256": "8f343ff553f3c34cb26c3fa1ff28186966bb62220c111ea9f20a40e65607344b",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": true
+}

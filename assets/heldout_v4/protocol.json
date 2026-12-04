@@ -1,0 +1,23 @@
+{
+  "study": "OCSD SD1.5 + ControlNet dense H4 confirmation",
+  "unit": "six independent scene layouts, two per complexity (simple, medium, complex), 8 to 10 requested objects per scene",
+  "source_row_range_1based_inclusive": [3001, 6000],
+  "scene_generation_seed": 20261204,
+  "per_cell": 2,
+  "generator": "ocsd.data.build_quickdraw_scenes / qd-v2, default size and duplication probability",
+  "acceptance": "Visit scene IDs in lexicographic order. Keep the first generated scene for each ID with unique drawing keys disjoint from previously accepted scenes, source rows 1-3000 in all classes, repository H1/H2/H3 and direct dev/canary assets, and the available original paper scene metadata. Retry only unfilled IDs at the next seed offset, up to 20 offsets. No other exclusions.",
+  "inference_seeds": [0, 1],
+  "before_h4_generation": "After development, register a single candidate and paired reference with exact Git commit, model revisions, settings, routing and fallback rules, seed schedule and per-image budget. The paired reference is the full pre-update production procedure, including any frozen routing or repair used for its reported development result. Each method must produce exactly one final image per scene and seed without consulting the evaluation detector. Record actual compute costs per method.",
+  "evaluator": "Archived dense metric in assets/dense_sd15_v1/provenance.json. Use google/owlv2-base-patch16-ensemble at the paper revision cfd3195ba4ea9592eec887ded089f4c08eff231d, scene-class queries, detection threshold 0.30, per-class NMS IoU 0.50 and Hungarian IoU matching per class at 0.10.",
+  "primary": "ORP/OPR is matched requested instances divided by requested instances per image, then averaged over the two seeds within each scene, then averaged equally across the six scenes.",
+  "promotion_to_original_benchmark": "Use all twelve paired items. Promote only if the candidate scene-macro ORP is strictly above 0.80 and its paired scene-macro difference against the frozen reference is strictly positive. Test both using unrounded values. Missing items leave confirmation incomplete.",
+  "report": "Publish all paired scene and seed scores, the six scene deltas and matched/requested counts. A pass on six scenes authorizes evaluation on the original 18 dense scenes. Report ranking against the original comparison methods only on that shared benchmark.",
+  "reuse": "One confirmation for the frozen candidate. After opening any H4 output, keep these scenes out of future tuning. A modified method needs fresh unseen inputs for a new confirmation.",
+  "attribution": {
+    "source": "Quick, Draw! Dataset, made available by Google, Inc., drawings contributed by Quick, Draw! players",
+    "url": "https://github.com/googlecreativelab/quickdraw-dataset",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "transformations": "Simplified strokes were selected, scaled, rasterized and composed into layouts by qd-v2. Complex scenes also jitter points. Masks, placements and captions were generated."
+  }
+}

@@ -1,0 +1,629 @@
+{
+  "bg": "on a snowy field",
+  "caption": "a wooden house, a leafy tree, two cars, two small trees, a tall tree, two dogs and a small horse on a snowy field",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v4",
+  "n_obj": 10,
+  "objects": [
+    {
+      "box": [
+        334.0,
+        224.0,
+        406.0,
+        324.0
+      ],
+      "cls": "house",
+      "n_strokes": 3,
+      "phrase": "wooden house",
+      "qd_key": "4962528469712896",
+      "qd_source_class": "house",
+      "qd_source_row_1based": 3176,
+      "recognized": true
+    },
+    {
+      "box": [
+        372.0,
+        304.0,
+        439.0,
+        411.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "leafy tree",
+      "qd_key": "4954345965617152",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 6000,
+      "recognized": true
+    },
+    {
+      "box": [
+        233.0,
+        295.0,
+        335.0,
+        376.0
+      ],
+      "cls": "car",
+      "n_strokes": 3,
+      "phrase": "car",
+      "qd_key": "4785288905752576",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 3921,
+      "recognized": true
+    },
+    {
+      "box": [
+        164.0,
+        184.0,
+        248.0,
+        295.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "small tree",
+      "qd_key": "6212963029483520",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 3237,
+      "recognized": true
+    },
+    {
+      "box": [
+        93.0,
+        186.0,
+        189.0,
+        229.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "car",
+      "qd_key": "4987965191225344",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 4205,
+      "recognized": true
+    },
+    {
+      "box": [
+        254.0,
+        220.0,
+        341.0,
+        310.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "tall tree",
+      "qd_key": "4661749930262528",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 5455,
+      "recognized": true
+    },
+    {
+      "box": [
+        85.0,
+        148.0,
+        172.0,
+        198.0
+      ],
+      "cls": "dog",
+      "n_strokes": 8,
+      "phrase": "dog",
+      "qd_key": "4626320824729600",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 5681,
+      "recognized": true
+    },
+    {
+      "box": [
+        185.0,
+        364.0,
+        305.0,
+        439.0
+      ],
+      "cls": "dog",
+      "n_strokes": 4,
+      "phrase": "dog",
+      "qd_key": "6672735994380288",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 4581,
+      "recognized": true
+    },
+    {
+      "box": [
+        83.0,
+        297.0,
+        207.0,
+        379.0
+      ],
+      "cls": "horse",
+      "n_strokes": 4,
+      "phrase": "small horse",
+      "qd_key": "6303985197645824",
+      "qd_source_class": "horse",
+      "qd_source_row_1based": 5481,
+      "recognized": true
+    },
+    {
+      "box": [
+        20.0,
+        130.0,
+        107.0,
+        212.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "small tree",
+      "qd_key": "5475731830210560",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 4223,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.1258964143426295,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "above"
+    ],
+    [
+      0,
+      1,
+      "behind"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "above"
+    ],
+    [
+      0,
+      2,
+      "behind"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "in_front_of"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      0,
+      8,
+      "right_of"
+    ],
+    [
+      0,
+      8,
+      "above"
+    ],
+    [
+      0,
+      9,
+      "right_of"
+    ],
+    [
+      0,
+      9,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      1,
+      8,
+      "right_of"
+    ],
+    [
+      1,
+      9,
+      "right_of"
+    ],
+    [
+      1,
+      9,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      3,
+      "below"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "in_front_of"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "behind"
+    ],
+    [
+      2,
+      8,
+      "right_of"
+    ],
+    [
+      2,
+      9,
+      "right_of"
+    ],
+    [
+      2,
+      9,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "in_front_of"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "in_front_of"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      3,
+      8,
+      "right_of"
+    ],
+    [
+      3,
+      8,
+      "above"
+    ],
+    [
+      3,
+      9,
+      "right_of"
+    ],
+    [
+      3,
+      9,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "in_front_of"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      4,
+      8,
+      "above"
+    ],
+    [
+      4,
+      9,
+      "right_of"
+    ],
+    [
+      4,
+      9,
+      "below"
+    ],
+    [
+      4,
+      9,
+      "in_front_of"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      5,
+      8,
+      "right_of"
+    ],
+    [
+      5,
+      8,
+      "above"
+    ],
+    [
+      5,
+      9,
+      "right_of"
+    ],
+    [
+      5,
+      9,
+      "below"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      8,
+      "above"
+    ],
+    [
+      6,
+      9,
+      "right_of"
+    ],
+    [
+      6,
+      9,
+      "behind"
+    ],
+    [
+      7,
+      8,
+      "right_of"
+    ],
+    [
+      7,
+      8,
+      "below"
+    ],
+    [
+      7,
+      8,
+      "in_front_of"
+    ],
+    [
+      7,
+      9,
+      "right_of"
+    ],
+    [
+      7,
+      9,
+      "below"
+    ],
+    [
+      8,
+      9,
+      "right_of"
+    ],
+    [
+      8,
+      9,
+      "below"
+    ]
+  ],
+  "sid": "h4_qd_8p_medium_000",
+  "source_build": {
+    "original_sid": "qd_8p_medium_000",
+    "seed": 20261204,
+    "source_rows_1based_inclusive": [
+      3001,
+      6000
+    ]
+  },
+  "split": "quickdraw"
+}

@@ -1,0 +1,10 @@
+{
+  "split": "H2 retrospective development, six sketches and two seeds, starting from the 73.26% late-framed images.",
+  "route": "The CLIP routing file is sealed before repair. Apply its selected internal matches in rank order. Exclude all originally internally missing slots. Maximum two attempts per image.",
+  "proposal": "Seed-shared raw M2 draw index 1, original slot, margin 0.35, fixed frame text. Use GDINO/SAM, baseline mask-IoU placement, hard pixel insertion, no refinement.",
+  "protection": "Exclude the current target from the protection map. Protect every other currently GDINO-matched target sketch mask and detector box.",
+  "acceptance": "After each proposed insertion require changed pixels, strictly increased full-scene verify_score, and retention of every previously matched GDINO slot including the edited slot. Use a rejected proposal only in a separate always-apply diagnostic trajectory.",
+  "evaluation": "Lock all 12 internal decisions first. Independent OWLv2, full scene, .30 detection and .10 same-class Hungarian IoU; mean seeds then mean scenes. Report paired slot gains/losses, cost and scene bootstrap CI.",
+  "evidence_sha256": "90bb90a0f2d52721a81a92faf12f6a66cd161be54bb43ee5ce42b2954528e3f7",
+  "implementation_sha256": "b6a1c1cc11d0ab84f9ea74170f0f75eab63dede9b568b7f9acd93dc84cefbf25"
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "H2 retrospective secondary ablation, same 12 images and starting state as strict repair.",
+  "route": "Use exactly the ordered zero-to-two suspects in the already frozen CLIP route.",
+  "edit": "Seed-shared raw M2 draw index 1, original slot, margin 0.35, fixed frame text. Use GDINO/SAM, baseline mask-IoU placement, hard pixel insertion, no refinement.",
+  "protection": "Exclude the current target from the protection map. Protect every other currently GDINO-matched target sketch mask and detector box.",
+  "accept": "Apply an edit only if pixels change, the edited slot's CLIP margin (expected class cosine minus strongest other class/background cosine) strictly increases, and the full-scene GDINO .35 retains every previously matched ID including the edited slot. CLIP scoring is identical to the route, with text classes and crop geometry fixed. One proposal per slot, no resorting or retries.",
+  "evaluation": "Lock all 12 internal decisions first. Independent OWLv2, full scene, .30 detection and .10 same-class Hungarian IoU; mean seeds then mean scenes. Report paired slot gains/losses, cost and scene bootstrap CI.",
+  "evidence_sha256": "90bb90a0f2d52721a81a92faf12f6a66cd161be54bb43ee5ce42b2954528e3f7",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "original_repair_protocol_sha256": "96f1c11e37da6d9293b03a993dc1d5a9359b1e4651851b97f1247a2f25168f14",
+  "original_repair_code_sha256": "b6a1c1cc11d0ab84f9ea74170f0f75eab63dede9b568b7f9acd93dc84cefbf25",
+  "clip_router_sha256": "099b72e005efffa4a16fe7b2f26b6a072ae9fee7278d259f0761ad437d2f50e4",
+  "code_sha256": "9e38ed6fec54f91aadae82b411db4cc8867f881b27a590efd22b9788423dfff1"
+}
