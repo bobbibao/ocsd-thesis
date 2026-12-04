@@ -1,0 +1,1190 @@
+{
+  "protocol_sha256": "767d633bdeecf6e2ec2bb6551b106761b1040fb1968c7ee2e374fc065a53586a",
+  "cases": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "source_sha256": "355001becf599cde1f1bca7ed3ddd0bce4bd19c70bf7b2b714e7d5e01b3c5f97",
+      "selected": [
+        1,
+        5
+      ],
+      "eligible": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.2233143448829651,
+          "strongest_other": "horse",
+          "other_cosine": 0.21414612233638763,
+          "margin": 0.009168222546577454
+        },
+        {
+          "slot": 1,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.20105832815170288,
+          "strongest_other": "train",
+          "other_cosine": 0.21713152527809143,
+          "margin": -0.01607319712638855
+        },
+        {
+          "slot": 2,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.20514953136444092,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.17431941628456116,
+          "margin": 0.03083011507987976
+        },
+        {
+          "slot": 3,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.22956761717796326,
+          "strongest_other": "car",
+          "other_cosine": 0.22143325209617615,
+          "margin": 0.00813436508178711
+        },
+        {
+          "slot": 4,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.2082550823688507,
+          "strongest_other": "duck",
+          "other_cosine": 0.19905856251716614,
+          "margin": 0.00919651985168457
+        },
+        {
+          "slot": 5,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.22393688559532166,
+          "strongest_other": "car",
+          "other_cosine": 0.2254796326160431,
+          "margin": -0.0015427470207214355
+        },
+        {
+          "slot": 6,
+          "cls": "giraffe",
+          "eligible": true,
+          "target_cosine": 0.2420673668384552,
+          "strongest_other": "zebra",
+          "other_cosine": 0.206440269947052,
+          "margin": 0.0356270968914032
+        },
+        {
+          "slot": 7,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.25639808177948,
+          "strongest_other": "bird",
+          "other_cosine": 0.2518600821495056,
+          "margin": 0.004537999629974365
+        },
+        {
+          "slot": 8,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.23215338587760925,
+          "strongest_other": "duck",
+          "other_cosine": 0.2317257523536682,
+          "margin": 0.00042763352394104004
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "source_sha256": "d8c2db508e7638d7fded72f5d67bb7801af5f93383ba719f84176d327c046ab3",
+      "selected": [
+        7,
+        5
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.23469211161136627,
+          "strongest_other": "bird",
+          "other_cosine": 0.20811913907527924,
+          "margin": 0.026572972536087036
+        },
+        {
+          "slot": 1,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.20415079593658447,
+          "strongest_other": "umbrella",
+          "other_cosine": 0.1837426722049713,
+          "margin": 0.02040812373161316
+        },
+        {
+          "slot": 2,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.24005307257175446,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.23311030864715576,
+          "margin": 0.006942763924598694
+        },
+        {
+          "slot": 3,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.25146913528442383,
+          "strongest_other": "bus",
+          "other_cosine": 0.21972374618053436,
+          "margin": 0.031745389103889465
+        },
+        {
+          "slot": 4,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.23033908009529114,
+          "strongest_other": "sheep",
+          "other_cosine": 0.21777881681919098,
+          "margin": 0.012560263276100159
+        },
+        {
+          "slot": 5,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.20740969479084015,
+          "strongest_other": "scene background",
+          "other_cosine": 0.207168310880661,
+          "margin": 0.00024138391017913818
+        },
+        {
+          "slot": 6,
+          "cls": "giraffe",
+          "eligible": true,
+          "target_cosine": 0.2324104607105255,
+          "strongest_other": "zebra",
+          "other_cosine": 0.20902185142040253,
+          "margin": 0.023388609290122986
+        },
+        {
+          "slot": 7,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.24694384634494781,
+          "strongest_other": "bird",
+          "other_cosine": 0.25818803906440735,
+          "margin": -0.011244192719459534
+        },
+        {
+          "slot": 8,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.22095270454883575,
+          "strongest_other": "sheep",
+          "other_cosine": 0.19380168616771698,
+          "margin": 0.027151018381118774
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "source_sha256": "c7bd4211458dd5de6089bfb2fdde4452c9a0fdf97632baf36f6e217de84636eb",
+      "selected": [
+        8,
+        6
+      ],
+      "eligible": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.23351427912712097,
+          "strongest_other": "chair",
+          "other_cosine": 0.21284863352775574,
+          "margin": 0.020665645599365234
+        },
+        {
+          "slot": 1,
+          "cls": "cat",
+          "eligible": false,
+          "target_cosine": 0.17443567514419556,
+          "strongest_other": "chair",
+          "other_cosine": 0.22177933156490326,
+          "margin": -0.0473436564207077
+        },
+        {
+          "slot": 2,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21840403974056244,
+          "strongest_other": "rabbit",
+          "other_cosine": 0.16541703045368195,
+          "margin": 0.05298700928688049
+        },
+        {
+          "slot": 3,
+          "cls": "cat",
+          "eligible": false,
+          "target_cosine": 0.21929875016212463,
+          "strongest_other": "scene background",
+          "other_cosine": 0.16709230840206146,
+          "margin": 0.05220644176006317
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21092422306537628,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.1595827341079712,
+          "margin": 0.05134148895740509
+        },
+        {
+          "slot": 5,
+          "cls": "teddy bear",
+          "eligible": true,
+          "target_cosine": 0.24244679510593414,
+          "strongest_other": "bear",
+          "other_cosine": 0.2037411332130432,
+          "margin": 0.03870566189289093
+        },
+        {
+          "slot": 6,
+          "cls": "chair",
+          "eligible": true,
+          "target_cosine": 0.22313246130943298,
+          "strongest_other": "bench",
+          "other_cosine": 0.20716705918312073,
+          "margin": 0.015965402126312256
+        },
+        {
+          "slot": 7,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.2260042130947113,
+          "strongest_other": "dog",
+          "other_cosine": 0.1674661785364151,
+          "margin": 0.058538034558296204
+        },
+        {
+          "slot": 8,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.21255558729171753,
+          "strongest_other": "teddy bear",
+          "other_cosine": 0.22091378271579742,
+          "margin": -0.008358195424079895
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "source_sha256": "48b9a84709baeb29406fb63163c9416bb2c0002c41f880aba7e9aaaa04d667d9",
+      "selected": [
+        8,
+        0
+      ],
+      "eligible": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21857979893684387,
+          "strongest_other": "chair",
+          "other_cosine": 0.20074324309825897,
+          "margin": 0.0178365558385849
+        },
+        {
+          "slot": 1,
+          "cls": "cat",
+          "eligible": false,
+          "target_cosine": 0.16405637562274933,
+          "strongest_other": "chair",
+          "other_cosine": 0.23390217125415802,
+          "margin": -0.06984579563140869
+        },
+        {
+          "slot": 2,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.2328079640865326,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.1810387372970581,
+          "margin": 0.05176922678947449
+        },
+        {
+          "slot": 3,
+          "cls": "cat",
+          "eligible": false,
+          "target_cosine": 0.18666110932826996,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.2029326856136322,
+          "margin": -0.016271576285362244
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.20169340074062347,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.1535871922969818,
+          "margin": 0.04810620844364166
+        },
+        {
+          "slot": 5,
+          "cls": "teddy bear",
+          "eligible": true,
+          "target_cosine": 0.2726891040802002,
+          "strongest_other": "bear",
+          "other_cosine": 0.23358453810214996,
+          "margin": 0.03910456597805023
+        },
+        {
+          "slot": 6,
+          "cls": "chair",
+          "eligible": true,
+          "target_cosine": 0.2622361481189728,
+          "strongest_other": "bench",
+          "other_cosine": 0.21331332623958588,
+          "margin": 0.0489228218793869
+        },
+        {
+          "slot": 7,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.22138802707195282,
+          "strongest_other": "dog",
+          "other_cosine": 0.16175775229930878,
+          "margin": 0.05963027477264404
+        },
+        {
+          "slot": 8,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.20398947596549988,
+          "strongest_other": "teddy bear",
+          "other_cosine": 0.21255174279212952,
+          "margin": -0.008562266826629639
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "source_sha256": "110e41c42943ecfac95e508fded1f6c96c9039d08e2e2d60a974b8f2e22c471d",
+      "selected": [
+        2,
+        4
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "umbrella",
+          "eligible": true,
+          "target_cosine": 0.2618193030357361,
+          "strongest_other": "scene background",
+          "other_cosine": 0.18269245326519012,
+          "margin": 0.07912684977054596
+        },
+        {
+          "slot": 1,
+          "cls": "umbrella",
+          "eligible": true,
+          "target_cosine": 0.2445054054260254,
+          "strongest_other": "dog",
+          "other_cosine": 0.19137364625930786,
+          "margin": 0.05313175916671753
+        },
+        {
+          "slot": 2,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.19282564520835876,
+          "strongest_other": "umbrella",
+          "other_cosine": 0.2054942548274994,
+          "margin": -0.012668609619140625
+        },
+        {
+          "slot": 3,
+          "cls": "sailboat",
+          "eligible": true,
+          "target_cosine": 0.24555623531341553,
+          "strongest_other": "scene background",
+          "other_cosine": 0.2016144096851349,
+          "margin": 0.04394182562828064
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.1860164850950241,
+          "strongest_other": "scene background",
+          "other_cosine": 0.19745275378227234,
+          "margin": -0.01143626868724823
+        },
+        {
+          "slot": 5,
+          "cls": "house",
+          "eligible": true,
+          "target_cosine": 0.24632000923156738,
+          "strongest_other": "cat",
+          "other_cosine": 0.18334965407848358,
+          "margin": 0.0629703551530838
+        },
+        {
+          "slot": 6,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.2122650146484375,
+          "strongest_other": "sailboat",
+          "other_cosine": 0.1577121764421463,
+          "margin": 0.0545528382062912
+        },
+        {
+          "slot": 7,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.20875602960586548,
+          "strongest_other": "cat",
+          "other_cosine": 0.20179808139801025,
+          "margin": 0.006957948207855225
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "source_sha256": "b5b635ef3f370857d105a109f356f2067a39099e95f60bcb78c701a5737110eb",
+      "selected": [
+        2,
+        4
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "umbrella",
+          "eligible": true,
+          "target_cosine": 0.2611987292766571,
+          "strongest_other": "scene background",
+          "other_cosine": 0.18397308886051178,
+          "margin": 0.07722564041614532
+        },
+        {
+          "slot": 1,
+          "cls": "umbrella",
+          "eligible": true,
+          "target_cosine": 0.2417820692062378,
+          "strongest_other": "dog",
+          "other_cosine": 0.19421327114105225,
+          "margin": 0.04756879806518555
+        },
+        {
+          "slot": 2,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.19558507204055786,
+          "strongest_other": "umbrella",
+          "other_cosine": 0.2122032344341278,
+          "margin": -0.016618162393569946
+        },
+        {
+          "slot": 3,
+          "cls": "sailboat",
+          "eligible": true,
+          "target_cosine": 0.2819514870643616,
+          "strongest_other": "scene background",
+          "other_cosine": 0.2231084704399109,
+          "margin": 0.058843016624450684
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21196870505809784,
+          "strongest_other": "dog",
+          "other_cosine": 0.2077721208333969,
+          "margin": 0.004196584224700928
+        },
+        {
+          "slot": 5,
+          "cls": "house",
+          "eligible": true,
+          "target_cosine": 0.2327447533607483,
+          "strongest_other": "dog",
+          "other_cosine": 0.18405741453170776,
+          "margin": 0.04868733882904053
+        },
+        {
+          "slot": 6,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.20022183656692505,
+          "strongest_other": "scene background",
+          "other_cosine": 0.1701701283454895,
+          "margin": 0.030051708221435547
+        },
+        {
+          "slot": 7,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.21570318937301636,
+          "strongest_other": "rabbit",
+          "other_cosine": 0.18828707933425903,
+          "margin": 0.027416110038757324
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "source_sha256": "a37ca84f71dd0559d32bcdf7bd7379b8d440e0af0aa8bb1cb54762c0d9263146",
+      "selected": [
+        2,
+        4
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "duck",
+          "eligible": true,
+          "target_cosine": 0.26073288917541504,
+          "strongest_other": "bird",
+          "other_cosine": 0.21660731732845306,
+          "margin": 0.044125571846961975
+        },
+        {
+          "slot": 1,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.23831650614738464,
+          "strongest_other": "car",
+          "other_cosine": 0.2152571976184845,
+          "margin": 0.023059308528900146
+        },
+        {
+          "slot": 2,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.20413467288017273,
+          "strongest_other": "cow",
+          "other_cosine": 0.2233016937971115,
+          "margin": -0.019167020916938782
+        },
+        {
+          "slot": 3,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.17140871286392212,
+          "strongest_other": "scene background",
+          "other_cosine": 0.22182117402553558,
+          "margin": -0.050412461161613464
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.20582278072834015,
+          "strongest_other": "cow",
+          "other_cosine": 0.22269156575202942,
+          "margin": -0.01686878502368927
+        },
+        {
+          "slot": 5,
+          "cls": "cow",
+          "eligible": true,
+          "target_cosine": 0.23539243638515472,
+          "strongest_other": "scene background",
+          "other_cosine": 0.2235729694366455,
+          "margin": 0.011819466948509216
+        },
+        {
+          "slot": 6,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.2390260547399521,
+          "strongest_other": "car",
+          "other_cosine": 0.21234315633773804,
+          "margin": 0.02668289840221405
+        },
+        {
+          "slot": 7,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.24390365183353424,
+          "strongest_other": "scene background",
+          "other_cosine": 0.20008625090122223,
+          "margin": 0.04381740093231201
+        },
+        {
+          "slot": 8,
+          "cls": "cow",
+          "eligible": true,
+          "target_cosine": 0.26594728231430054,
+          "strongest_other": "cat",
+          "other_cosine": 0.21771518886089325,
+          "margin": 0.04823209345340729
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "source_sha256": "dc3cf61149a9d0f1e9e45b0d1904807af552655fddfc115afaf7dfe5ebd24c33",
+      "selected": [
+        3,
+        2
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "duck",
+          "eligible": true,
+          "target_cosine": 0.25101175904273987,
+          "strongest_other": "bird",
+          "other_cosine": 0.2149631381034851,
+          "margin": 0.03604862093925476
+        },
+        {
+          "slot": 1,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.22697339951992035,
+          "strongest_other": "scene background",
+          "other_cosine": 0.21470853686332703,
+          "margin": 0.012264862656593323
+        },
+        {
+          "slot": 2,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.20622612535953522,
+          "strongest_other": "cow",
+          "other_cosine": 0.215379536151886,
+          "margin": -0.009153410792350769
+        },
+        {
+          "slot": 3,
+          "cls": "tree",
+          "eligible": true,
+          "target_cosine": 0.11948923021554947,
+          "strongest_other": "scene background",
+          "other_cosine": 0.19613328576087952,
+          "margin": -0.07664405554533005
+        },
+        {
+          "slot": 4,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21652281284332275,
+          "strongest_other": "cow",
+          "other_cosine": 0.19901254773139954,
+          "margin": 0.017510265111923218
+        },
+        {
+          "slot": 5,
+          "cls": "cow",
+          "eligible": true,
+          "target_cosine": 0.23654663562774658,
+          "strongest_other": "scene background",
+          "other_cosine": 0.1994982659816742,
+          "margin": 0.03704836964607239
+        },
+        {
+          "slot": 6,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.2634427547454834,
+          "strongest_other": "car",
+          "other_cosine": 0.2272016704082489,
+          "margin": 0.0362410843372345
+        },
+        {
+          "slot": 7,
+          "cls": "truck",
+          "eligible": true,
+          "target_cosine": 0.26004934310913086,
+          "strongest_other": "car",
+          "other_cosine": 0.19603408873081207,
+          "margin": 0.06401525437831879
+        },
+        {
+          "slot": 8,
+          "cls": "cow",
+          "eligible": true,
+          "target_cosine": 0.23303121328353882,
+          "strongest_other": "scene background",
+          "other_cosine": 0.19263631105422974,
+          "margin": 0.04039490222930908
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "source_sha256": "4f19643380030c4a60e3c2acda8ab6ae2ded10954c1b92c8aff401900c11671f",
+      "selected": [
+        6,
+        3
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.2467484474182129,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.23143935203552246,
+          "margin": 0.01530909538269043
+        },
+        {
+          "slot": 1,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.24018773436546326,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.22134098410606384,
+          "margin": 0.018846750259399414
+        },
+        {
+          "slot": 2,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.23345273733139038,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.21255512535572052,
+          "margin": 0.02089761197566986
+        },
+        {
+          "slot": 3,
+          "cls": "bench",
+          "eligible": true,
+          "target_cosine": 0.23818716406822205,
+          "strongest_other": "chair",
+          "other_cosine": 0.25016725063323975,
+          "margin": -0.0119800865650177
+        },
+        {
+          "slot": 4,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.2424660474061966,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.21942701935768127,
+          "margin": 0.02303902804851532
+        },
+        {
+          "slot": 5,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.23389390110969543,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.21911132335662842,
+          "margin": 0.014782577753067017
+        },
+        {
+          "slot": 6,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.17924284934997559,
+          "strongest_other": "umbrella",
+          "other_cosine": 0.19793319702148438,
+          "margin": -0.01869034767150879
+        },
+        {
+          "slot": 7,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.25439658761024475,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.2417415827512741,
+          "margin": 0.012655004858970642
+        },
+        {
+          "slot": 8,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.2657998204231262,
+          "strongest_other": "duck",
+          "other_cosine": 0.2092372477054596,
+          "margin": 0.056562572717666626
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "source_sha256": "14bd86fd4ffa6c000af78f98c1dadaf7c4bc514be46a086e6a5868c4229df3d8",
+      "selected": [
+        7,
+        1
+      ],
+      "eligible": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.2515583336353302,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.2238098531961441,
+          "margin": 0.027748480439186096
+        },
+        {
+          "slot": 1,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.2441278100013733,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.23852552473545074,
+          "margin": 0.005602285265922546
+        },
+        {
+          "slot": 2,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.2437058687210083,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.21913233399391174,
+          "margin": 0.024573534727096558
+        },
+        {
+          "slot": 3,
+          "cls": "bench",
+          "eligible": true,
+          "target_cosine": 0.24793539941310883,
+          "strongest_other": "chair",
+          "other_cosine": 0.23546794056892395,
+          "margin": 0.012467458844184875
+        },
+        {
+          "slot": 4,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.24027293920516968,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.21990849077701569,
+          "margin": 0.02036444842815399
+        },
+        {
+          "slot": 5,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.21065492928028107,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.1839478760957718,
+          "margin": 0.026707053184509277
+        },
+        {
+          "slot": 6,
+          "cls": "cat",
+          "eligible": true,
+          "target_cosine": 0.21344229578971863,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.2063889056444168,
+          "margin": 0.007053390145301819
+        },
+        {
+          "slot": 7,
+          "cls": "bicycle",
+          "eligible": true,
+          "target_cosine": 0.22061163187026978,
+          "strongest_other": "motorcycle",
+          "other_cosine": 0.2311159372329712,
+          "margin": -0.010504305362701416
+        },
+        {
+          "slot": 8,
+          "cls": "bird",
+          "eligible": true,
+          "target_cosine": 0.25804510712623596,
+          "strongest_other": "duck",
+          "other_cosine": 0.22694385051727295,
+          "margin": 0.031101256608963013
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "source_sha256": "b0f39304580b850a56835dc07e7cd7c4c9d34f078167bd54df578d760cc57a33",
+      "selected": [
+        4,
+        3
+      ],
+      "eligible": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.22091829776763916,
+          "strongest_other": "scene background",
+          "other_cosine": 0.13503888249397278,
+          "margin": 0.08587941527366638
+        },
+        {
+          "slot": 1,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.22354024648666382,
+          "strongest_other": "bear",
+          "other_cosine": 0.20755882561206818,
+          "margin": 0.015981420874595642
+        },
+        {
+          "slot": 2,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.20156309008598328,
+          "strongest_other": "scene background",
+          "other_cosine": 0.20585961639881134,
+          "margin": -0.004296526312828064
+        },
+        {
+          "slot": 3,
+          "cls": "bear",
+          "eligible": true,
+          "target_cosine": 0.24723440408706665,
+          "strongest_other": "teddy bear",
+          "other_cosine": 0.22351452708244324,
+          "margin": 0.023719877004623413
+        },
+        {
+          "slot": 4,
+          "cls": "dog",
+          "eligible": true,
+          "target_cosine": 0.21088218688964844,
+          "strongest_other": "sheep",
+          "other_cosine": 0.21136942505836487,
+          "margin": -0.00048723816871643066
+        },
+        {
+          "slot": 5,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.21070541441440582,
+          "strongest_other": "bird",
+          "other_cosine": 0.13587529957294464,
+          "margin": 0.07483011484146118
+        },
+        {
+          "slot": 6,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.2395252287387848,
+          "strongest_other": "teddy bear",
+          "other_cosine": 0.1930696964263916,
+          "margin": 0.04645553231239319
+        },
+        {
+          "slot": 7,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.23779916763305664,
+          "strongest_other": "tree",
+          "other_cosine": 0.16837288439273834,
+          "margin": 0.0694262832403183
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "source_sha256": "47edc165d398808fa6f96ed5010907234fde600110d861c743a0b672deee41c5",
+      "selected": [
+        3,
+        6
+      ],
+      "eligible": [
+        0,
+        3,
+        5,
+        6,
+        7
+      ],
+      "scores": [
+        {
+          "slot": 0,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.25220468640327454,
+          "strongest_other": "sheep",
+          "other_cosine": 0.1670503467321396,
+          "margin": 0.08515433967113495
+        },
+        {
+          "slot": 1,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.2378544807434082,
+          "strongest_other": "scene background",
+          "other_cosine": 0.19585779309272766,
+          "margin": 0.04199668765068054
+        },
+        {
+          "slot": 2,
+          "cls": "tree",
+          "eligible": false,
+          "target_cosine": 0.1814829409122467,
+          "strongest_other": "scene background",
+          "other_cosine": 0.18923944234848022,
+          "margin": -0.0077565014362335205
+        },
+        {
+          "slot": 3,
+          "cls": "bear",
+          "eligible": true,
+          "target_cosine": 0.20042559504508972,
+          "strongest_other": "teddy bear",
+          "other_cosine": 0.187761127948761,
+          "margin": 0.012664467096328735
+        },
+        {
+          "slot": 4,
+          "cls": "dog",
+          "eligible": false,
+          "target_cosine": 0.20886877179145813,
+          "strongest_other": "cat",
+          "other_cosine": 0.16874152421951294,
+          "margin": 0.04012724757194519
+        },
+        {
+          "slot": 5,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.23501208424568176,
+          "strongest_other": "bird",
+          "other_cosine": 0.15724794566631317,
+          "margin": 0.07776413857936859
+        },
+        {
+          "slot": 6,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.22755157947540283,
+          "strongest_other": "scene background",
+          "other_cosine": 0.17730507254600525,
+          "margin": 0.05024650692939758
+        },
+        {
+          "slot": 7,
+          "cls": "rabbit",
+          "eligible": true,
+          "target_cosine": 0.23845027387142181,
+          "strongest_other": "scene background",
+          "other_cosine": 0.1598377525806427,
+          "margin": 0.07861252129077911
+        }
+      ]
+    }
+  ]
+}

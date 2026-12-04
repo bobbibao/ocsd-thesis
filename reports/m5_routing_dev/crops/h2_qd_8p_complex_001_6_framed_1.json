@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_001",
+  "slot": 6,
+  "cls": "chair",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_001_6_framed_1.png",
+  "seed": 103,
+  "crop_info": {
+    "x0": 153,
+    "y0": 280,
+    "side": 177,
+    "size": 512
+  },
+  "prompt": "a photo of a old chair, simple white background, high quality, one complete chair, entire subject visible, empty space on all sides",
+  "sha256": "20b637941ed5c76b5ca8b64227674a78c0f66c0757a79a26588986c8fd2fc138",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

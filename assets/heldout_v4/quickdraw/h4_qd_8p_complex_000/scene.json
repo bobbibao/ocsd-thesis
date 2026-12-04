@@ -1,0 +1,409 @@
+{
+  "bg": "in a park",
+  "caption": "three green trees, a white bird, a brown duck, a black umbrella, a white cat and a bench in a park",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v4",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        227.0,
+        173.0,
+        283.0,
+        256.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "green tree",
+      "qd_key": "5960204745179136",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 3061,
+      "recognized": true
+    },
+    {
+      "box": [
+        152.0,
+        329.0,
+        258.0,
+        371.0
+      ],
+      "cls": "bird",
+      "n_strokes": 1,
+      "phrase": "white bird",
+      "qd_key": "4607867048951808",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 3581,
+      "recognized": true
+    },
+    {
+      "box": [
+        24.0,
+        315.0,
+        103.0,
+        428.0
+      ],
+      "cls": "tree",
+      "n_strokes": 1,
+      "phrase": "green tree",
+      "qd_key": "5407938787147776",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 4451,
+      "recognized": true
+    },
+    {
+      "box": [
+        63.0,
+        294.0,
+        132.0,
+        414.0
+      ],
+      "cls": "duck",
+      "n_strokes": 4,
+      "phrase": "brown duck",
+      "qd_key": "5840822568222720",
+      "qd_source_class": "duck",
+      "qd_source_row_1based": 4696,
+      "recognized": true
+    },
+    {
+      "box": [
+        288.0,
+        274.0,
+        412.0,
+        376.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "black umbrella",
+      "qd_key": "5199692436602880",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 4909,
+      "recognized": true
+    },
+    {
+      "box": [
+        66.0,
+        230.0,
+        186.0,
+        327.0
+      ],
+      "cls": "cat",
+      "n_strokes": 7,
+      "phrase": "white cat",
+      "qd_key": "4580594556076032",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 4828,
+      "recognized": true
+    },
+    {
+      "box": [
+        48.0,
+        376.0,
+        183.0,
+        434.0
+      ],
+      "cls": "bench",
+      "n_strokes": 2,
+      "phrase": "bench",
+      "qd_key": "5267200778698752",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 3664,
+      "recognized": true
+    },
+    {
+      "box": [
+        316.0,
+        233.0,
+        385.0,
+        331.0
+      ],
+      "cls": "tree",
+      "n_strokes": 3,
+      "phrase": "green tree",
+      "qd_key": "6430925321666560",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 4583,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.29893560806220276,
+  "relations": [
+    [
+      0,
+      1,
+      "right_of"
+    ],
+    [
+      0,
+      1,
+      "above"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "above"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "above"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "in_front_of"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "in_front_of"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "in_front_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "behind"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "in_front_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ]
+  ],
+  "sid": "h4_qd_8p_complex_000",
+  "source_build": {
+    "original_sid": "qd_8p_complex_000",
+    "seed": 20261204,
+    "source_rows_1based_inclusive": [
+      3001,
+      6000
+    ]
+  },
+  "split": "quickdraw"
+}

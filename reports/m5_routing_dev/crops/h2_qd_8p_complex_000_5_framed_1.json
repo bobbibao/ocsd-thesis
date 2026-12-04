@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_000",
+  "slot": 5,
+  "cls": "truck",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_000_5_framed_1.png",
+  "seed": 86,
+  "crop_info": {
+    "x0": 64,
+    "y0": 154,
+    "side": 172,
+    "size": 512
+  },
+  "prompt": "a photo of a red truck, simple white background, high quality, one complete truck, entire subject visible, empty space on all sides",
+  "sha256": "b68d780c3f2712d71d0a840bd40f06a078865b532d01b0d8311cc8fcbc56e970",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

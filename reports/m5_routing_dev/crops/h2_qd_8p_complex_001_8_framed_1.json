@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_complex_001",
+  "slot": 8,
+  "cls": "dog",
+  "arm": "framed",
+  "filename": "h2_qd_8p_complex_001_8_framed_1.png",
+  "seed": 137,
+  "crop_info": {
+    "x0": -8,
+    "y0": 226,
+    "side": 190,
+    "size": 512
+  },
+  "prompt": "a photo of a big dog, simple white background, high quality, one complete dog, entire subject visible, empty space on all sides",
+  "sha256": "5ae1478590faa53161b7429d82470b153556f9b2720ada80e47a6bede1981e3f",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

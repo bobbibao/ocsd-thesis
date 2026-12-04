@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_medium_000",
+  "slot": 4,
+  "cls": "cat",
+  "arm": "framed",
+  "filename": "h2_qd_8p_medium_000_4_framed_1.png",
+  "seed": 69,
+  "crop_info": {
+    "x0": 48,
+    "y0": 244,
+    "side": 187,
+    "size": 512
+  },
+  "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides",
+  "sha256": "cc0c3ab188cb195b1f3e0750627b78bf61ac180c57951647babfcaf82fb191a4",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}

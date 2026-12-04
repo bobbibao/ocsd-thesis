@@ -1,0 +1,18 @@
+{
+  "sid": "h2_qd_8p_simple_000",
+  "slot": 3,
+  "cls": "bench",
+  "arm": "framed",
+  "filename": "h2_qd_8p_simple_000_3_framed_1.png",
+  "seed": 52,
+  "crop_info": {
+    "x0": 316,
+    "y0": 226,
+    "side": 214,
+    "size": 512
+  },
+  "prompt": "a photo of a green bench, simple white background, high quality, one complete bench, entire subject visible, empty space on all sides",
+  "sha256": "70b5324896d412057d8e21c576797a5c233d495a47a35c68ede8d8e5c01a4646",
+  "choices_sha256": "28addb5b02ebb717ddf7dd230031e0d31d1b07c85da65ea633b2eafa9749c178",
+  "reused": false
+}
