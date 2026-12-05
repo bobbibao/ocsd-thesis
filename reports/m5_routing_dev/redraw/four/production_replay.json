@@ -1,0 +1,121 @@
+{
+  "scope": "Redraw stage only. Real pinned GDINO with archived four-slot inputs and precomputed fresh M2 samples and masks. No generation or external detector.",
+  "method": "tools.routed_candidate.redraw_missing",
+  "implementation_sha256": "8ee699a3ace1a0cb5fda56eb22e3fdb41ca544d21264fa51d5b295583d59185a",
+  "core_sha256": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+  "original_decisions_sha256": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf",
+  "gdino_weights_sha256": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+  "device": "mps",
+  "cases": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "source_png_sha256": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+      "final_png_sha256": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+      "final_rgb_sha256": "64babc52960d8a7fff241d402e3e77d5474c075fce67db278f2ac8d28d8dd2bb",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "source_png_sha256": "15327f00aeb05b07699b5fbd28ebb06de846316798b981d5bdd797eeb51d8e12",
+      "final_png_sha256": "15327f00aeb05b07699b5fbd28ebb06de846316798b981d5bdd797eeb51d8e12",
+      "final_rgb_sha256": "d2a3880a46deb46d58faf4dda4c8ab204f2eb1be06d45e509dd01c30567ed263",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "source_png_sha256": "437e9346f41c4de7c5a8c21297a140398f8df901d87b947d272c22e6f391d2b5",
+      "final_png_sha256": "437e9346f41c4de7c5a8c21297a140398f8df901d87b947d272c22e6f391d2b5",
+      "final_rgb_sha256": "77bdfb3956b368304dbf5d7361ee7414e80d5cc1b645299ed2237b565b183c13",
+      "attempts": 2,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "source_png_sha256": "bb4e46c45ff4be910e340351983dee20479686b16b54a65a5e22ab72ee381d8b",
+      "final_png_sha256": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+      "final_rgb_sha256": "9b5faff99ef0411b8b3b768773dd68c3e32f09441566494dae9c64a54379fff1",
+      "attempts": 2,
+      "accepted": 1
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "source_png_sha256": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+      "final_png_sha256": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+      "final_rgb_sha256": "bcf1a109d87d3c3fb207c674e07f576b2aa4f62ff0e48406d7b4c9f7a1114a41",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "source_png_sha256": "b63f9ba8e63ac8a99e91a30b52083d582fdfba4af7098766ebba06758fae9f7c",
+      "final_png_sha256": "b63f9ba8e63ac8a99e91a30b52083d582fdfba4af7098766ebba06758fae9f7c",
+      "final_rgb_sha256": "d858bb31d681f4f29595ef6fce8246808390955142a9a47a0e71d1115cb44083",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "source_png_sha256": "325133469b707d8992f0d6f1e6a8459ebbc8bed7748ea6cd3856b64f82f37bf2",
+      "final_png_sha256": "325133469b707d8992f0d6f1e6a8459ebbc8bed7748ea6cd3856b64f82f37bf2",
+      "final_rgb_sha256": "cbbeb853469df7e252316f776e9e658f23e89da0ad39ac46528759ecbea64fab",
+      "attempts": 1,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "source_png_sha256": "02100d813f2dddff86caad319feb0b3c671c4e4bf4f5b92b88586c0b31fd7da3",
+      "final_png_sha256": "02100d813f2dddff86caad319feb0b3c671c4e4bf4f5b92b88586c0b31fd7da3",
+      "final_rgb_sha256": "caa86a8818475dab06bb975edadfe56af8b5f65d4a66c8d410e6055cce2977c5",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "source_png_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+      "final_png_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+      "final_rgb_sha256": "a235c4c7372b9398e508b4e7bbaf8812d476901cad9b16bee4b651696fa3cce4",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "source_png_sha256": "940db45397326735314b27a3fdd7ee954670981b597cb8fae795fda485c51532",
+      "final_png_sha256": "940db45397326735314b27a3fdd7ee954670981b597cb8fae795fda485c51532",
+      "final_rgb_sha256": "abed0308149d8de40cbc89be1d49495b0a9dda5d2b954de021f904c753c2c73e",
+      "attempts": 0,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "source_png_sha256": "4222e796741349f042ef1e5e28ac8c23d976d79d8e771626db8da4ecaca43162",
+      "final_png_sha256": "4222e796741349f042ef1e5e28ac8c23d976d79d8e771626db8da4ecaca43162",
+      "final_rgb_sha256": "a331d36e4ff0a826bf9cdf571616011da46598451c373ab19d4380a093cbea9f",
+      "attempts": 1,
+      "accepted": 0
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "source_png_sha256": "3f538dce5bbeafd177f0cfb007693efa223187c83cdcf1b00d1dddddd1b1503b",
+      "final_png_sha256": "3f538dce5bbeafd177f0cfb007693efa223187c83cdcf1b00d1dddddd1b1503b",
+      "final_rgb_sha256": "d5b03efb7737f4662cfac4528f39929ff9a3da1e8a392043c8a114b3bc102efe",
+      "attempts": 1,
+      "accepted": 0
+    }
+  ],
+  "unique_saved_donors": 4,
+  "elapsed_seconds": 17.809918791987002
+}
