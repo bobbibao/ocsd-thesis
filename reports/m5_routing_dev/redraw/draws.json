@@ -1,0 +1,38 @@
+{
+  "previous_sha256": "060610efc29ac2c0f403b0a4d4323fe7b10447cbb466be8797625dffd9574c94",
+  "route_sha256": "060610efc29ac2c0f403b0a4d4323fe7b10447cbb466be8797625dffd9574c94",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "sample_seed": 1027,
+      "filename": "h2_qd_8p_complex_001_1.png",
+      "sha256": "bcadf5e60b7d672e9230fbeb0cd29d5a8b34acf4259bfeb107b1b730d1054b59",
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides"
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "sample_seed": 1061,
+      "filename": "h2_qd_8p_complex_001_3.png",
+      "sha256": "2b2868790cea16690a1cd1af758687e47d52f75b1c479b99bfa7ca8ae587f738",
+      "prompt": "a photo of a brown cat, simple white background, high quality, one complete cat, entire subject visible, empty space on all sides"
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "sample_seed": 1061,
+      "filename": "h2_qd_8p_medium_001_3.png",
+      "sha256": "8d71d90bbfe7290e3bb4d2b319b2984863f41eb4a956f9105d91fdf66e2b5147",
+      "prompt": "a photo of a small tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides"
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "sample_seed": 1044,
+      "filename": "h2_qd_8p_simple_001_2.png",
+      "sha256": "3c9c3296c10fff3b201b40ab7c3b766c900c7ea1faa910f6fe273a7f4ddccaf5",
+      "prompt": "a photo of a leafy tree, simple white background, high quality, one complete tree, entire subject visible, empty space on all sides"
+    }
+  ]
+}

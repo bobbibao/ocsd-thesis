@@ -1,0 +1,17 @@
+{
+  "scope": "Secondary frozen four-slot trajectory, reported alongside the two-slot primary for every image.",
+  "rule": {
+    "scope": "Six H2 development sketches and both image seeds. Start at the frozen two-slot CLIP endpoint.",
+    "route": "Use all currently missing IDs in the accepted two-slot GDINO state, ascending by original slot index. Skip a planned target if an earlier accepted proposal already recovered it.",
+    "donor": "One new raw framed M2 sampling call per distinct (scene,slot), shared across scene seeds. Seed 1009 + 17*slot + 1. Use margin .35, existing whole-object prompt, SD1.5 + ControlNet, 20 DDIM steps. Crop GDINO .25 and SAM, with the standard fallbacks.",
+    "placement": "Use the original M4 placement and protect other currently GDINO-matched masks and detection boxes. No additional denoising.",
+    "acceptance": "Require changed pixels, the newly matched target and retention of every previously matched instance under full-image GDINO .35 / IoU .10. No CLIP or OWLv2 input.",
+    "measurement": "Freeze decisions and final PNG digests for all 12 images before OWLv2. Reproduce baseline per-slot under OWLv2 .30 / IoU .10; use the published mean of seed means per scene, gains, losses and the paired scene-bootstrap interval."
+  },
+  "starts": "Use actual ranks34 final PNGs and their internal GDINO matches.",
+  "reuse": "Use exactly the same fresh donors and masks as the two-slot experiment for each scene/slot.",
+  "implementation_sha256": "68a3733037b364d9877c28b2e1776133ba0e1ff22bea76848cdcbe1794a59265",
+  "primary_code_sha256": "fb14c77750a3bf96aaab12285faf9de4be09ec644b7bb0a9032534e4c0e48d7d",
+  "primary_protocol_sha256": "b681f2a4a9200369f5d943d4480f766a5fb1e6156d0f96ce2cc5d3d779b2b69d",
+  "original_manifest_sha256": "0fb540b5b32ce778e11ee1a4cead84a4965548d3feec70d571b04be50ac25a4f"
+}

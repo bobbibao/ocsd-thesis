@@ -1,0 +1,20 @@
+{
+  "acceptance": "clip",
+  "budget": 4,
+  "redraw": true,
+  "align": false,
+  "reference": "framed_missing",
+  "selection_basis": "H2 development, six scenes with paired seeds. Choose four CLIP-ranked repairs plus one fresh draw per residual GDINO miss. Both that rule and the more expensive silhouette refit scored 0.7881944444444444; freeze the simpler tied rule before opening H4.",
+  "model": "Stable Diffusion 1.5 and ControlNet Scribble; two branches, five modules.",
+  "development_results": {
+    "repair_result.json": "8309794535dbcf74e2a6a729233f7336c0d7e6f8c712476958bfe3cac714b081",
+    "clip_accept_result.json": "7f4065894c97114bdda79ae0517501cb42cf339f1883227d62529620ae89c536",
+    "ranks34/result.json": "ecba27307d41cc72a1a04a8dcf461bc0f8948dba76080ce935a729c4d60449fa",
+    "redraw/result.json": "f418b3d9c191367d966c74b31103884a68218eb8ca029818f8532655e25749ea",
+    "redraw/four/result.json": "1a162ccab2bac8bd00a05db92d307a33d32541faa170fce16a0df3c3f1f0fcaf",
+    "refit/result.json": "1ed4e831d52f12f6dbec74d6fb1500f9759c7831fe712fadf2a5ee63494d6706"
+  },
+  "paired_reference": "Full pre-update method used at the start of this experiment: select the primary/alternate render using M5, then use the accepted grouped framed correction for missing GDINO slots. The two-slot, four-slot and pre/post-redraw comparisons are ablations.",
+  "h4_gate": "One frozen candidate on all 6 layouts x 2 seeds. Mean OPR > 0.80 and paired improvement > 0 versus framed_missing. Do not tune on H4.",
+  "paper_gate": "Use all 18 archived dense scenes and seeds 0 and 1. Report success only if mean OPR >0.80 and ranks first by mean on the original common benchmark."
+}
