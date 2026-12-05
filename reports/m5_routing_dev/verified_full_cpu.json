@@ -15,7 +15,12 @@
     "redraw/route.json": "060610efc29ac2c0f403b0a4d4323fe7b10447cbb466be8797625dffd9574c94",
     "redraw/decisions.json": "827bca1b575563c0f6e8e344b99aa2aef83824d2cfab57fe536e85ebbe9b8fa4",
     "redraw/four/route.json": "c8701c3bae874e23879cbb44011b06e61e66eaa8e0fcae5e6480974cf0c34d14",
-    "redraw/four/decisions.json": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf"
+    "redraw/four/decisions.json": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf",
+    "refit/protocol.json": "307d5906af938ae0dff2ff984ecc8990962c69e14b8212e286e78e8df9f1298d",
+    "refit/route.json": "a2210d00c8779ef605f577e89335c1b3423b5d2c7904de5dbb9fc3b97cb5c5af",
+    "refit/tree.json": "fbf38130b953148e66eb52f914db59ad050400adcfdf1e4c37d7160d58096f62",
+    "refit/decisions.json": "b0aa64c9c89b50fb8c852ff90d40f9500f47e3b3527e2ad1fd1a9566865df586",
+    "refit/final_manifest.json": "8716671edeb8f9c37326ee5723cf8a816fd5b2887ebd7211bfaa72852c23a6b8"
   },
   "total_requested": 104,
   "metrics": {
@@ -56,6 +61,12 @@
       "lost": 0
     },
     "redraw_four": {
+      "opr": 0.7881944444444444,
+      "raw": 82,
+      "gained": 6,
+      "lost": 0
+    },
+    "refit": {
       "opr": 0.7881944444444444,
       "raw": 82,
       "gained": 6,
@@ -129,6 +140,15 @@
         6,
         7,
         8
+      ],
+      "refit": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -183,6 +203,13 @@
         6,
         7,
         8
+      ],
+      "refit": [
+        2,
+        4,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -243,6 +270,14 @@
         5,
         6,
         7
+      ],
+      "refit": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
       ]
     },
     {
@@ -293,6 +328,14 @@
         7
       ],
       "redraw_four": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "refit": [
         0,
         1,
         2,
@@ -367,6 +410,15 @@
         4,
         5,
         6
+      ],
+      "refit": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
@@ -433,6 +485,16 @@
         7
       ],
       "redraw_four": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "refit": [
         0,
         1,
         2,
@@ -511,6 +573,16 @@
         6,
         7,
         8
+      ],
+      "refit": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -570,6 +642,15 @@
         8
       ],
       "redraw_four": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "refit": [
         0,
         1,
         3,
@@ -657,6 +738,17 @@
         6,
         7,
         8
+      ],
+      "refit": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -737,6 +829,17 @@
         6,
         7,
         8
+      ],
+      "refit": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -785,6 +888,13 @@
         7
       ],
       "redraw_four": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "refit": [
         0,
         1,
         5,
@@ -839,6 +949,13 @@
         7
       ],
       "redraw_four": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "refit": [
         0,
         1,
         5,
@@ -846,5 +963,27 @@
         7
       ]
     }
-  ]
+  ],
+  "recorded_check": {
+    "archived_sha256": {
+      "repair_result.json": "8309794535dbcf74e2a6a729233f7336c0d7e6f8c712476958bfe3cac714b081",
+      "clip_accept_result.json": "7f4065894c97114bdda79ae0517501cb42cf339f1883227d62529620ae89c536",
+      "ranks34/result.json": "ecba27307d41cc72a1a04a8dcf461bc0f8948dba76080ce935a729c4d60449fa",
+      "redraw/result.json": "f418b3d9c191367d966c74b31103884a68218eb8ca029818f8532655e25749ea",
+      "redraw/four/result.json": "1a162ccab2bac8bd00a05db92d307a33d32541faa170fce16a0df3c3f1f0fcaf",
+      "refit/result.json": "1ed4e831d52f12f6dbec74d6fb1500f9759c7831fe712fadf2a5ee63494d6706"
+    },
+    "differences": {
+      "baseline": [],
+      "strict": [],
+      "clip_accept": [],
+      "always": [],
+      "four": [],
+      "redraw_two": [],
+      "redraw_four": [],
+      "refit": []
+    },
+    "compared_scene_seed_arms": 96,
+    "all_slots_match": true
+  }
 }
