@@ -41,7 +41,7 @@ Sau bước xếp hạng, M5 dùng Grounding DINO để tìm lại các vị tr�
 
 M5 cắt sát mặt nạ SAM của hai ứng viên sẵn có, co giãn đồng tỉ lệ và đặt giữa khung vật thể yêu cầu. Trên sáu vị trí Grounding DINO vẫn còn thiếu, 12 đề xuất tạo ra ba lần ghép ảnh được chấp nhận và không phát sinh lần khử nhiễu mới. OWLv2 ghi nhận cùng danh sách vật thể ghép được trên cả 12 ảnh trước và sau căn chỉnh. Do đó chưa có bằng chứng rằng bước này cải thiện OPR trên H2. [Cách căn chỉnh](m5_routing_dev/refit/protocol.json) · [Quyết định theo từng ảnh](m5_routing_dev/refit/decisions.json) · [Kết quả và số lượt thử](m5_routing_dev/refit/result.json)
 
-Để chấm lại tám phương án trên Colab, mở notebook 13 rồi chọn **Runtime → Run all**. Tệp JSON tải về chứa ID vật thể theo ảnh và đối chiếu với kết quả đã lưu. [Notebook 13](../notebooks/13_verify_m5_routing_h2.ipynb)
+Khi chấm lại bằng OWLv2 trên CPU, danh sách ID vật thể khớp ở cả **96/96** tổ hợp ảnh và phương án. Để tái lập trên Colab, mở notebook 13 rồi chọn **Runtime → Run all**. Tệp JSON tải về chứa ID vật thể của từng ảnh và mọi sai lệch so với kết quả đã lưu. [Kết quả kiểm chứng độc lập](m5_routing_dev/verified_full_cpu.json) · [Notebook 13](../notebooks/13_verify_m5_routing_h2.ipynb)
 
 ## Phạm vi kết luận
 
