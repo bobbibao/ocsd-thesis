@@ -1,0 +1,62 @@
+{
+  "previous_sha256": "33054e4e1c2e3044de768a97cdfb4b8c19f031fbd1c3a1a302806fd4134f6291",
+  "route_sha256": "060610efc29ac2c0f403b0a4d4323fe7b10447cbb466be8797625dffd9574c94",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 1,
+      "sample_seed": 1027,
+      "filename": "h2_qd_8p_complex_001_1.png",
+      "sha256": "bcadf5e60b7d672e9230fbeb0cd29d5a8b34acf4259bfeb107b1b730d1054b59",
+      "box": [
+        146.7731170654297,
+        170.3282012939453,
+        422.75164794921875,
+        366.36932373046875
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "slot": 3,
+      "sample_seed": 1061,
+      "filename": "h2_qd_8p_complex_001_3.png",
+      "sha256": "2b2868790cea16690a1cd1af758687e47d52f75b1c479b99bfa7ca8ae587f738",
+      "box": [
+        224.8124237060547,
+        158.1858673095703,
+        369.65631103515625,
+        378.24871826171875
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "slot": 3,
+      "sample_seed": 1061,
+      "filename": "h2_qd_8p_medium_001_3.png",
+      "sha256": "8d71d90bbfe7290e3bb4d2b319b2984863f41eb4a956f9105d91fdf66e2b5147",
+      "box": [
+        130.67340087890625,
+        88.13270568847656,
+        383.4129638671875,
+        405.61761474609375
+      ],
+      "fallback_box": false
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "slot": 2,
+      "sample_seed": 1044,
+      "filename": "h2_qd_8p_simple_001_2.png",
+      "sha256": "3c9c3296c10fff3b201b40ab7c3b766c900c7ea1faa910f6fe273a7f4ddccaf5",
+      "box": [
+        105.40185546875,
+        109.94097900390625,
+        400.2587890625,
+        403.550048828125
+      ],
+      "fallback_box": false
+    }
+  ]
+}

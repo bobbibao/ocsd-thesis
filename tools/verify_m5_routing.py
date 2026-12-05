@@ -24,6 +24,7 @@ from ocsd.vision import OWLv2
 
 
 ARMS = ('baseline', 'strict', 'clip_accept', 'always')
+EXTRA_ARMS = ('four', 'redraw_two', 'redraw_four')
 NODES = {'source', 'first', 'second_from_first', 'second_from_source'}
 DATA_DIR = 'reports/m5_routing_dev'
 OWL_REVISION = 'cfd3195ba4ea9592eec887ded089f4c08eff231d'
@@ -112,34 +113,139 @@ def evidence_manifest(read, scenes):
     return panel, hashes
 
 
-def score(scenes, panel, read, model):
+def add_extended_panel(panel, read, hashes):
+    """Join the final PNGs from each locked decision, before loading any evaluator outputs."""
+    expected = {key for key, _ in panel}
+
+    def record(name):
+        blob = read(name)
+        hashes[name] = hashlib.sha256(blob).hexdigest()
+        return json.loads(blob)
+
+    manifest = record('ranks34/final_manifest.json')
+    choices = record('ranks34/decisions.json')
+    if manifest['decisions_sha256'] != hashes['ranks34/decisions.json']:
+        raise ValueError('Four-slot final manifest differs from its locked choices')
+    four = key_by_case(manifest, expected)
+    four_choices = key_by_case(choices, expected)
+    for (sid, seed), refs in panel:
+        case = four[sid, seed]
+        name = f'finals/{sid}_s{seed}.png'
+        if case['path'] != name or case['sha256'] != four_choices[sid, seed]['final_sha256']:
+            raise ValueError(f'Four-slot image disagrees with its decision for {sid}/{seed}')
+        refs['four'] = 'ranks34/' + name, checked_sha(case['sha256'])
+    for path, base, arm in [('redraw', 'clip_accept', 'redraw_two'), ('redraw/four', 'four', 'redraw_four')]:
+        route = record(path + '/route.json')
+        decisions = record(path + '/decisions.json')
+        if decisions['route_sha256'] != hashes[path + '/route.json']:
+            raise ValueError(f'Incorrect redraw route for {arm}')
+        indexed = key_by_case({'cases':decisions['rows']}, expected)
+        sources = key_by_case(route, expected)
+        for (sid, seed), refs in panel:
+            case = indexed[sid, seed]
+            name = f'finals/{sid}_s{seed}.png'
+            source = sources[sid, seed]
+            if (case['final'] != name or case['input_sha256'] != refs[base][1]
+                    or (source['input_path'], source['sha256']) != refs[base]):
+                raise ValueError(f'Redraw input or output identity differs for {arm}/{sid}/{seed}')
+            refs[arm] = path + '/' + name, checked_sha(case['final_sha256'])
+
+
+def add_alignment_panel(panel, read, hashes):
+    expected = {key for key, _ in panel}
+    evidence = {}
+    for name in ('protocol', 'route', 'tree', 'decisions', 'final_manifest'):
+        path = f'refit/{name}.json'
+        blob = read(path)
+        hashes[path] = hashlib.sha256(blob).hexdigest()
+        evidence[name] = json.loads(blob)
+    route, decisions, final = (evidence[name] for name in ('route', 'decisions', 'final_manifest'))
+    source_decisions = 'redraw/four/decisions.json'
+    if (evidence['protocol']['source_files'][source_decisions] != hashes[source_decisions]
+            or route['protocol_sha256'] != hashes['refit/protocol.json']
+            or decisions['protocol_sha256'] != hashes['refit/protocol.json']
+            or decisions['route_sha256'] != hashes['refit/route.json']
+            or decisions['tree_sha256'] != hashes['refit/tree.json']
+            or final['decisions_sha256'] != hashes['refit/decisions.json']):
+        raise ValueError('Alignment protocol, route or final decision changed')
+    inputs, locked, finals = (key_by_case(doc, expected) for doc in (route, decisions, final))
+    for key, refs in panel:
+        sid, seed = key
+        src, step, image = inputs[key], locked[key], finals[key]
+        path = f'finals/{sid}_s{seed}.png'
+        if ((src['input_path'], src['source_sha256']) != refs['redraw_four']
+                or step['source_sha256'] != src['source_sha256']
+                or image['path'] != path or image['sha256'] != step['final_sha256']
+                or image['gdino_slots'] != step['gdino_slots']):
+            raise ValueError(f'Alignment source or selected image differs for {sid}/{seed}')
+        refs['refit'] = 'refit/' + path, checked_sha(image['sha256'])
+
+
+def compare_recorded(read, rows, arms):
+    """Access archived detector results only after full-image inference is finished."""
+    files = [('repair_result', {'baseline':'baseline', 'strict':'strict', 'always':'always'}),
+             ('clip_accept_result', {'clip_accept':'clip_accept'}),
+             ('ranks34/result', {'four':'ranks34'}),
+             ('redraw/result', {'redraw_two':'redraw'}),
+             ('redraw/four/result', {'redraw_four':'redraw'}),
+             ('refit/result', {'refit':'refit'})]
+    expected = {(r['sid'], r['seed']) for r in rows}
+    different = {arm: [] for arm in arms}
+    hashes = {}
+    for name, labels in files:
+        active = set(labels).intersection(arms)
+        if not active:
+            continue
+        path = name + '.json'
+        blob = read(path)
+        hashes[path] = hashlib.sha256(blob).hexdigest()
+        recorded = key_by_case({'cases':json.loads(blob)['rows']}, expected)
+        for r in rows:
+            obs = recorded[r['sid'], r['seed']]
+            if r['n'] != obs['n']:
+                raise ValueError(f'Object count differs for {r["sid"]}/{r["seed"]}')
+            for arm in active:
+                old, new = obs[labels[arm]], r[arm]
+                if old != new:
+                    different[arm].append(dict(sid=r['sid'], seed=r['seed'], recorded=old, verified=new))
+    return dict(archived_sha256=hashes, differences=different,
+                compared_scene_seed_arms=len(expected)*len(arms), all_slots_match=not any(different.values()))
+
+
+def score(scenes, panel, read, model, arms=ARMS):
     rows = []
     for (sid, seed), refs in panel:
         scene = scenes[sid]
         row = dict(sid=sid, seed=seed, n=scene.n)
         cache = {}
-        for arm in ARMS:
+        checked_paths = {}
+        for arm in arms:
             path, sha = refs[arm]
-            if sha not in cache:
+            if path in checked_paths:
+                if checked_paths[path] != sha:
+                    raise ValueError(f'Conflicting image hashes for {path}')
+            else:
                 data = read(path)
                 if hashlib.sha256(data).hexdigest() != sha:
                     raise ValueError(f'Image differs from its pinned manifest: {path}')
-                with Image.open(io.BytesIO(data)) as image:
-                    if (image.format, image.mode, image.size) != ('PNG','RGB',(512,512)):
-                        raise ValueError(f'Expected 512 × 512 RGB PNG: {path}')
-                    rgb = np.array(image)
-                detections = model(rgb, [o.cls for o in scene.objects], thr=.30)
-                matched = consistency(scene, detections, .10)['matched']
-                cache[sha] = [i for i,(j,_) in enumerate(matched) if j>=0]
+                checked_paths[path] = sha
+                if sha not in cache:
+                    with Image.open(io.BytesIO(data)) as image:
+                        if (image.format, image.mode, image.size) != ('PNG','RGB',(512,512)):
+                            raise ValueError(f'Expected 512 × 512 RGB PNG: {path}')
+                        rgb = np.array(image)
+                    detections = model(rgb, [o.cls for o in scene.objects], thr=.30)
+                    matched = consistency(scene, detections, .10)['matched']
+                    cache[sha] = [i for i,(j,_) in enumerate(matched) if j>=0]
             row[arm] = cache[sha]
         rows.append(row)
         print(f'{sid} · seed {seed}', flush=True)
     return rows
 
 
-def summarize(rows):
+def summarize(rows, arms=ARMS):
     metrics = {}
-    for arm in ARMS:
+    for arm in arms:
         groups = defaultdict(list)
         raw = gains = losses = 0
         for row in rows:
@@ -160,10 +266,20 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--device', choices=['cpu','cuda','mps'], default='cpu')
     parser.add_argument('--owl-path', type=Path, help='Use a local copy of the pinned OWLv2 checkpoint')
+    parser.add_argument('--extended', action='store_true', help='Also verify the four-slot and fresh-draw PNGs')
+    parser.add_argument('--alignment', action='store_true', help='Include extended policies and final silhouette alignment')
+    parser.add_argument('--check-recorded', action='store_true', help='Compare each re-scored matched slot ID to the archived evaluation')
     args = parser.parse_args()
     read = reader(args.revision, args.directory)
     scenes = {p.name: load_scene(str(p)) for p in dense_study.pilot_scenes(2)}
     panel, hashes = evidence_manifest(read, scenes)
+    arms = ARMS
+    if args.extended or args.alignment:
+        arms += EXTRA_ARMS
+        add_extended_panel(panel, read, hashes)
+    if args.alignment:
+        arms += ('refit',)
+        add_alignment_panel(panel, read, hashes)
     repo = AUX_MODELS['owlv2']
     locks = json.loads((dense_study.ROOT/'docs/paper3_20261105/run_manifest.json').read_text())['model_revisions']
     if locks[repo] != OWL_REVISION:
@@ -174,10 +290,12 @@ def main():
     else:
         MODEL_REVISIONS[repo] = OWL_REVISION
     model = OWLv2(args.device, str(args.owl_path) if args.owl_path else repo)
-    rows = score(scenes, panel, read, model)
+    rows = score(scenes, panel, read, model, arms)
     report = dict(scope='H2 retrospective verification of final images', revision=args.revision, device=args.device,
                   owlv2_revision=OWL_REVISION, manifest_sha256=hashes, total_requested=sum(r['n'] for r in rows),
-                  metrics=summarize(rows), rows=rows)
+                  metrics=summarize(rows, arms), rows=rows)
+    if args.check_recorded:
+        report['recorded_check'] = compare_recorded(read, rows, arms)
     atomic_json(args.output,report)
     for arm,m in report['metrics'].items():
         print(f"{arm}: {m['opr']:.2%}, {m['raw']}/{report['total_requested']}, +{m['gained']}/-{m['lost']}")

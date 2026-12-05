@@ -1,0 +1,24 @@
+{
+  "population": "All six H2 development scenes and both seeds, starting from four-slot plus fresh redraw.",
+  "target": "All GDINO-.35 missing instance IDs at the starting state in ascending slot order. Skip any incidentally recovered earlier in the same image.",
+  "donors": "Original wide-frame draw and seed-1010+17*slot draw, in this order. Freeze the two M2 RGB/SAM checksums per unique target. No new image generation.",
+  "pose": "Crop to the tight SAM-mask bbox and scale uniformly to fit within the annotated target box. Centre without rotation. RGB times alpha and alpha are interpolated bilinearly and filtered over a 1px radius before compositing.",
+  "protect": "Exclude all other currently GDINO-matched sketch masks and detection boxes. Apply the proposal only inside the annotated target box and permitted region.",
+  "accept": "Require changed pixels, retention of every previously GDINO-matched slot and either a newly matched target or strict gain in the local CLIP margin. Among eligible proposals, prefer target matched, then larger target margin, then original draw. Otherwise keep current image.",
+  "endpoints": "At every visit infer GDINO for the current image and both proposed images. CLIP uses the published 28 QuickDraw classes plus scene background. Seal all selected PNG hashes first; then report twelve paired OWLv2 .30 / class-Hungarian IoU .10 observations including all gains and losses and cluster-bootstrap interval. H2 is development.",
+  "source_files": {
+    "redraw/four/decisions.json": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf",
+    "redraw/four/route.json": "c8701c3bae874e23879cbb44011b06e61e66eaa8e0fcae5e6480974cf0c34d14",
+    "redraw/four/protocol.json": "2bca8e735d06282171dba73a0f93ece700238f973a8d70e14ea1a47da76f062c",
+    "redraw/masks.json": "e82f9efc2b96d86e27219c991e6874f0a20de303db21b3426b839bf178105a8c"
+  },
+  "dataset_sha256": "39fbbde7c2a298a3aafd0ddb1360f545d787b882d60305d052588e4edac2b3cc",
+  "code_sha256": "c03a81e756b710b8d8556d1eb5d0be5baa1710d33cec526b16186f99e46a980c",
+  "placement_sha256": "7f10a8406cc398d7a85f9853c46bd8ac4e45b3cc56b2e8bc3e966f322f7e24e5",
+  "internal_clip_source_sha256": "4a2636b73626aa64e59710cea51756d1aca61838180f67cea34c706009a78c89",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "owlv2": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+  }
+}
