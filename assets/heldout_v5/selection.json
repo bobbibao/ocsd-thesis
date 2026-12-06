@@ -1,0 +1,49 @@
+{
+  "schema": "ocsd-h5-peer-v1",
+  "reference": "four_redraw",
+  "candidate": "ocsd_dense",
+  "baseline_policy": {
+    "acceptance": "clip",
+    "budget": 4,
+    "redraw": true,
+    "align": false
+  },
+  "baseline_selection_sha256": "068293eb0851e182b689e0ecf26a647f9ec23c6417d0f49bedc2174ea261f52a",
+  "peer_policy": "Exactly one call per baseline image to tools.peer_instance.run_image. At most two ordered peer proposals. Same-class donor and qualifier restrictions, frozen CLIP margins, GDINO retention, SAM clipping, compositing and acceptance from the locked implementation. No fresh diffusion calls.",
+  "study": "Confirm the H2-developed same-scene peer repair on 12 unseen H5 scenes, with two fixed seeds, versus the preceding fully deployed four-slot and redraw procedure. Fixed seeds and same rendered source for both arms.",
+  "seeds": [
+    0,
+    1
+  ],
+  "development": {
+    "scene_set": "H2 development, 6 paired scenes",
+    "reference_matches": 82,
+    "peer_matches": 86,
+    "requested": 104,
+    "selection_basis": "Previously frozen top-two same-image donor rule, independently scored after decisions were locked."
+  },
+  "gate": "Open the original paper only if all 12 H5 scenes and both seeds are present, candidate scene-macro OPR > .80 and paired scene-macro OPR difference > 0. On all 18 original dense scenes report success only if candidate OPR > .80 and ranks strictly above every archived comparison and the paired four-redraw reference. OWLv2 is used only after every arm image and decision is sealed.",
+  "required_files": {
+    "assets/heldout_v5/manifest.json": "28821d6dae5ca4fa05fcd9aafb609056286ebd3c93ccf95bb024b0df27c5c150",
+    "assets/heldout_v5/protocol.json": "cd293495a8ea609c2ca0866f05ce37c61a57256395863bce5837eab3e277558d",
+    "assets/heldout_v5/source_lock.json": "fa7f9be05a20c801326160b770a97771ee84ec6739dd2be5eb5506eef198fb70",
+    "assets/heldout_v3/tuned_paper_v2.json": "9bbaba7049131b07b783b39bf29125b54c9a6eb1b90573b86246ccbc00dfc7b6",
+    "assets/paper_v3/expected_scenes.json": "ec35a53c8b0d1dac77018d2faff65e2796204095238879fcbae217e3efc2f704",
+    "docs/paper3_20261105/run_manifest.json": "5019fd1223ae966ba9c84d6f7811eb9dea9ff200b9dc3a00a529af9c380e3740",
+    "assets/dense_sd15_v1/provenance.json": "6881627c7bf5aea1ce2ed787203fd0e4e8aff6ebbecad29017e480f6ff238e26",
+    "assets/dense_sd15_v1/reference.csv": "eee3a87e09c4f98fcd9b1880ea091751b2e21218a83704e6fb412c66f162310b",
+    "assets/dense_sd15_v1/paper_inputs.zip": "c641d138eecfbc8880cda43a7f456583921fb71a12874fae7d87efe7334da9c6",
+    "tools/peer_instance.py": "df12893f297bc9c4dafdfb55d8ea1ab482691952e7a6c10ccb1d291dfcfacf10",
+    "tools/routed_holdout.py": "55b73284f96ddaf7ec9c09508b230e4a95dd216c7454b65ae40b127f9bfec316",
+    "tools/routed_candidate.py": "8ee699a3ace1a0cb5fda56eb22e3fdb41ca544d21264fa51d5b295583d59185a",
+    "tools/routed_generation.py": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+    "tools/routed_placement.py": "7f10a8406cc398d7a85f9853c46bd8ac4e45b3cc56b2e8bc3e966f322f7e24e5",
+    "tools/donor_replay.py": "1dd332c63773679b3ebaf0d7e3993ba731d5d95be4109253dbb04f8d0806c622",
+    "tools/donor_holdout.py": "ca7a236f8d56e2f4503d94ded15d86d004d832df2a45e2678d9ef4f77d0adc92",
+    "tools/paper_dense_inputs.py": "dfcd944a2bc6efdbdfc4130139646c16421fa7e2f6d924bc9d33e435779ed109",
+    "reports/m5_peer_dev/lock.json": "52db4a3cd68afb67eca01da2ebfc63c13de5c52be42c8f4a5d22adc17f3ef1ec",
+    "reports/m5_peer_dev/score.json": "78ac8aba1b9aba63a06c43b12e76662c1da1c89b4ccf27ce34dcd3eda1f5d2d2",
+    "assets/heldout_v4/selection.json": "068293eb0851e182b689e0ecf26a647f9ec23c6417d0f49bedc2174ea261f52a",
+    "reports/m5_peer_dev/independent_cpu.json": "e5bbecc73fa26282056c88b75c9ba9291098ac7e8facf54bae068e02b4836330"
+  }
+}

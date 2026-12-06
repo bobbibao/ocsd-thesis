@@ -1,0 +1,23 @@
+{
+  "dataset": "All six H2 development layouts, both seeds, four-slot CLIP + fresh M2 redraw finals.",
+  "routing": "Use the untouched source image and its locked full-frame GDINO .35 / IoU .10 matches. For each target choose the matched different instance of the same class with greatest strictly superior expected-class CLIP margin; break exact ties by lower donor ID. If target has explicit qualifiers, require identical qualifier token tuple on the donor after removing class name and articles. Unqualified targets accept a more specific donor. Missing GDINO targets rank first, then decreasing donor advantage, then ascending target and donor indices. Keep at most two routes once for each source.",
+  "margins": "Pinned CLIP ViT-L/14, existing scene-class competitor margin from square 224 crop around requested box with 0.12 margin.",
+  "proposal": "Use original, unedited source pixels for each donor. Segment once with pinned SAM and its best predicted IoU mask on original GDINO donor box, clip to this box. Skip if fewer than 50 foreground pixels. Fit with existing premultiplied RGB fit_donor to the target box. Protect all other currently GDINO-matched masks and boxes.",
+  "acceptance": "Apply selected proposals in frozen order. Require changed pixels, retain every previously matched ID and either recover the previously missing target under GDINO or strictly increase its crop CLIP margin. No rerouting or retries.",
+  "endpoint": "After sealing all 12 decisions and PNG SHA256s, run independent OWLv2 .30 full-scene, class-wise Hungarian IoU .10. Verify all prior matched IDs on originals. Report paired scene means and raw gains/losses, including unchanged images.",
+  "source_decisions_sha256": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf",
+  "source_protocol_sha256": "2bca8e735d06282171dba73a0f93ece700238f973a8d70e14ea1a47da76f062c",
+  "code_sha256": {
+    "reports/m5_peer_dev/run.py": "78f2d2b94ff453b3d98914c09071f8ddba3120086a6fc1242d57232dba2f0363",
+    "tools/peer_instance.py": "df12893f297bc9c4dafdfb55d8ea1ab482691952e7a6c10ccb1d291dfcfacf10",
+    "tools/routed_generation.py": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+    "tools/routed_placement.py": "7f10a8406cc398d7a85f9853c46bd8ac4e45b3cc56b2e8bc3e966f322f7e24e5",
+    "reports/m2_framing_preflight/masks/extract.py": "a465722aad2bf0eb638b8956242397ed046cd202d39724bfe9058bea7325112a"
+  },
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  }
+}
