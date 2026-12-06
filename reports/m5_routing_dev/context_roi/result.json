@@ -1,0 +1,450 @@
+{
+  "final_manifest_sha256": "4304dd2eea527132183d40cb59dc7dda2df5fff6ae67ffb0a3530715f5927d0c",
+  "decisions_sha256": "a0a302e94f6baa9ec1bb75dc6c65b7af2f6bef2eb63f8f59df2a3ed9d2ac7d7a",
+  "protocol_sha256": "e31191d4d772deaf9c9e85cc8053dc07227e2a03cbb15e5c24194657ba47fcc9",
+  "metrics": {
+    "baseline": {
+      "opr": 0.7881944444444444,
+      "raw": 82,
+      "requested": 104,
+      "gained": 0,
+      "lost": 0,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6666666666666667,
+          "delta": 0.0
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.6666666666666666,
+          "opr": 0.6666666666666666,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.9375,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.8333333333333333,
+          "opr": 0.8333333333333333,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.625,
+          "opr": 0.625,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "roi": {
+      "opr": 0.7789351851851851,
+      "raw": 81,
+      "requested": 104,
+      "gained": 1,
+      "lost": 2,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6111111111111112,
+          "delta": -0.05555555555555558
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.6666666666666666,
+          "opr": 0.6666666666666666,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.9375,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.8333333333333333,
+          "opr": 0.8333333333333333,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.625,
+          "opr": 0.625,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        -0.02777777777777779,
+        0.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "targeted": [
+        1
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "targeted": [
+        7
+      ],
+      "accepted": true,
+      "gained": [],
+      "lost": [
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "roi": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "targeted": [
+        1
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "roi": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "targeted": [
+        8
+      ],
+      "accepted": true,
+      "gained": [
+        8
+      ],
+      "lost": [
+        1
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "roi": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "targeted": [
+        2
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "roi": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "targeted": [
+        2
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "targeted": [
+        3
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "targeted": [
+        3
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "targeted": [
+        3
+      ],
+      "accepted": true,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "roi": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "targeted": [
+        6
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "roi": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "targeted": [
+        2
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "roi": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "targeted": [
+        2
+      ],
+      "accepted": false,
+      "gained": [],
+      "lost": []
+    }
+  ],
+  "budget": {
+    "proposals": 12,
+    "accepted": 3,
+    "targeted_misses_before": 5,
+    "DDIM_updates": 132
+  }
+}

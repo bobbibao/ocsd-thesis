@@ -1,0 +1,36 @@
+{
+  "attribution": {
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "Quick, Draw! Dataset, made available by Google, Inc., drawings contributed by Quick, Draw! players",
+    "transformations": "Simplified strokes were selected, scaled, rasterized and composed into layouts by qd-v2. Complex scenes also jitter points. Masks, placements and captions were generated.",
+    "url": "https://github.com/googlecreativelab/quickdraw-dataset"
+  },
+  "complexities": [
+    "simple",
+    "medium",
+    "complex"
+  ],
+  "design": "H5 is reserved after H4 was observed. Lock one candidate and the paired reference, inference configuration, exact code and model revisions before opening any H5 generation or detector results. Run both methods on all 12 layouts with seeds 0 and 1. Keep H5 out of tuning.",
+  "evaluation": "Report all 24 paired observations, all 12 scene-level paired differences, matched/requested counts, slot-level gains and losses, split by complexity, and paired 95% bootstrap intervals over whole scenes with seeds kept together. Use unrounded scores. Promote to the original dense benchmark only if the candidate OPR is strictly above 0.80 and the paired difference from the frozen reference is positive. Compare ranking only on the shared 18-scene original benchmark.",
+  "generator": "ocsd.data.build_quickdraw_scenes / qd-v2 with default size and duplicate-class probability",
+  "inference_seeds": [
+    0,
+    1
+  ],
+  "metric": "External full-image OWLv2, official paper revision cfd3195ba4ea9592eec887ded089f4c08eff231d, scene-class queries, threshold 0.30, same-class NMS 0.50 and Hungarian IoU 0.10. OPR is matched/requested per image, averaged over seeds then equally over scenes.",
+  "objects_per_scene": [
+    8,
+    9,
+    10
+  ],
+  "per_complexity": 4,
+  "scene_count": 12,
+  "scene_generation_seed": 20261205,
+  "selection": "For each dense scene ID, take the first generated layout with globally distinct source keys, visiting IDs lexicographically. Exclude H1\u2013H4, direct dev/canary, available original paper metadata, all 18 original dense comparison scenes, and the first 6000 official records of all 28 classes. Retry an unfilled ID with consecutive seed offsets, at most 20. No visual, generator-output or detector-based exclusions.",
+  "source_rows_1based_inclusive": [
+    6001,
+    9000
+  ],
+  "study": "OCSD SD1.5 + ControlNet dense confirmation after H4"
+}

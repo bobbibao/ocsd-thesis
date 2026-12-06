@@ -1,0 +1,129 @@
+{
+  "scope": "Independent verification of the reported H4 score table against the registered scene layouts and endpoint. No image inference.",
+  "source": {
+    "filename": "ocsd_routed_scores.zip",
+    "sha256": "c7df8cfd815bea78816908da22e4b742fc0bb723a18b61ecb22d795617b83de4",
+    "bytes": 2430,
+    "members": {
+      "h4/report.json": "b3237791e0adb038107d22f09edaad845815f5a8a1db6fa89658fbc33bd93627",
+      "h4/per_image.csv": "4f52338d8d4d1e74e8031d76b7f354bcc8d3045a20dcb8e28d862e9d9e35db95"
+    }
+  },
+  "registration": {
+    "runtime_bundle_commit": "f93974e3aa2894f4efa481c247bd655387c44a71",
+    "runtime_bundle_sha256": "07acf89507be7ed45823ce7dba5f6da759f1c285dc67e6cf02537ed7faec752c",
+    "protocol_sha256": "d7f8f64ced63b68de7b32b69f163e9a0ee04308c01730a55ecdee643f14f0056",
+    "input_manifest_sha256": "913c5633e740fb67503e03777369230922e1ceabc262667c9be906878ccefe86",
+    "selection_sha256": "068293eb0851e182b689e0ecf26a647f9ec23c6417d0f49bedc2174ea261f52a",
+    "candidate": "ocsd_dense",
+    "reference": "framed_missing",
+    "extra_slot_budget": 4,
+    "redraw": true,
+    "align": false
+  },
+  "checks": {
+    "zip_crc_valid": true,
+    "complete_grid_rows": 60,
+    "seeds_per_scene": 2,
+    "number_of_arms": 5,
+    "registered_input_files_verified": 74,
+    "reported_csv_digest_verified": true,
+    "exact_match_coverage_and_counts_valid": true,
+    "structural_metrics_finite_in_range": true,
+    "scene_means_effects_bootstrap_and_gate_agree_with_report": true,
+    "independent_fraction_recomputation_agrees": true,
+    "summary_comparison_absolute_tolerance": 1e-12
+  },
+  "metrics": {
+    "framed_missing": {
+      "macro_opr": 0.731712962962963,
+      "matched": 82,
+      "requested": 112,
+      "gained_vs_framed": 0,
+      "lost_vs_framed": 0
+    },
+    "ocsd_dense": {
+      "macro_opr": 0.7659722222222223,
+      "matched": 86,
+      "requested": 112,
+      "gained_vs_framed": 6,
+      "lost_vs_framed": 2
+    },
+    "routed_after_redraw": {
+      "macro_opr": 0.7659722222222223,
+      "matched": 86,
+      "requested": 112,
+      "gained_vs_framed": 6,
+      "lost_vs_framed": 2
+    },
+    "routed_before_redraw": {
+      "macro_opr": 0.7659722222222223,
+      "matched": 86,
+      "requested": 112,
+      "gained_vs_framed": 6,
+      "lost_vs_framed": 2
+    },
+    "routed_first_two": {
+      "macro_opr": 0.7585648148148149,
+      "matched": 85,
+      "requested": 112,
+      "gained_vs_framed": 4,
+      "lost_vs_framed": 1
+    }
+  },
+  "candidate_opr_scene_bootstrap_ci95": [
+    0.626388888888889,
+    0.9055555555555556
+  ],
+  "paired_delta_vs_framed": 0.03425925925925926,
+  "paired_delta_ci95": [
+    0.0,
+    0.08425925925925927
+  ],
+  "per_scene": {
+    "h4_qd_8p_complex_000": {
+      "requested": 16,
+      "baseline": 9,
+      "candidate": 9,
+      "delta_opr": 0.0
+    },
+    "h4_qd_8p_complex_001": {
+      "requested": 18,
+      "baseline": 15,
+      "candidate": 15,
+      "delta_opr": 0.0
+    },
+    "h4_qd_8p_medium_000": {
+      "requested": 20,
+      "baseline": 11,
+      "candidate": 14,
+      "delta_opr": 0.15
+    },
+    "h4_qd_8p_medium_001": {
+      "requested": 20,
+      "baseline": 11,
+      "candidate": 11,
+      "delta_opr": 0.0
+    },
+    "h4_qd_8p_simple_000": {
+      "requested": 18,
+      "baseline": 17,
+      "candidate": 18,
+      "delta_opr": 0.05555555555555555
+    },
+    "h4_qd_8p_simple_001": {
+      "requested": 20,
+      "baseline": 19,
+      "candidate": 19,
+      "delta_opr": 0.0
+    }
+  },
+  "redraw_same_matched_slots_on_all_12_images": true,
+  "h4_passed": false,
+  "paper_results_in_archive": false,
+  "limits": [
+    "No image files or raw OWLv2 detections in compact ZIP: matched IDs, structural metrics and thresholds cannot be re-derived from pixels.",
+    "Run-specific protocol, choices, decision receipts and timing logs are absent. Their reported hashes, model/software versions, actual GPU and runtimes cannot be independently authenticated from this packet.",
+    "Results for the original 18 comparison scenes are absent. H4 is consumed for this candidate."
+  ]
+}

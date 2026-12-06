@@ -1,0 +1,464 @@
+{
+  "bg": "at an airport",
+  "caption": "three shiny trucks, a truck, two yellow cars, an airplane and two orange trucks at an airport",
+  "complexity": "simple",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        19.0,
+        317.0,
+        123.0,
+        372.0
+      ],
+      "cls": "truck",
+      "n_strokes": 8,
+      "phrase": "shiny truck",
+      "qd_key": "6654786789179392",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 6620,
+      "recognized": true
+    },
+    {
+      "box": [
+        305.0,
+        162.0,
+        402.0,
+        231.0
+      ],
+      "cls": "truck",
+      "n_strokes": 9,
+      "phrase": "truck",
+      "qd_key": "5560982501851136",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 6397,
+      "recognized": true
+    },
+    {
+      "box": [
+        356.0,
+        304.0,
+        466.0,
+        379.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "shiny truck",
+      "qd_key": "6638469805768704",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7398,
+      "recognized": true
+    },
+    {
+      "box": [
+        144.0,
+        196.0,
+        250.0,
+        239.0
+      ],
+      "cls": "car",
+      "n_strokes": 7,
+      "phrase": "yellow car",
+      "qd_key": "4672868824645632",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 6751,
+      "recognized": true
+    },
+    {
+      "box": [
+        129.0,
+        287.0,
+        258.0,
+        370.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 6,
+      "phrase": "airplane",
+      "qd_key": "6206097591369728",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 7779,
+      "recognized": true
+    },
+    {
+      "box": [
+        31.0,
+        199.0,
+        119.0,
+        248.0
+      ],
+      "cls": "truck",
+      "n_strokes": 10,
+      "phrase": "orange truck",
+      "qd_key": "5505657551716352",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7810,
+      "recognized": true
+    },
+    {
+      "box": [
+        415.0,
+        174.0,
+        496.0,
+        210.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "orange truck",
+      "qd_key": "4749483457904640",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 8329,
+      "recognized": true
+    },
+    {
+      "box": [
+        78.0,
+        135.0,
+        152.0,
+        179.0
+      ],
+      "cls": "car",
+      "n_strokes": 6,
+      "phrase": "yellow car",
+      "qd_key": "6109171336347648",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 6475,
+      "recognized": true
+    },
+    {
+      "box": [
+        218.0,
+        146.0,
+        300.0,
+        192.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "shiny truck",
+      "qd_key": "4812462090092544",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7877,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.0,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      1,
+      8,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      3,
+      "below"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      2,
+      8,
+      "right_of"
+    ],
+    [
+      2,
+      8,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "above"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      3,
+      8,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      4,
+      8,
+      "left_of"
+    ],
+    [
+      4,
+      8,
+      "below"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "below"
+    ],
+    [
+      5,
+      8,
+      "left_of"
+    ],
+    [
+      5,
+      8,
+      "below"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ],
+    [
+      6,
+      8,
+      "right_of"
+    ],
+    [
+      7,
+      8,
+      "left_of"
+    ]
+  ],
+  "sid": "h5_qd_8p_simple_000",
+  "source_build": {
+    "original_sid": "qd_8p_simple_000",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}

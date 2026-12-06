@@ -1,0 +1,504 @@
+{
+  "bg": "near a train station",
+  "caption": "three old traffic lights, a red bus, a dog, a white bus, an orange car, a bench and a black bicycle near a train station",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        171.0,
+        314.0,
+        229.0,
+        428.0
+      ],
+      "cls": "traffic light",
+      "n_strokes": 4,
+      "phrase": "old traffic light",
+      "qd_key": "5107396923883520",
+      "qd_source_class": "traffic light",
+      "qd_source_row_1based": 8249,
+      "recognized": true
+    },
+    {
+      "box": [
+        369.0,
+        192.0,
+        419.0,
+        300.0
+      ],
+      "cls": "traffic light",
+      "n_strokes": 5,
+      "phrase": "old traffic light",
+      "qd_key": "6243390104535040",
+      "qd_source_class": "traffic light",
+      "qd_source_row_1based": 8225,
+      "recognized": true
+    },
+    {
+      "box": [
+        145.0,
+        271.0,
+        250.0,
+        326.0
+      ],
+      "cls": "bus",
+      "n_strokes": 7,
+      "phrase": "red bus",
+      "qd_key": "5976411934294016",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 7904,
+      "recognized": true
+    },
+    {
+      "box": [
+        323.0,
+        264.0,
+        427.0,
+        357.0
+      ],
+      "cls": "dog",
+      "n_strokes": 5,
+      "phrase": "dog",
+      "qd_key": "5314478658813952",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 7947,
+      "recognized": true
+    },
+    {
+      "box": [
+        21.0,
+        367.0,
+        131.0,
+        434.0
+      ],
+      "cls": "bus",
+      "n_strokes": 7,
+      "phrase": "white bus",
+      "qd_key": "5675474464276480",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 7804,
+      "recognized": true
+    },
+    {
+      "box": [
+        201.0,
+        340.0,
+        319.0,
+        404.0
+      ],
+      "cls": "car",
+      "n_strokes": 3,
+      "phrase": "orange car",
+      "qd_key": "5577403906654208",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 8826,
+      "recognized": true
+    },
+    {
+      "box": [
+        180.0,
+        125.0,
+        209.0,
+        219.0
+      ],
+      "cls": "traffic light",
+      "n_strokes": 5,
+      "phrase": "old traffic light",
+      "qd_key": "5848995928735744",
+      "qd_source_class": "traffic light",
+      "qd_source_row_1based": 6734,
+      "recognized": true
+    },
+    {
+      "box": [
+        241.0,
+        236.0,
+        338.0,
+        287.0
+      ],
+      "cls": "bench",
+      "n_strokes": 3,
+      "phrase": "bench",
+      "qd_key": "5123969508179968",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 7216,
+      "recognized": true
+    },
+    {
+      "box": [
+        90.0,
+        146.0,
+        167.0,
+        190.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 8,
+      "phrase": "black bicycle",
+      "qd_key": "5451063853318144",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 7633,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.14484319430973167,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "in_front_of"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "in_front_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "right_of"
+    ],
+    [
+      0,
+      8,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "behind"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "in_front_of"
+    ],
+    [
+      2,
+      8,
+      "right_of"
+    ],
+    [
+      2,
+      8,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "above"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "in_front_of"
+    ],
+    [
+      3,
+      8,
+      "right_of"
+    ],
+    [
+      3,
+      8,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      4,
+      8,
+      "left_of"
+    ],
+    [
+      4,
+      8,
+      "below"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "below"
+    ],
+    [
+      5,
+      8,
+      "right_of"
+    ],
+    [
+      5,
+      8,
+      "below"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      8,
+      "right_of"
+    ],
+    [
+      7,
+      8,
+      "right_of"
+    ],
+    [
+      7,
+      8,
+      "below"
+    ]
+  ],
+  "sid": "h5_qd_8p_medium_002",
+  "source_build": {
+    "original_sid": "qd_8p_medium_002",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}

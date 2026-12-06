@@ -1,0 +1,144 @@
+{
+  "dataset_manifest_sha256": "28821d6dae5ca4fa05fcd9aafb609056286ebd3c93ccf95bb024b0df27c5c150",
+  "eligible_unique_keys": 84000,
+  "excluded_source_prefix_unique_keys": 168000,
+  "generator_file_sha256": "c412781a5741f7f8edb62114753ae71d54e0793aa62f33e136c315caf7aa780c",
+  "h5_unique_keys": 104,
+  "historical_overlap": {
+    "H1": 0,
+    "H2": 0,
+    "H3": 0,
+    "H4": 0,
+    "available_original_paper_scene_json": 0,
+    "direct_canary_v1": 0,
+    "direct_dev_v1": 0,
+    "original_dense_paper_all_18": 0
+  },
+  "historical_unique_keys": {
+    "H1": 101,
+    "H2": 100,
+    "H3": 100,
+    "H4": 56,
+    "available_original_paper_scene_json": 161,
+    "direct_canary_v1": 3,
+    "direct_dev_v1": 24,
+    "original_dense_paper_all_18": 161
+  },
+  "prefix_overlap": 0,
+  "protocol_sha256": "cd293495a8ea609c2ca0866f05ce37c61a57256395863bce5837eab3e277558d",
+  "source_url_template": "https://storage.googleapis.com/quickdraw_dataset/full/simplified/{class}.ndjson",
+  "sources_by_class": {
+    "airplane": {
+      "rows_1_6000_sha256": "0d04d87638229bf9ce06e7196fa7084c7a83cb38e02522f44f4019c08afbb25e",
+      "rows_6001_9000_sha256": "722d940f8e769a6843e0a20debefcc2c30211de652d816a1426dd7c9a4f369ff"
+    },
+    "bear": {
+      "rows_1_6000_sha256": "948a907f198beccec3d2fa2851b446ccbebf6ff6b0e3d6a01a67c714f04988f9",
+      "rows_6001_9000_sha256": "e5348fc19cf150d66f6ea088c5a47d8c30b64188f96ef67430d26d57897e6c62"
+    },
+    "bench": {
+      "rows_1_6000_sha256": "970dcf50fd74146db2963d4492d0d9a69d6010cf6fd9be29cb498821586cab1d",
+      "rows_6001_9000_sha256": "d7bd1ce2a4d345615d691acbdc88728cd57131aa7e3d2021c502c965f5d8926d"
+    },
+    "bicycle": {
+      "rows_1_6000_sha256": "346fb2860ea8a3174487501be81364f34ba3eca68f5d680c6fe5724fcfd6fc94",
+      "rows_6001_9000_sha256": "84221be3ebc49e477183dffa70f6bcfb2d0097ae81bcd12a6bed1d709ebb3048"
+    },
+    "bird": {
+      "rows_1_6000_sha256": "1701ee6d9b578f0d9f46a74d48630600081acf1c100a248cbdb3975cb4d7e9b0",
+      "rows_6001_9000_sha256": "a2c3676e65def8b503865b71a88be988e699011c8702918289d87266ff33e8ee"
+    },
+    "bus": {
+      "rows_1_6000_sha256": "a8ae26204696f5e3cd8f7cc8150856384240d225ecccec94a3a82985d664ac2f",
+      "rows_6001_9000_sha256": "62a582462e67109724b93384bd14a9ba8cdf15ce94025f14c64088507388311c"
+    },
+    "car": {
+      "rows_1_6000_sha256": "539f9627ff4e9cf635a20915621fa1bea68ad801ba925c8352cdf0cc9ff6ff78",
+      "rows_6001_9000_sha256": "c1ee602734bb4caaaba4db60cb03268f214a0d0d69dd9af01b8d123cfdd81176"
+    },
+    "cat": {
+      "rows_1_6000_sha256": "df343eb243f97489a4acc456f187dd06f0a2c0eda1c2834ae6810e971b2572d8",
+      "rows_6001_9000_sha256": "5e1715dc0d752a27996f314b0f1e223fbf6b4c7ade521e5876958fc6e8dfc4fc"
+    },
+    "chair": {
+      "rows_1_6000_sha256": "2f7245d7dd597b2e36bb1e62433bb3737657c2d8a455e5f4f6548a6fc6770ac2",
+      "rows_6001_9000_sha256": "835b3295a305390d49d68b97785d259e6662e00dd7db5b7337b822b990096d47"
+    },
+    "cow": {
+      "rows_1_6000_sha256": "26af95c190cdfcdaeb746c341b0c0fdbdcbea72747a598ed001b39208283ffc0",
+      "rows_6001_9000_sha256": "127b6831f94b06e7ecf27ced2c851d10ec3fec193d9340f0abfb9c493de29785"
+    },
+    "dog": {
+      "rows_1_6000_sha256": "3f5df5bc8a9b5cb0eee28756c0c2f72a867930df472733deedf4b8bbea89884c",
+      "rows_6001_9000_sha256": "9a8371faafd26c44cef0c5d3a4cdac23a515df3af0451a80d974226c69e61393"
+    },
+    "duck": {
+      "rows_1_6000_sha256": "d6beeeca0b07402dc03cff982b30853b348010130262a1d3d1633ede69dd4dfe",
+      "rows_6001_9000_sha256": "1853e37ef4c132531840b6102b1e2b929a139b73579eb09816764017a42c8289"
+    },
+    "elephant": {
+      "rows_1_6000_sha256": "db197308cd4344a4e04c8c169124029bbc60c1860e69ec099f5f27e73c2f7c05",
+      "rows_6001_9000_sha256": "d64853110e9e0492e3d93611e092954e0eab0507755d4e3d98ec41aa8ebf29ab"
+    },
+    "fire hydrant": {
+      "rows_1_6000_sha256": "d1c83d60f6dc848d6465c06be42c51ce78295155a0d85874ab9207f9b9e2fa3a",
+      "rows_6001_9000_sha256": "a32d905c12b1e36566861d08cf148451fc45ef0f9bdbf3fa08a87851c41639e9"
+    },
+    "giraffe": {
+      "rows_1_6000_sha256": "f43484fbf6b8e2c0cf8b6e31bfb1327a994de00dde9995fe8d78bb13fca59da0",
+      "rows_6001_9000_sha256": "9fe8130f975532bcddbddbfa4568ed03e3803ec96b95de3e473f7988e38c2261"
+    },
+    "horse": {
+      "rows_1_6000_sha256": "1e5e07054e6536ba9c3755849b9970c124d6c1bf36614ec27a9df870a294e55c",
+      "rows_6001_9000_sha256": "bdcab85303956ff2697eb50a34748be607fffeb3ef5bdf9f0f4bb4e38f2785f5"
+    },
+    "house": {
+      "rows_1_6000_sha256": "9154a070b4032f6feef430b7835f72ba4f1b5aba30f9e0199ada3b83a2dc06a2",
+      "rows_6001_9000_sha256": "cdeb7ab21ae5749c4e1aa3a3fe2fb5efb22aa63f884dc1f0a1cb1d406b3240ac"
+    },
+    "motorbike": {
+      "rows_1_6000_sha256": "5db1e83f2f3fa72e15ea2f57357bd1a7e652397c9e9f334384092a4f16312a69",
+      "rows_6001_9000_sha256": "98c44b50ba88c69c5fc42e73a55e53e42da16d7a941954dcd0ec9448983c950e"
+    },
+    "rabbit": {
+      "rows_1_6000_sha256": "0cd81c48cea6fa7421440cc77d4b8b000d6593d7125dc558a0de409e4f430438",
+      "rows_6001_9000_sha256": "5c2d7586499b8f45cd74ec3a688da877114f83e5a9609c92f0c7fa399ab043c5"
+    },
+    "sailboat": {
+      "rows_1_6000_sha256": "15f175ee8234af9d69a7b5488c284615499ff0ad473484849a0334d70bb3c4bc",
+      "rows_6001_9000_sha256": "bbf2408f2c0c342db1e65b203ffd18a5dea93459c334a98851e2d75a6ddb6799"
+    },
+    "sheep": {
+      "rows_1_6000_sha256": "9933ee85306c7e41a2c1372d85d2db5b9cc4a15e49ca69ebf0922d4aef56494a",
+      "rows_6001_9000_sha256": "d2178278ebd6eb0458984a0b699d5109698113c5ff251fbbcf74d55f739fcd44"
+    },
+    "teddy-bear": {
+      "rows_1_6000_sha256": "f87dfdc72bed4ec90fb4112a795e370c8cf7507ba7782e2d21f93fbcff552f3b",
+      "rows_6001_9000_sha256": "7cd9fe98f401ecb156d973e6ac4a046645668a56095a2edc2aec3b947e7b7879"
+    },
+    "traffic light": {
+      "rows_1_6000_sha256": "8efca1d9c2a5e5c6b6fba8332e72b636743bbae48a4e5c43317506f1e59ecfbb",
+      "rows_6001_9000_sha256": "c5f17109a21a7072f7ad1c77f697df44d47ca4ce441e0291134e40be9cb51c50"
+    },
+    "train": {
+      "rows_1_6000_sha256": "6c6f6923de33d43584d5fc9cbba2e7c4e9fbc859d4e891caada83978eb9ed0c1",
+      "rows_6001_9000_sha256": "86decf95dface3cbb999b0ce5413eb0caeb46eb462d75bf2904a0bd2969902e5"
+    },
+    "tree": {
+      "rows_1_6000_sha256": "1d04424d02766ce095cced03e3af1a9ee3e592a29276104726bdbf77256307c1",
+      "rows_6001_9000_sha256": "c2574ff253a4ee992a63513bd48ec9eefd193c8ea9ebe6722b644c80488f8993"
+    },
+    "truck": {
+      "rows_1_6000_sha256": "3dcca168bb61b1ba4e788b3f237738cf3027d148b4d449e3a8e8bd5babf114f5",
+      "rows_6001_9000_sha256": "4bb30e4a6568e300179cd03cc8773261b3b3e396b1046f211514a3a890371f42"
+    },
+    "umbrella": {
+      "rows_1_6000_sha256": "b48efd7ea96ca1e3a139e1876d0570a515a9e44b509761c1ebc8f5e669721cc8",
+      "rows_6001_9000_sha256": "43b8bb2f02e62eefb56cea58d7c7f5459edefaf520a75fc90216bb31af38d559"
+    },
+    "zebra": {
+      "rows_1_6000_sha256": "a968b218f911b60e4e4d3905b8d30879bd89b8497290ab415489c28254c287ba",
+      "rows_6001_9000_sha256": "054efa476b06e5bc0de9961691c49040abcd6a3d2ad9707ccdd19eb2fc3c353d"
+    }
+  }
+}

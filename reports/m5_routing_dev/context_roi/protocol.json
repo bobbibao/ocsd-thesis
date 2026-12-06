@@ -1,0 +1,301 @@
+{
+  "population": "All 12 frozen H2 four-slot-plus-redraw images, two seeds per scene. Development only.",
+  "routing": "Measure the established CLIP expected-class minus strongest competing class/background cosine in each annotated slot at the CURRENT endpoint, same 224px crop, sign and text vocabulary. Route only the smallest margin; ties resolve to lower slot. No external detector input.",
+  "input": "Current RGB pixels and the isolated target sketch are cropped with square_crop, margin .35 each side, to 512. White padding outside the source image. Caption names the requested instance and original setting.",
+  "diffusion": "One SD1.5 + ControlNet Scribble DDIM SDEdit call per input. Encode current crop to its VAE posterior mean. Noise from CPU torch.Generator with seed 500009 + 1009*scene_image_seed + 17*target_slot. Twenty schedule steps, strength .55 (11 denoising updates), original guidance 7.5, unit ControlNet and frozen SD scene negative prompt.",
+  "blend": "Project the generated patch back through its crop transform. Edit only the supplied target sketch-instance mask, subtracting every other GDINO-matched mask and detection box. Use distance to the permitted boundary for a three-pixel inward feather. Preserve all forbidden pixels exactly.",
+  "accept": "Require changed pixels, strictly higher target CLIP margin under the same classifier and retention of all previously matched instance IDs under the frozen full-image GDINO .35 and class IoU .10. Otherwise keep original.",
+  "endpoint": "Seal both selected final checksums and decisions for all 12 cases before opening the external scorer. OWLv2 .30/class-Hungarian IoU .10; aggregate within scene first, then across scenes. Publish gained/lost including off-target, paired interval, costs, and every proposal.",
+  "source_sha256": "01c213a87291c4e2b3b9fd557dbcfc4df37ccd7739a32bc5bbfc7e40c679a1bf",
+  "sources": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_complex_000_s0.png",
+      "sha256": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_complex_000_s1.png",
+      "sha256": "15327f00aeb05b07699b5fbd28ebb06de846316798b981d5bdd797eeb51d8e12",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_complex_001_s0.png",
+      "sha256": "437e9346f41c4de7c5a8c21297a140398f8df901d87b947d272c22e6f391d2b5",
+      "gdino": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_complex_001_s1.png",
+      "sha256": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+      "gdino": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_medium_000_s0.png",
+      "sha256": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_medium_000_s1.png",
+      "sha256": "b63f9ba8e63ac8a99e91a30b52083d582fdfba4af7098766ebba06758fae9f7c",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_medium_001_s0.png",
+      "sha256": "325133469b707d8992f0d6f1e6a8459ebbc8bed7748ea6cd3856b64f82f37bf2",
+      "gdino": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_medium_001_s1.png",
+      "sha256": "02100d813f2dddff86caad319feb0b3c671c4e4bf4f5b92b88586c0b31fd7da3",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_simple_000_s0.png",
+      "sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_simple_000_s1.png",
+      "sha256": "940db45397326735314b27a3fdd7ee954670981b597cb8fae795fda485c51532",
+      "gdino": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "path": "finals/h2_qd_8p_simple_001_s0.png",
+      "sha256": "4222e796741349f042ef1e5e28ac8c23d976d79d8e771626db8da4ecaca43162",
+      "gdino": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "path": "finals/h2_qd_8p_simple_001_s1.png",
+      "sha256": "3f538dce5bbeafd177f0cfb007693efa223187c83cdcf1b00d1dddddd1b1503b",
+      "gdino": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "manifest_sha256": "39fbbde7c2a298a3aafd0ddb1360f545d787b882d60305d052588e4edac2b3cc",
+  "weights": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "owlv2": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+  },
+  "sd_files": {
+    "cn/diffusion_pytorch_model.fp16.safetensors": "46be9cc44d61ed0a0bed0b34746541c1b274e7194f2262dca7671048562bdfa1",
+    "sd/text_encoder/model.fp16.safetensors": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e",
+    "sd/unet/diffusion_pytorch_model.fp16.safetensors": "c83908253f9a64d08c25fc90874c9c8aef9a329ce1ca5fb909d73b0c83d1ea21",
+    "sd/vae/diffusion_pytorch_model.fp16.safetensors": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c"
+  },
+  "steps": 20,
+  "strength": 0.55,
+  "margin": 0.35,
+  "feather_pixels": 3,
+  "config": {
+    "steps": 20,
+    "guidance": 7.5,
+    "height": 512,
+    "width": 512,
+    "negative_prompt": "lowres, blurry, deformed, bad anatomy, extra limbs, watermark, text",
+    "K": 2,
+    "obj_steps": 20,
+    "obj_cn_scale": 1.0,
+    "obj_prompt_tmpl": "a photo of a {phrase}, simple white background, high quality",
+    "use_user_phrase": true,
+    "select_weights": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "use_identity": true,
+    "S1": 100,
+    "S2": 100,
+    "lora_scale": 0.5,
+    "lr_emb1": 0.005,
+    "lr_emb2": 5e-05,
+    "lr_lora": 0.0001,
+    "lora_rank": 16,
+    "lambda_att": 0.01,
+    "use_att_sep": true,
+    "use_blend": true,
+    "alpha": 0.2,
+    "bg_prompt_tmpl": "a photo of {bg}, high quality",
+    "placement_search": true,
+    "use_caption": true,
+    "blend_mode": "harmonized",
+    "anchor_shrink": 0.3,
+    "m2_per_seed": false,
+    "collage_strength": 0.3,
+    "use_region_attn": true,
+    "lambda0": 8.0,
+    "gamma": 1.0,
+    "use_energy": true,
+    "beta": 1.0,
+    "eta": 20.0,
+    "tau": 10,
+    "energy_tokens": "phrase",
+    "use_scene_cn": true,
+    "omega": 0.6,
+    "use_verify": true,
+    "R": 2,
+    "lambda0_boost": 1.5,
+    "verify_thr": 0.35,
+    "repair": true,
+    "repair_strength": 0.5,
+    "region_min_cell": true,
+    "caption_class_masks": true,
+    "energy_reduce": "mean",
+    "energy_grad_norm": false,
+    "cn_scale": 1.0,
+    "adapter_scale": 1.0,
+    "gligen_beta": 0.3,
+    "bo_n": 8,
+    "prompt_mode": "both",
+    "m4_fill": true,
+    "m4_erode_px": 2,
+    "m4_feather_px": 4.0,
+    "m4_release": 0.4,
+    "m4_lowpass": true,
+    "m4_shared_noise": true,
+    "m4_lora_start": 0.45,
+    "dense_canvas_strength": 0.2,
+    "m5_repair_donor": "alternate"
+  },
+  "code": {
+    "reports/m5_routing_dev/context_roi/run.py": "5f53363bf4bcf0eb36748f9aa059a04619f2e5cec29c6607e71f985b50a6adea",
+    "reports/m2_framing_preflight/pilot.py": "e58e52f5ef60fa8064dc301cc8bd7c50d0726382330f909b223aed8b6028cd89",
+    "tools/routed_generation.py": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+    "tools/routed_placement.py": "7f10a8406cc398d7a85f9853c46bd8ac4e45b3cc56b2e8bc3e966f322f7e24e5",
+    "ocsd/methods.py": "25862b473cb439c4242c82492a1b68cefcf0ef17b25c53c5c93ba129909e25ca",
+    "ocsd/sketch.py": "a83b3578e259adba4498b938a70fb36f6c50f29a9e00fdd664952b9f4c57d2a7",
+    "ocsd/engine.py": "424460415fc742f347f7a45bcd0aa538aa7c5368dcd8ccbf75687b7e4ebad97c"
+  }
+}

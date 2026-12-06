@@ -1,0 +1,409 @@
+{
+  "bg": "near a train station",
+  "caption": "six green bicycles and two buses near a train station",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        309.0,
+        248.0,
+        404.0,
+        330.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 5,
+      "phrase": "green bicycle",
+      "qd_key": "4829070682488832",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 6595,
+      "recognized": true
+    },
+    {
+      "box": [
+        384.0,
+        120.0,
+        451.0,
+        200.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 5,
+      "phrase": "green bicycle",
+      "qd_key": "5183818585604096",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 7073,
+      "recognized": true
+    },
+    {
+      "box": [
+        85.0,
+        150.0,
+        167.0,
+        199.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 6,
+      "phrase": "green bicycle",
+      "qd_key": "4701299763314688",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 8921,
+      "recognized": true
+    },
+    {
+      "box": [
+        110.0,
+        209.0,
+        218.0,
+        273.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 5,
+      "phrase": "green bicycle",
+      "qd_key": "6361424014082048",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 6904,
+      "recognized": true
+    },
+    {
+      "box": [
+        59.0,
+        384.0,
+        173.0,
+        426.0
+      ],
+      "cls": "bus",
+      "n_strokes": 5,
+      "phrase": "bus",
+      "qd_key": "5422067954483200",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 8540,
+      "recognized": true
+    },
+    {
+      "box": [
+        8.0,
+        337.0,
+        118.0,
+        392.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 5,
+      "phrase": "green bicycle",
+      "qd_key": "6382419236093952",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 8277,
+      "recognized": true
+    },
+    {
+      "box": [
+        331.0,
+        309.0,
+        457.0,
+        403.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 4,
+      "phrase": "green bicycle",
+      "qd_key": "5062232008294400",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 8043,
+      "recognized": true
+    },
+    {
+      "box": [
+        295.0,
+        372.0,
+        408.0,
+        429.0
+      ],
+      "cls": "bus",
+      "n_strokes": 3,
+      "phrase": "bus",
+      "qd_key": "6403201710424064",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 7649,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.15014467228582212,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "above"
+    ],
+    [
+      0,
+      6,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      6,
+      "behind"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "above"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "in_front_of"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "behind"
+    ]
+  ],
+  "sid": "h5_qd_8p_complex_000",
+  "source_build": {
+    "original_sid": "qd_8p_complex_000",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}

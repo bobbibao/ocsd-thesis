@@ -1,0 +1,379 @@
+{
+  "bg": "at an airport",
+  "caption": "two shiny trucks, three orange trucks, two black birds and an old airplane at an airport",
+  "complexity": "simple",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        224.0,
+        354.0,
+        359.0,
+        450.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "shiny truck",
+      "qd_key": "6216323438739456",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 6845,
+      "recognized": true
+    },
+    {
+      "box": [
+        163.0,
+        237.0,
+        275.0,
+        311.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "orange truck",
+      "qd_key": "5452496656924672",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 8396,
+      "recognized": true
+    },
+    {
+      "box": [
+        4.0,
+        239.0,
+        99.0,
+        315.0
+      ],
+      "cls": "truck",
+      "n_strokes": 6,
+      "phrase": "shiny truck",
+      "qd_key": "5652149134426112",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7539,
+      "recognized": true
+    },
+    {
+      "box": [
+        314.0,
+        239.0,
+        421.0,
+        340.0
+      ],
+      "cls": "bird",
+      "n_strokes": 7,
+      "phrase": "black bird",
+      "qd_key": "6608294955188224",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 8324,
+      "recognized": true
+    },
+    {
+      "box": [
+        265.0,
+        145.0,
+        350.0,
+        193.0
+      ],
+      "cls": "truck",
+      "n_strokes": 5,
+      "phrase": "orange truck",
+      "qd_key": "5764374335586304",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7564,
+      "recognized": true
+    },
+    {
+      "box": [
+        95.0,
+        153.0,
+        176.0,
+        212.0
+      ],
+      "cls": "truck",
+      "n_strokes": 7,
+      "phrase": "orange truck",
+      "qd_key": "5447400913108992",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 7578,
+      "recognized": true
+    },
+    {
+      "box": [
+        68.0,
+        335.0,
+        197.0,
+        427.0
+      ],
+      "cls": "bird",
+      "n_strokes": 11,
+      "phrase": "black bird",
+      "qd_key": "5422136455856128",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 6283,
+      "recognized": true
+    },
+    {
+      "box": [
+        365.0,
+        346.0,
+        483.0,
+        440.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 9,
+      "phrase": "old airplane",
+      "qd_key": "6160753641914368",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 7316,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.0,
+  "relations": [
+    [
+      0,
+      1,
+      "right_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ]
+  ],
+  "sid": "h5_qd_8p_simple_001",
+  "source_build": {
+    "original_sid": "qd_8p_simple_001",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}

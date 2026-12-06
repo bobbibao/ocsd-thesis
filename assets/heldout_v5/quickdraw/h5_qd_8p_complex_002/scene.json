@@ -1,0 +1,539 @@
+{
+  "bg": "by a lake",
+  "caption": "a brown cow, four shiny sailboats, a small duck, two dogs and a cow by a lake",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        218.0,
+        213.0,
+        307.0,
+        277.0
+      ],
+      "cls": "cow",
+      "n_strokes": 4,
+      "phrase": "brown cow",
+      "qd_key": "5366768652517376",
+      "qd_source_class": "cow",
+      "qd_source_row_1based": 8073,
+      "recognized": true
+    },
+    {
+      "box": [
+        320.0,
+        216.0,
+        430.0,
+        329.0
+      ],
+      "cls": "sailboat",
+      "n_strokes": 2,
+      "phrase": "shiny sailboat",
+      "qd_key": "4590866758893568",
+      "qd_source_class": "sailboat",
+      "qd_source_row_1based": 7512,
+      "recognized": true
+    },
+    {
+      "box": [
+        142.0,
+        334.0,
+        264.0,
+        456.0
+      ],
+      "cls": "sailboat",
+      "n_strokes": 2,
+      "phrase": "shiny sailboat",
+      "qd_key": "5766270530093056",
+      "qd_source_class": "sailboat",
+      "qd_source_row_1based": 8742,
+      "recognized": true
+    },
+    {
+      "box": [
+        59.0,
+        184.0,
+        171.0,
+        282.0
+      ],
+      "cls": "sailboat",
+      "n_strokes": 2,
+      "phrase": "shiny sailboat",
+      "qd_key": "6478445628358656",
+      "qd_source_class": "sailboat",
+      "qd_source_row_1based": 6411,
+      "recognized": true
+    },
+    {
+      "box": [
+        99.0,
+        125.0,
+        189.0,
+        198.0
+      ],
+      "cls": "duck",
+      "n_strokes": 2,
+      "phrase": "small duck",
+      "qd_key": "5872808531853312",
+      "qd_source_class": "duck",
+      "qd_source_row_1based": 8201,
+      "recognized": false
+    },
+    {
+      "box": [
+        249.0,
+        309.0,
+        354.0,
+        367.0
+      ],
+      "cls": "sailboat",
+      "n_strokes": 3,
+      "phrase": "shiny sailboat",
+      "qd_key": "6361744521822208",
+      "qd_source_class": "sailboat",
+      "qd_source_row_1based": 8143,
+      "recognized": true
+    },
+    {
+      "box": [
+        126.0,
+        302.0,
+        228.0,
+        367.0
+      ],
+      "cls": "dog",
+      "n_strokes": 6,
+      "phrase": "dog",
+      "qd_key": "5393850019348480",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 8980,
+      "recognized": true
+    },
+    {
+      "box": [
+        200.0,
+        254.0,
+        297.0,
+        353.0
+      ],
+      "cls": "cow",
+      "n_strokes": 2,
+      "phrase": "cow",
+      "qd_key": "5813462569582592",
+      "qd_source_class": "cow",
+      "qd_source_row_1based": 8690,
+      "recognized": true
+    },
+    {
+      "box": [
+        388.0,
+        136.0,
+        485.0,
+        210.0
+      ],
+      "cls": "dog",
+      "n_strokes": 3,
+      "phrase": "dog",
+      "qd_key": "4844809384624128",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 8003,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.15551137618732053,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "above"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "above"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "above"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "behind"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "behind"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      1,
+      8,
+      "left_of"
+    ],
+    [
+      1,
+      8,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      3,
+      "below"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "in_front_of"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      6,
+      "in_front_of"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "in_front_of"
+    ],
+    [
+      2,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      8,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "in_front_of"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      3,
+      8,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      4,
+      8,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "in_front_of"
+    ],
+    [
+      5,
+      8,
+      "left_of"
+    ],
+    [
+      5,
+      8,
+      "below"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ],
+    [
+      6,
+      7,
+      "in_front_of"
+    ],
+    [
+      6,
+      8,
+      "left_of"
+    ],
+    [
+      6,
+      8,
+      "below"
+    ],
+    [
+      7,
+      8,
+      "left_of"
+    ],
+    [
+      7,
+      8,
+      "below"
+    ]
+  ],
+  "sid": "h5_qd_8p_complex_002",
+  "source_build": {
+    "original_sid": "qd_8p_complex_002",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}

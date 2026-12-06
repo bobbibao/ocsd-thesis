@@ -1,0 +1,504 @@
+{
+  "bg": "on a city street",
+  "caption": "a gray dog, three dogs, an orange truck, a bicycle, a small traffic light, a yellow fire hydrant and a small dog on a city street",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v5",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        380.0,
+        337.0,
+        485.0,
+        408.0
+      ],
+      "cls": "dog",
+      "n_strokes": 1,
+      "phrase": "gray dog",
+      "qd_key": "6416475071971328",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 7054,
+      "recognized": true
+    },
+    {
+      "box": [
+        273.0,
+        296.0,
+        397.0,
+        355.0
+      ],
+      "cls": "dog",
+      "n_strokes": 4,
+      "phrase": "dog",
+      "qd_key": "5439178886086656",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 7737,
+      "recognized": true
+    },
+    {
+      "box": [
+        307.0,
+        208.0,
+        417.0,
+        292.0
+      ],
+      "cls": "truck",
+      "n_strokes": 4,
+      "phrase": "orange truck",
+      "qd_key": "5062935946723328",
+      "qd_source_class": "truck",
+      "qd_source_row_1based": 6048,
+      "recognized": true
+    },
+    {
+      "box": [
+        386.0,
+        292.0,
+        489.0,
+        375.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 4,
+      "phrase": "bicycle",
+      "qd_key": "5897367305846784",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 6556,
+      "recognized": true
+    },
+    {
+      "box": [
+        417.0,
+        205.0,
+        447.0,
+        306.0
+      ],
+      "cls": "traffic light",
+      "n_strokes": 5,
+      "phrase": "small traffic light",
+      "qd_key": "6464085438758912",
+      "qd_source_class": "traffic light",
+      "qd_source_row_1based": 7731,
+      "recognized": true
+    },
+    {
+      "box": [
+        53.0,
+        234.0,
+        175.0,
+        340.0
+      ],
+      "cls": "fire hydrant",
+      "n_strokes": 4,
+      "phrase": "yellow fire hydrant",
+      "qd_key": "4650723587391488",
+      "qd_source_class": "fire hydrant",
+      "qd_source_row_1based": 7111,
+      "recognized": true
+    },
+    {
+      "box": [
+        339.0,
+        139.0,
+        437.0,
+        192.0
+      ],
+      "cls": "dog",
+      "n_strokes": 2,
+      "phrase": "dog",
+      "qd_key": "5810204836888576",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 6329,
+      "recognized": true
+    },
+    {
+      "box": [
+        140.0,
+        271.0,
+        250.0,
+        365.0
+      ],
+      "cls": "dog",
+      "n_strokes": 5,
+      "phrase": "small dog",
+      "qd_key": "5737550218002432",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 6431,
+      "recognized": true
+    },
+    {
+      "box": [
+        439.0,
+        244.0,
+        508.0,
+        364.0
+      ],
+      "cls": "dog",
+      "n_strokes": 6,
+      "phrase": "dog",
+      "qd_key": "5908460455591936",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 7715,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.30730272831236727,
+  "relations": [
+    [
+      0,
+      1,
+      "right_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      1,
+      "in_front_of"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "in_front_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "in_front_of"
+    ],
+    [
+      1,
+      2,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      3,
+      "behind"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "left_of"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      2,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      8,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "in_front_of"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      8,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      4,
+      8,
+      "left_of"
+    ],
+    [
+      4,
+      8,
+      "above"
+    ],
+    [
+      4,
+      8,
+      "behind"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "behind"
+    ],
+    [
+      5,
+      8,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      8,
+      "left_of"
+    ],
+    [
+      6,
+      8,
+      "above"
+    ],
+    [
+      7,
+      8,
+      "left_of"
+    ]
+  ],
+  "sid": "h5_qd_8p_complex_001",
+  "source_build": {
+    "original_sid": "qd_8p_complex_001",
+    "seed": 20261205,
+    "source_rows_1based_inclusive": [
+      6001,
+      9000
+    ]
+  },
+  "split": "quickdraw"
+}
