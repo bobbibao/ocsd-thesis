@@ -1,0 +1,103 @@
+{
+  "code": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+  "driver": "697b1360d40c49b3383612dc90e0a3a556330f2714e04423e786ae703f01f31e",
+  "inputs": {
+    "h2_qd_8p_complex_000/0": {
+      "peer": "64babc52960d8a7fff241d402e3e77d5474c075fce67db278f2ac8d28d8dd2bb",
+      "four": "64babc52960d8a7fff241d402e3e77d5474c075fce67db278f2ac8d28d8dd2bb",
+      "primary": "5e4e67bc9fa63ce6ba0cdb0bd0d552289f1d2e2a775384157fd21fc5883a9e63",
+      "alternate": "a443e86a13fa395a3f6e6e771245a74c71013d7197e2de272a9a6b1780b2af18"
+    },
+    "h2_qd_8p_complex_000/1": {
+      "peer": "df81df5ecfbd1318babcdd9dad540ec25c6a23eb158759f98b3a95b39f5799a7",
+      "four": "d2a3880a46deb46d58faf4dda4c8ab204f2eb1be06d45e509dd01c30567ed263",
+      "primary": "fabfeb64a32477b43653c7b75bfbf96684bb79c4639e656f49c4797fa543a9f4",
+      "alternate": "1fe7e281fe290865e7c6c6d8d0bbff0ee492af9621288accd4ed188c62ee9ad8"
+    },
+    "h2_qd_8p_complex_001/0": {
+      "peer": "2e2970d847081f80d911537126542749bda1230b5bae368269e4bbd08ea466f4",
+      "four": "77bdfb3956b368304dbf5d7361ee7414e80d5cc1b645299ed2237b565b183c13",
+      "primary": "ecb5ca0a1feace2f482fdf73f91acb24346a4d7cdc7bf11c52dac5f34faa1e15",
+      "alternate": "0f5da65f73f2f6993c89e7b63d9d71946581919a44d519a4bb047c22cfca6c59"
+    },
+    "h2_qd_8p_complex_001/1": {
+      "peer": "9b5faff99ef0411b8b3b768773dd68c3e32f09441566494dae9c64a54379fff1",
+      "four": "9b5faff99ef0411b8b3b768773dd68c3e32f09441566494dae9c64a54379fff1",
+      "primary": "63cea06d4ab9facfb8c9ba95a3da00dd5162eca9ec27af96d868b218d0aef5c7",
+      "alternate": "2550d3a61031756418084b55dff9a313a7771f52c03fbb2f15560295bf752ab9"
+    },
+    "h2_qd_8p_medium_000/0": {
+      "peer": "bcf1a109d87d3c3fb207c674e07f576b2aa4f62ff0e48406d7b4c9f7a1114a41",
+      "four": "bcf1a109d87d3c3fb207c674e07f576b2aa4f62ff0e48406d7b4c9f7a1114a41",
+      "primary": "d63a749fae8ce6ef916db2f5d070c80e5807ea990e40dac7cc6e6fe580e135db",
+      "alternate": "0ebcade7b7a301860302ed5a7e224974b81f14247efbccf3a142453ebf2a44ad"
+    },
+    "h2_qd_8p_medium_000/1": {
+      "peer": "4bc166721882fa853493625565fa21be915730337edf69bd7cce92d795fd09e0",
+      "four": "d858bb31d681f4f29595ef6fce8246808390955142a9a47a0e71d1115cb44083",
+      "primary": "d858bb31d681f4f29595ef6fce8246808390955142a9a47a0e71d1115cb44083",
+      "alternate": "9050af3530e2a604f3d8997e68ebe28f1dae0c836d513e3c34fc3738d5c146be"
+    },
+    "h2_qd_8p_medium_001/0": {
+      "peer": "6fc54eb6593adc2b6ba9f840cd85183a6b8f290a53bfc75c3f6825a1768a19ff",
+      "four": "cbbeb853469df7e252316f776e9e658f23e89da0ad39ac46528759ecbea64fab",
+      "primary": "c1be8ef648eecd5b7dd20449eb038e4fa9bdf47d32f964fb25ff763f937840a9",
+      "alternate": "070c77bbd03d7ea5817c89aeb7b03fe39da9fe500702fccd7b4d98c324966b25"
+    },
+    "h2_qd_8p_medium_001/1": {
+      "peer": "214fc82effb1d4877f0bd857d7189052124813dda99049101e659ae793ca2296",
+      "four": "caa86a8818475dab06bb975edadfe56af8b5f65d4a66c8d410e6055cce2977c5",
+      "primary": "037185942d7c2b53cfa6654fabea6d418bad0c3dda8cdb89654533b1c93413ac",
+      "alternate": "190dc5098c916d2cb6b91a9ee9d8405ddc94547ad98c92576bc48cd55a7d6dc1"
+    },
+    "h2_qd_8p_simple_000/0": {
+      "peer": "a235c4c7372b9398e508b4e7bbaf8812d476901cad9b16bee4b651696fa3cce4",
+      "four": "a235c4c7372b9398e508b4e7bbaf8812d476901cad9b16bee4b651696fa3cce4",
+      "primary": "680af508805a299837b83052d01eb772b50347a7f1ed37f43d842cd0ce1b3bff",
+      "alternate": "987cc6101a7aed72eee16b37ca5c57978f954591d3d59045d84c88f3eca51dd4"
+    },
+    "h2_qd_8p_simple_000/1": {
+      "peer": "3b66b78b9fd8f0b550b8d3ce906364b43aa955dcbdfdb1b48a1a22a3840a6444",
+      "four": "abed0308149d8de40cbc89be1d49495b0a9dda5d2b954de021f904c753c2c73e",
+      "primary": "1cebca0251e9e82205a6850fb75b1abbc4586103fe7001b33075e7f9cc8be33e",
+      "alternate": "de470dbad9e3a68bf1e2f6652938e4be76656a5834850cb7dbd19bfd7a1909ba"
+    },
+    "h2_qd_8p_simple_001/0": {
+      "peer": "003105a4836b9b15f09f9d14264e0e8ebd2ec70c4c4c0d3a26af5bd23e245377",
+      "four": "a331d36e4ff0a826bf9cdf571616011da46598451c373ab19d4380a093cbea9f",
+      "primary": "f90777125deb63989af318448b0dc533406604c9f6b9a281a4696fab29562de7",
+      "alternate": "d47df2a18bb982518c9c376f84efa5be6b8b3ca26c3c523928f57e1d893ed10a"
+    },
+    "h2_qd_8p_simple_001/1": {
+      "peer": "94b3e2cb2bddc1226e1ffba3fc66c397a398f7c1a67dec98384effcc7792fdc0",
+      "four": "d5b03efb7737f4662cfac4528f39929ff9a3da1e8a392043c8a114b3bc102efe",
+      "primary": "151e6745dc81852759b94c9f73b04e9ff9ac6142b202b45736c23ab49fa5e3e5",
+      "alternate": "29a3f082f7782e792f182bae46d706beea44f4b1f971298ed7338ca780de3e2a"
+    },
+    "h3_qd_8p_complex_001/0": {
+      "ocsd_primary_donor": "4ae6581d0709eaa7f6a4af60b4f61f6923aef96f1eed99297fed3ea4877aa7d3",
+      "ocsd_alternate_donor": "113a0d2c62800d45dab2b064d5af0e0adc99b73e6f81ee81a1a5d1ccf7c5b07b"
+    },
+    "h3_qd_8p_complex_001/1": {
+      "ocsd_primary_donor": "77b89c8077b77c4cbaf08d9480759159a13c5bf29ba71ee12f270020864ec945",
+      "ocsd_alternate_donor": "3f05359c20c5c58dfae281197e75ddd74283e139d54e4e06d8129d211cb685f9"
+    },
+    "h3_qd_8p_medium_000/0": {
+      "ocsd_primary_donor": "a7273ccdf749d8b41e8c3711cc1473972e01f4c2ee8bb9a887bc80fbc591884c",
+      "ocsd_alternate_donor": "453a8d9ecf4fedb204d73b588d308604f7a13ea7cd9f63acaab1ef5ebfad48f8"
+    },
+    "h3_qd_8p_medium_000/1": {
+      "ocsd_primary_donor": "5c4521895d748f9ccad5e70bb94d47b946dd4e6d6c45dc04c89da4cdde333771",
+      "ocsd_alternate_donor": "9803a2f6f8033eb67168242dd9f6dde4fdda41549a0114b25a621e9afac202fe"
+    },
+    "h3_qd_8p_medium_001/0": {
+      "ocsd_primary_donor": "9694428f636fdd958c964f5a5436e81444759c76045a18567d54d572a58c78ea",
+      "ocsd_alternate_donor": "42c5fe1292ed93765d15c9ced8158a4440f080306bbb1ec9f45e68ef5f04e216"
+    },
+    "h3_qd_8p_medium_001/1": {
+      "ocsd_alternate_donor": "206d22da41918822842b9e37d70c3b19443d07ea1d8cf018086b3b864b87a4cd",
+      "ocsd_primary_donor": "935a4c547beeabf60204c3bfac71f7a44d3d5f62183f70cab3bdbd3a8d9cd092"
+    }
+  },
+  "design": "H2 full six paired layouts: A rank the same four available complete images in peer/four/primary/alternate order. B rank two genuine stochastic peer images per layout using seeds 0 and 1. In B there is ONE selected image per layout, compared to uniform choice over the same two; never count this as twelve candidate samples. H3 supplementary transfer on three prior diagnostic layouts uses both original donor images for A and the two original deployed donor-choice images for B. Tie order in B is ascending seed. No H5 or paper use. If either method improves H2 and exceeds .80, prefer A if it matches or exceeds B since A needs no additional rendering. Prospective B must use disjoint pairs (0,2) and (1,3) for two independent outputs. H6 is a fresh fixed test."
+}

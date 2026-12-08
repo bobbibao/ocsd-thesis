@@ -1,0 +1,40 @@
+{
+  "study": "OCSD SD1.5 and scribble ControlNet, two branches and five modules. Modify only final M5 selection.",
+  "policy": "stochastic_pair",
+  "seed_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "output_seeds": [
+    0,
+    1
+  ],
+  "candidates": "For each output compare the two complete images from the existing OCSD peer repair. Use the frozen, unrounded two-view Grounding DINO rank. Ties retain the primary seed. Preserve the exact chosen RGB image. Use one output per pair.",
+  "primary": "Scene-balanced external full-image OWLv2 OPR. After generation and selection are sealed, evaluate at threshold .30 using class-wise Hungarian matches at IoU .10. H6 requires OPR strictly above .80 and positive paired change against single-render OCSD on seeds 0 and 1. One frozen H6 trial.",
+  "paper": "Run only after the registered H6 gate. Original common 18 dense scenes. Success requires >.80, strict first mean versus all original entries and greater than the paired peer comparator.",
+  "cost": "Each selected output requires two complete proposals. Also report the expected OPR of uniform selection over exactly those two images and the paired scene-bootstrap interval. Reuse shared deterministic M2/M3 when possible.",
+  "development": {
+    "H2": "Six scenes. One two-render pool and one actual selected whole image per scene. The fixed ranker achieved 84.7222%, versus 82.7546% averaged over both input candidates. Same-seed ranking tied. Two-pool seed schedule is for prospective H6 only.",
+    "H3": "Three previously chosen diagnostic layouts and earlier OCSD donor outputs. Ranking decreased the supplementary transfer score from 82.50% to 80.00%. H3 is not equivalent to confirmation on the complete peer method.",
+    "H5": "79.2708% on the earlier peer method. Failed the registered gate. No original benchmark opened by H5. No new selector evaluated or tuned on H5."
+  },
+  "files": {
+    "assets/heldout_v6/manifest.json": "e89029ce5b3f99c7583bdbb2d7e1df56cecfaee4b3c91a0e2f40cb0b02aa0285",
+    "assets/heldout_v6/protocol.json": "61e42e534cb4d17b40989a812deb33e3d4c70043799b375657fc3f73cb668a32",
+    "assets/heldout_v6/source_lock.json": "3287ff815d5bb02c570e7daf9ec93371ac6780b0e73392fd120b576dc2e17776",
+    "tools/auxiliary_render.py": "a10d9ebd89188d3cefafe7725e158315990dd1dc9d14efecfa5c4dbbf37976a0",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+    "tools/ranking_budget.py": "83c4a2f3885331d0eb2504466092959378bed07b38df71957df48c2004e3990f",
+    "tools/confirmation_holdout.py": "e0a866796183b5cb3567d4a57805bb53b53da65530fadd9db0b229c4002a23ce",
+    "tools/peer_holdout.py": "06aa8c4bca5f3dfcbf0bec23540d06f89a1e40921d94cb8fd971c76b149c163f",
+    "reports/m5_rank_dev/lock.json": "93bccbcaa46dbdd4bc6c3d312c3e21331f6d15eeb510228c793fa463a944255e",
+    "reports/m5_rank_dev/decisions.json": "46a646a5bdaf008e3811a07f2c40002f3b1bc0804f8b5bb1d9e3bd8fcc2bca7f",
+    "reports/m5_rank_dev/score.json": "447a2f57fda43ac9d13126d8f2d40e37a90b6868f38a35c1befa0bbc61f5a3ce"
+  }
+}

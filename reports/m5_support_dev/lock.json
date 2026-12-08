@@ -1,0 +1,19 @@
+{
+  "source_sha256": "bfa83bde4f40c2cbcd128f3a8cef41e460054a899deb2f844c72546b12370234",
+  "code_sha256": {
+    "reports/m5_support_dev/run.py": "757887ed27ea2490d5ed86c302c8709143137c9196778863717eef6973f0d9f8",
+    "tools/support_instance.py": "fe22f2f9205a4b2fb21293f132839c448a1bd74f0231cbb6e49893f738c96d7e",
+    "tools/routed_generation.py": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+    "tools/peer_instance.py": "df12893f297bc9c4dafdfb55d8ea1ab482691952e7a6c10ccb1d291dfcfacf10"
+  },
+  "model_sha256": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "theory": "The same-class peer edit is limited to repeated objects in its input. Retrieve verified examples from other development sketches when the requested class is absent as a reliable exemplar within the current scene. Geometry, phrase and independent visual evidence constrain transfer.",
+  "library": "Twelve H2 peer renders only, with no ground-truth evaluation detections or human selection. Candidate source slots require a GDINO match at .35 with layout IoU >=.30 and strictly positive CLIP class margin. For each source layout, class and qualifier tuple choose its highest CLIP margin; ties by seed then slot. Crop SAM foreground clipped to matched GDINO rectangle, skip masks <50 pixels, store tight lossless RGBA. Frozen library is reused at inference.",
+  "routing": "Never use another seed of the target layout as a donor; exclude the full layout including both seeds. Require same class and compatible qualifiers; reject source-to-target aspect ratios outside [1/2,2]. Target only missing GDINO slots or nonpositive/negative competitors (strictly negative for currently matched). Donor CLIP margin must exceed zero and target margin. Missing first, then largest margin advantage; at most two. Preserve all previously GDINO-matched slots and require target recovery or strictly improved local margin after placement.",
+  "endpoint": "After sealing all twelve output images, independently score whole RGB images using pinned OWLv2 threshold .30/IoU .10 and confirm peer original matches. Strictly >.80 and paired positive margin over peer for further investigation. Development reuse and limited class coverage constrain generalization; a fresh holdout is required. No H5 or paper images used."
+}
