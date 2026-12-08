@@ -1,0 +1,374 @@
+{
+  "bg": "on a city street",
+  "caption": "three green motorcycles, a white cat, a white house, two white benches and a green bus on a city street",
+  "complexity": "simple",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v6",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        108.0,
+        223.0,
+        219.0,
+        317.0
+      ],
+      "cls": "motorcycle",
+      "n_strokes": 11,
+      "phrase": "green motorcycle",
+      "qd_key": "5369538256306176",
+      "qd_source_class": "motorbike",
+      "qd_source_row_1based": 9052,
+      "recognized": true
+    },
+    {
+      "box": [
+        333.0,
+        212.0,
+        448.0,
+        300.0
+      ],
+      "cls": "motorcycle",
+      "n_strokes": 8,
+      "phrase": "green motorcycle",
+      "qd_key": "5954652841443328",
+      "qd_source_class": "motorbike",
+      "qd_source_row_1based": 9968,
+      "recognized": true
+    },
+    {
+      "box": [
+        78.0,
+        360.0,
+        191.0,
+        411.0
+      ],
+      "cls": "cat",
+      "n_strokes": 14,
+      "phrase": "white cat",
+      "qd_key": "4809904386736128",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 9291,
+      "recognized": true
+    },
+    {
+      "box": [
+        196.0,
+        323.0,
+        292.0,
+        458.0
+      ],
+      "cls": "house",
+      "n_strokes": 4,
+      "phrase": "white house",
+      "qd_key": "5111058974900224",
+      "qd_source_class": "house",
+      "qd_source_row_1based": 10110,
+      "recognized": true
+    },
+    {
+      "box": [
+        338.0,
+        359.0,
+        467.0,
+        455.0
+      ],
+      "cls": "motorcycle",
+      "n_strokes": 8,
+      "phrase": "green motorcycle",
+      "qd_key": "5222831786819584",
+      "qd_source_class": "motorbike",
+      "qd_source_row_1based": 11090,
+      "recognized": true
+    },
+    {
+      "box": [
+        355.0,
+        158.0,
+        456.0,
+        199.0
+      ],
+      "cls": "bench",
+      "n_strokes": 4,
+      "phrase": "white bench",
+      "qd_key": "5796865054343168",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 9683,
+      "recognized": true
+    },
+    {
+      "box": [
+        15.0,
+        207.0,
+        103.0,
+        278.0
+      ],
+      "cls": "bench",
+      "n_strokes": 7,
+      "phrase": "white bench",
+      "qd_key": "5493568225411072",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 10317,
+      "recognized": true
+    },
+    {
+      "box": [
+        208.0,
+        176.0,
+        296.0,
+        219.0
+      ],
+      "cls": "bus",
+      "n_strokes": 10,
+      "phrase": "green bus",
+      "qd_key": "6202789107597312",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 10553,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.0,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "above"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      6,
+      "below"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ]
+  ],
+  "sid": "h6_qd_8p_simple_003",
+  "source_build": {
+    "original_sid": "qd_8p_simple_003",
+    "seed": 20261206,
+    "source_rows_1based_inclusive": [
+      9001,
+      12000
+    ]
+  },
+  "split": "quickdraw"
+}

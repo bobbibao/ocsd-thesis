@@ -1,0 +1,404 @@
+{
+  "bg": "in a living room",
+  "caption": "a small cat, a big dog, a black chair, two orange umbrellas, a gray dog, a small dog and a white umbrella in a living room",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v6",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        271.0,
+        139.0,
+        352.0,
+        202.0
+      ],
+      "cls": "cat",
+      "n_strokes": 9,
+      "phrase": "small cat",
+      "qd_key": "5427835424473088",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 11896,
+      "recognized": true
+    },
+    {
+      "box": [
+        375.0,
+        233.0,
+        469.0,
+        292.0
+      ],
+      "cls": "dog",
+      "n_strokes": 9,
+      "phrase": "big dog",
+      "qd_key": "6335450094501888",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 11911,
+      "recognized": true
+    },
+    {
+      "box": [
+        46.0,
+        155.0,
+        92.0,
+        259.0
+      ],
+      "cls": "chair",
+      "n_strokes": 4,
+      "phrase": "black chair",
+      "qd_key": "5775415635345408",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 9647,
+      "recognized": true
+    },
+    {
+      "box": [
+        322.0,
+        249.0,
+        419.0,
+        336.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "orange umbrella",
+      "qd_key": "5326276296441856",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 10304,
+      "recognized": true
+    },
+    {
+      "box": [
+        119.0,
+        127.0,
+        218.0,
+        203.0
+      ],
+      "cls": "dog",
+      "n_strokes": 5,
+      "phrase": "gray dog",
+      "qd_key": "6593194575790080",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 10725,
+      "recognized": true
+    },
+    {
+      "box": [
+        359.0,
+        140.0,
+        448.0,
+        241.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 3,
+      "phrase": "orange umbrella",
+      "qd_key": "5939663594323968",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 10069,
+      "recognized": true
+    },
+    {
+      "box": [
+        198.0,
+        323.0,
+        311.0,
+        428.0
+      ],
+      "cls": "dog",
+      "n_strokes": 5,
+      "phrase": "small dog",
+      "qd_key": "6308793279315968",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 10060,
+      "recognized": true
+    },
+    {
+      "box": [
+        55.0,
+        334.0,
+        159.0,
+        461.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 3,
+      "phrase": "white umbrella",
+      "qd_key": "5850390148939776",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 10035,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.1564541470272058,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "above"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "above"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "behind"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "in_front_of"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ]
+  ],
+  "sid": "h6_qd_8p_medium_000",
+  "source_build": {
+    "original_sid": "qd_8p_medium_000",
+    "seed": 20261206,
+    "source_rows_1based_inclusive": [
+      9001,
+      12000
+    ]
+  },
+  "split": "quickdraw"
+}

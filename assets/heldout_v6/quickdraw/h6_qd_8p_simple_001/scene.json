@@ -1,0 +1,384 @@
+{
+  "bg": "in a park",
+  "caption": "four wooden benches, three gray cats and a leafy tree in a park",
+  "complexity": "simple",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v6",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        363.0,
+        313.0,
+        473.0,
+        406.0
+      ],
+      "cls": "bench",
+      "n_strokes": 8,
+      "phrase": "wooden bench",
+      "qd_key": "5336942122106880",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 10244,
+      "recognized": true
+    },
+    {
+      "box": [
+        156.0,
+        153.0,
+        242.0,
+        186.0
+      ],
+      "cls": "bench",
+      "n_strokes": 7,
+      "phrase": "wooden bench",
+      "qd_key": "5851699170246656",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 11516,
+      "recognized": true
+    },
+    {
+      "box": [
+        401.0,
+        222.0,
+        498.0,
+        291.0
+      ],
+      "cls": "bench",
+      "n_strokes": 7,
+      "phrase": "wooden bench",
+      "qd_key": "6476958227496960",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 9452,
+      "recognized": true
+    },
+    {
+      "box": [
+        121.0,
+        212.0,
+        209.0,
+        270.0
+      ],
+      "cls": "cat",
+      "n_strokes": 12,
+      "phrase": "gray cat",
+      "qd_key": "5857731267264512",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 10968,
+      "recognized": true
+    },
+    {
+      "box": [
+        279.0,
+        186.0,
+        388.0,
+        282.0
+      ],
+      "cls": "bench",
+      "n_strokes": 8,
+      "phrase": "wooden bench",
+      "qd_key": "6470362533462016",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 11239,
+      "recognized": true
+    },
+    {
+      "box": [
+        206.0,
+        289.0,
+        312.0,
+        399.0
+      ],
+      "cls": "cat",
+      "n_strokes": 14,
+      "phrase": "gray cat",
+      "qd_key": "4582385372889088",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 10127,
+      "recognized": true
+    },
+    {
+      "box": [
+        46.0,
+        208.0,
+        120.0,
+        312.0
+      ],
+      "cls": "tree",
+      "n_strokes": 7,
+      "phrase": "leafy tree",
+      "qd_key": "6064424051802112",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 11745,
+      "recognized": true
+    },
+    {
+      "box": [
+        30.0,
+        316.0,
+        115.0,
+        435.0
+      ],
+      "cls": "cat",
+      "n_strokes": 12,
+      "phrase": "gray cat",
+      "qd_key": "6409411041951744",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 11570,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.0,
+  "relations": [
+    [
+      0,
+      1,
+      "right_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "left_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ]
+  ],
+  "sid": "h6_qd_8p_simple_001",
+  "source_build": {
+    "original_sid": "qd_8p_simple_001",
+    "seed": 20261206,
+    "source_rows_1based_inclusive": [
+      9001,
+      12000
+    ]
+  },
+  "split": "quickdraw"
+}

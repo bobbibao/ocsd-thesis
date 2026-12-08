@@ -1,0 +1,402 @@
+{
+  "protocol_sha256": "810a183ed577bc6f4419450fc5479de5cce1e850d424bcefa968f2b6e7e4082c",
+  "decisions_sha256": "38bf308686cf8cbe3a8b0414ae8d49e395ecec67044b1ff3a1c5ce773387abfe",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seed_transfer": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": [
+        1
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gained": [],
+      "lost": [
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": [
+        3
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "seed_transfer": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "opr": 0.8275462962962963,
+      "raw": 86,
+      "requested": 104,
+      "gained": 0,
+      "lost": 0,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6666666666666667,
+          "delta": 0.0
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.7222222222222222,
+          "opr": 0.7222222222222222,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.9375,
+          "delta": 0.0
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.8888888888888888,
+          "opr": 0.8888888888888888,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.75,
+          "opr": 0.75,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "seed_transfer": {
+      "opr": 0.7986111111111112,
+      "raw": 83,
+      "requested": 104,
+      "gained": 0,
+      "lost": 3,
+      "per_scene": {
+        "h2_qd_8p_complex_000": {
+          "baseline": 0.6666666666666667,
+          "opr": 0.6666666666666667,
+          "delta": 0.0
+        },
+        "h2_qd_8p_complex_001": {
+          "baseline": 0.7222222222222222,
+          "opr": 0.6666666666666666,
+          "delta": -0.05555555555555558
+        },
+        "h2_qd_8p_medium_000": {
+          "baseline": 0.9375,
+          "opr": 0.875,
+          "delta": -0.0625
+        },
+        "h2_qd_8p_medium_001": {
+          "baseline": 0.8888888888888888,
+          "opr": 0.8333333333333333,
+          "delta": -0.05555555555555558
+        },
+        "h2_qd_8p_simple_000": {
+          "baseline": 1.0,
+          "opr": 1.0,
+          "delta": 0.0
+        },
+        "h2_qd_8p_simple_001": {
+          "baseline": 0.75,
+          "opr": 0.75,
+          "delta": 0.0
+        }
+      },
+      "paired_interval": [
+        -0.049768518518518524,
+        -0.009259259259259264
+      ]
+    }
+  },
+  "accepted": 17
+}

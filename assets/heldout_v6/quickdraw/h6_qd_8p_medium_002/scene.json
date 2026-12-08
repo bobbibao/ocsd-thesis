@@ -1,0 +1,499 @@
+{
+  "bg": "in a park",
+  "caption": "two dogs, a yellow chair, two black chairs, an umbrella, two rabbits and a small cat in a park",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v6",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        71.0,
+        200.0,
+        159.0,
+        242.0
+      ],
+      "cls": "dog",
+      "n_strokes": 6,
+      "phrase": "dog",
+      "qd_key": "6619377128439808",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 10824,
+      "recognized": true
+    },
+    {
+      "box": [
+        142.0,
+        185.0,
+        226.0,
+        252.0
+      ],
+      "cls": "dog",
+      "n_strokes": 6,
+      "phrase": "dog",
+      "qd_key": "5859778444132352",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 10050,
+      "recognized": true
+    },
+    {
+      "box": [
+        33.0,
+        188.0,
+        102.0,
+        288.0
+      ],
+      "cls": "chair",
+      "n_strokes": 5,
+      "phrase": "yellow chair",
+      "qd_key": "6565638245974016",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 11977,
+      "recognized": true
+    },
+    {
+      "box": [
+        316.0,
+        270.0,
+        401.0,
+        391.0
+      ],
+      "cls": "chair",
+      "n_strokes": 6,
+      "phrase": "black chair",
+      "qd_key": "6576417863106560",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 10293,
+      "recognized": true
+    },
+    {
+      "box": [
+        385.0,
+        289.0,
+        489.0,
+        419.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 3,
+      "phrase": "umbrella",
+      "qd_key": "5473051535736832",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 9183,
+      "recognized": true
+    },
+    {
+      "box": [
+        229.0,
+        173.0,
+        301.0,
+        280.0
+      ],
+      "cls": "rabbit",
+      "n_strokes": 8,
+      "phrase": "rabbit",
+      "qd_key": "6032385021837312",
+      "qd_source_class": "rabbit",
+      "qd_source_row_1based": 10603,
+      "recognized": true
+    },
+    {
+      "box": [
+        71.0,
+        335.0,
+        147.0,
+        472.0
+      ],
+      "cls": "chair",
+      "n_strokes": 4,
+      "phrase": "black chair",
+      "qd_key": "6129998756839424",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 11880,
+      "recognized": true
+    },
+    {
+      "box": [
+        307.0,
+        239.0,
+        397.0,
+        293.0
+      ],
+      "cls": "cat",
+      "n_strokes": 10,
+      "phrase": "small cat",
+      "qd_key": "5180806035144704",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 11736,
+      "recognized": true
+    },
+    {
+      "box": [
+        235.0,
+        269.0,
+        339.0,
+        363.0
+      ],
+      "cls": "rabbit",
+      "n_strokes": 7,
+      "phrase": "rabbit",
+      "qd_key": "6618766622326784",
+      "qd_source_class": "rabbit",
+      "qd_source_row_1based": 9832,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.14026502032826382,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "behind"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      1,
+      8,
+      "left_of"
+    ],
+    [
+      1,
+      8,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      2,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      8,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "behind"
+    ],
+    [
+      3,
+      5,
+      "right_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "in_front_of"
+    ],
+    [
+      3,
+      8,
+      "right_of"
+    ],
+    [
+      3,
+      8,
+      "in_front_of"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "in_front_of"
+    ],
+    [
+      4,
+      8,
+      "right_of"
+    ],
+    [
+      4,
+      8,
+      "below"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      5,
+      8,
+      "above"
+    ],
+    [
+      5,
+      8,
+      "behind"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ],
+    [
+      6,
+      8,
+      "left_of"
+    ],
+    [
+      6,
+      8,
+      "below"
+    ],
+    [
+      7,
+      8,
+      "right_of"
+    ],
+    [
+      7,
+      8,
+      "above"
+    ],
+    [
+      7,
+      8,
+      "behind"
+    ]
+  ],
+  "sid": "h6_qd_8p_medium_002",
+  "source_build": {
+    "original_sid": "qd_8p_medium_002",
+    "seed": 20261206,
+    "source_rows_1based_inclusive": [
+      9001,
+      12000
+    ]
+  },
+  "split": "quickdraw"
+}

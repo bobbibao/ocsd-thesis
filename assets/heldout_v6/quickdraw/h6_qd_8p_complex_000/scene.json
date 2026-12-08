@@ -1,0 +1,394 @@
+{
+  "bg": "in a park",
+  "caption": "an orange umbrella, three white umbrellas, a brown dog, a bird, a green bench and a shiny bicycle in a park",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v6",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        221.0,
+        282.0,
+        291.0,
+        384.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "orange umbrella",
+      "qd_key": "6257759387385856",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 10484,
+      "recognized": true
+    },
+    {
+      "box": [
+        138.0,
+        138.0,
+        239.0,
+        236.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "white umbrella",
+      "qd_key": "5812663454007296",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 9549,
+      "recognized": true
+    },
+    {
+      "box": [
+        7.0,
+        152.0,
+        103.0,
+        198.0
+      ],
+      "cls": "dog",
+      "n_strokes": 2,
+      "phrase": "brown dog",
+      "qd_key": "6698217829826560",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 11915,
+      "recognized": true
+    },
+    {
+      "box": [
+        68.0,
+        262.0,
+        165.0,
+        353.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 3,
+      "phrase": "white umbrella",
+      "qd_key": "5357097615097856",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 9688,
+      "recognized": true
+    },
+    {
+      "box": [
+        295.0,
+        169.0,
+        390.0,
+        251.0
+      ],
+      "cls": "bird",
+      "n_strokes": 3,
+      "phrase": "bird",
+      "qd_key": "5907135017779200",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 10213,
+      "recognized": true
+    },
+    {
+      "box": [
+        290.0,
+        378.0,
+        412.0,
+        432.0
+      ],
+      "cls": "bench",
+      "n_strokes": 1,
+      "phrase": "green bench",
+      "qd_key": "6660735889309696",
+      "qd_source_class": "bench",
+      "qd_source_row_1based": 10609,
+      "recognized": true
+    },
+    {
+      "box": [
+        74.0,
+        120.0,
+        130.0,
+        195.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "white umbrella",
+      "qd_key": "5950319521431552",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 11594,
+      "recognized": true
+    },
+    {
+      "box": [
+        127.0,
+        354.0,
+        257.0,
+        429.0
+      ],
+      "cls": "bicycle",
+      "n_strokes": 7,
+      "phrase": "shiny bicycle",
+      "qd_key": "6747161637158912",
+      "qd_source_class": "bicycle",
+      "qd_source_row_1based": 10340,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.16922241823856696,
+  "relations": [
+    [
+      0,
+      1,
+      "right_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "behind"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "behind"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ]
+  ],
+  "sid": "h6_qd_8p_complex_000",
+  "source_build": {
+    "original_sid": "qd_8p_complex_000",
+    "seed": 20261206,
+    "source_rows_1based_inclusive": [
+      9001,
+      12000
+    ]
+  },
+  "split": "quickdraw"
+}

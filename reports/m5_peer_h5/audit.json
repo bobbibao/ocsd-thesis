@@ -1,0 +1,57 @@
+{
+  "packet_sha256": "0083651e2f346f8fbab201e1e1fd50558daa4b7cda9e5ad61628973c7a94c6cc",
+  "inner_sha256": "01df7dcd02a3f2d9d6b4ce5f583d22001b79cfacd6547d6eb429375dcc5b3c83",
+  "published_notebook_commit": "ce6f91540e6e867489ee59c188b0122c203d130a",
+  "published_runtime_commit": "27bde8a9df2f8f8d8c41feb634b7f8c702a009a6",
+  "protocol_sha256": "708a7a8015e2974f2bb9a6f1e401a3d589bca925c77ce46f14318f53ea5d8392",
+  "selection_sha256": "9683eed8971d5ee45efb5d2b4ad2578c4f0e8917072804714e85a79f82034753",
+  "model_pins": 11,
+  "code_sha256_entries": 41,
+  "manifest_sha256": "28821d6dae5ca4fa05fcd9aafb609056286ebd3c93ccf95bb024b0df27c5c150",
+  "input_file_count": 140,
+  "scene_source_overlap": {
+    "H1": 0,
+    "H2": 0,
+    "H3": 0,
+    "direct_dev_v1": 0,
+    "direct_canary_v1": 0,
+    "available_original_paper_scene_json": 0,
+    "H4": 0,
+    "original_dense_paper_all_18": 0
+  },
+  "unique_source_drawings": 104,
+  "decoded_rgb_pngs": 48,
+  "byte_identical_pairs": 7,
+  "outer_members": 3,
+  "inner_members": 138,
+  "donor_choices_reproduced": 24,
+  "paired_scene_seed_observations": 24,
+  "score_rows": 48,
+  "candidate_opr": 0.7927083333333332,
+  "reference_opr": 0.783449074074074,
+  "counts": {
+    "four_redraw": {
+      "n_preserved": 163,
+      "n_obj": 208
+    },
+    "ocsd_dense": {
+      "n_preserved": 165,
+      "n_obj": 208
+    }
+  },
+  "gained": 3,
+  "lost": 1,
+  "macro_paired_gain": 0.009259259259259259,
+  "paired_scene_bootstrap_ci95": [
+    0.0,
+    0.027777777777777776
+  ],
+  "scene_wins": 1,
+  "scene_losses": 0,
+  "scene_ties": 11,
+  "exact_two_sided_scene_sign_p": 1.0,
+  "gap_to_80pp": 0.7291666666666807,
+  "status": "failed_registered_H5_gate",
+  "paper_runs_in_packet": 0,
+  "limitations": "Unscored donor and intermediate PNGs are retained on the Colab Drive. Their logged identities were linked to the archived receipts. Both final full frames in every pair are present."
+}

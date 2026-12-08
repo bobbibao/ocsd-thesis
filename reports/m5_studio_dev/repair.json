@@ -1,0 +1,1072 @@
+{
+  "lock": "44ec17cccb001755a63527636ba4784c96a12508a4b6bf0da223d883e2244e88",
+  "previous": "4b69a81ac92e40466275bb741348d8d1513d0083f1f3c537c9af50cc3d200723",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 1,
+          "accepted": false,
+          "changed_pixels": 428,
+          "source_bbox": [
+            173,
+            132,
+            333,
+            264
+          ],
+          "fit_box": [
+            146,
+            192,
+            207,
+            242
+          ],
+          "visible_pixels": 430,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.01020883023738861,
+          "margin_after": -0.018280118703842163
+        },
+        {
+          "slot": 4,
+          "accepted": true,
+          "changed_pixels": 5145,
+          "source_bbox": [
+            125,
+            72,
+            382,
+            424
+          ],
+          "fit_box": [
+            329,
+            296,
+            408,
+            404
+          ],
+          "visible_pixels": 5158,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.005367860198020935,
+          "margin_after": 0.0074982792139053345
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_complex_000_s0.png",
+        "sha256": "85187d19954bca37564d45711c538aa402f85b0f827d5c846aa33a9899ac8f71"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 7,
+          "accepted": true,
+          "changed_pixels": 4416,
+          "source_bbox": [
+            134,
+            126,
+            357,
+            378
+          ],
+          "fit_box": [
+            422,
+            357,
+            503,
+            449
+          ],
+          "visible_pixels": 4455,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.008263781666755676,
+          "margin_after": 0.017237603664398193
+        },
+        {
+          "slot": 5,
+          "accepted": false,
+          "changed_pixels": 272,
+          "source_bbox": [
+            79,
+            218,
+            512,
+            421
+          ],
+          "fit_box": [
+            111,
+            222,
+            190,
+            259
+          ],
+          "visible_pixels": 273,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.009026601910591125,
+          "margin_after": 0.008667439222335815
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_complex_000_s1.png",
+        "sha256": "3680d01cdb2917f5c78753b7bf75ee3f99c8d917af36f8a6cf3e4cb784b455f8"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 1,
+          "accepted": false,
+          "changed_pixels": 1491,
+          "source_bbox": [
+            0,
+            168,
+            388,
+            392
+          ],
+          "fit_box": [
+            116,
+            332,
+            243,
+            405
+          ],
+          "visible_pixels": 1501,
+          "before": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.018757298588752747,
+          "margin_after": -0.009283289313316345
+        },
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 94,
+          "source_bbox": [
+            0,
+            23,
+            310,
+            512
+          ],
+          "fit_box": [
+            197,
+            187,
+            231,
+            241
+          ],
+          "visible_pixels": 96,
+          "before": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.05220656096935272,
+          "margin_after": 0.042591094970703125
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_complex_001_s0.png",
+        "sha256": "561156a1d016c81e87b5d004eac4d0ae4a425f2a98f7d43c848af03e150fcb81"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 0,
+          "source_bbox": [
+            0,
+            23,
+            310,
+            512
+          ],
+          "fit_box": [
+            197,
+            187,
+            231,
+            241
+          ],
+          "visible_pixels": 0
+        },
+        {
+          "slot": 8,
+          "accepted": true,
+          "changed_pixels": 1538,
+          "source_bbox": [
+            133,
+            155,
+            371,
+            327
+          ],
+          "fit_box": [
+            49,
+            294,
+            124,
+            348
+          ],
+          "visible_pixels": 1549,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.028637900948524475,
+          "margin_after": -0.01782888174057007
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_complex_001_s1.png",
+        "sha256": "ec7bf71e60c86c3f73fe730f376a1270639a1bec8b6d7340a83b7ca5f7204a56"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 2,
+          "accepted": false,
+          "changed_pixels": 2510,
+          "source_bbox": [
+            114,
+            127,
+            382,
+            345
+          ],
+          "fit_box": [
+            370,
+            213,
+            456,
+            283
+          ],
+          "visible_pixels": 2537,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": -0.012668922543525696,
+          "margin_after": -0.04008638858795166
+        },
+        {
+          "slot": 4,
+          "accepted": true,
+          "changed_pixels": 4021,
+          "source_bbox": [
+            0,
+            106,
+            325,
+            510
+          ],
+          "fit_box": [
+            108,
+            296,
+            174,
+            378
+          ],
+          "visible_pixels": 4036,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": -0.007160678505897522,
+          "margin_after": 0.009016349911689758
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_medium_000_s0.png",
+        "sha256": "2bf0dc81bda1f4184387c18d1f79b929f947a0eb1f42928af7977acfb5b45895"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 2,
+          "accepted": false,
+          "changed_pixels": 2488,
+          "source_bbox": [
+            114,
+            127,
+            382,
+            345
+          ],
+          "fit_box": [
+            370,
+            213,
+            456,
+            283
+          ],
+          "visible_pixels": 2515,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": -0.017098858952522278,
+          "margin_after": -0.03510603308677673
+        },
+        {
+          "slot": 4,
+          "accepted": false,
+          "changed_pixels": 4025,
+          "source_bbox": [
+            0,
+            106,
+            325,
+            510
+          ],
+          "fit_box": [
+            108,
+            296,
+            174,
+            378
+          ],
+          "visible_pixels": 4036,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "margin_before": 0.004196569323539734,
+          "margin_after": -0.00650767982006073
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_medium_000_s1.png",
+        "sha256": "134dcd8f32a026a15b1be31abfff2815b8a2c1d19180b550ee466d880175e7b9"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 2429,
+          "source_bbox": [
+            161,
+            132,
+            351,
+            389
+          ],
+          "fit_box": [
+            287,
+            271,
+            379,
+            396
+          ],
+          "visible_pixels": 2448,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.04641127586364746,
+          "margin_after": -0.0605635941028595
+        },
+        {
+          "slot": 4,
+          "accepted": false,
+          "changed_pixels": 6902,
+          "source_bbox": [
+            56,
+            107,
+            376,
+            511
+          ],
+          "fit_box": [
+            351,
+            321,
+            444,
+            438
+          ],
+          "visible_pixels": 6928,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.015560433268547058,
+          "margin_after": -0.026697084307670593
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_medium_001_s0.png",
+        "sha256": "f4fcdb2edc3045de92c91956a6c9e22a54309be4e08f16713677d268cb0195cf"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 2537,
+          "source_bbox": [
+            161,
+            132,
+            351,
+            389
+          ],
+          "fit_box": [
+            287,
+            271,
+            379,
+            396
+          ],
+          "visible_pixels": 2560,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": -0.06375998258590698,
+          "margin_after": -0.07484881579875946
+        },
+        {
+          "slot": 4,
+          "accepted": false,
+          "changed_pixels": 6425,
+          "source_bbox": [
+            56,
+            107,
+            376,
+            511
+          ],
+          "fit_box": [
+            351,
+            321,
+            444,
+            438
+          ],
+          "visible_pixels": 6453,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.004617929458618164,
+          "margin_after": -0.00487007200717926
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_medium_001_s1.png",
+        "sha256": "3860bea29ff60a2acde948a53527f09f4c36592a9007a9b0b56ab08f72604595"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 5548,
+          "source_bbox": [
+            126,
+            170,
+            340,
+            352
+          ],
+          "fit_box": [
+            372,
+            290,
+            474,
+            377
+          ],
+          "visible_pixels": 5559,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.0006412863731384277,
+          "margin_after": -0.016868293285369873
+        },
+        {
+          "slot": 5,
+          "accepted": true,
+          "changed_pixels": 2306,
+          "source_bbox": [
+            88,
+            149,
+            512,
+            443
+          ],
+          "fit_box": [
+            110,
+            248,
+            181,
+            297
+          ],
+          "visible_pixels": 2333,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.016764342784881592,
+          "margin_after": 0.028680041432380676
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_simple_000_s0.png",
+        "sha256": "5cd80eab5d9da0b08542578a8275434cd81902d1f62608eef2322c7d35cce025"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 6,
+          "accepted": false,
+          "changed_pixels": 2015,
+          "source_bbox": [
+            122,
+            155,
+            376,
+            510
+          ],
+          "fit_box": [
+            318,
+            136,
+            361,
+            196
+          ],
+          "visible_pixels": 2029,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.0070532262325286865,
+          "margin_after": -0.010910525918006897
+        },
+        {
+          "slot": 3,
+          "accepted": true,
+          "changed_pixels": 5553,
+          "source_bbox": [
+            126,
+            170,
+            340,
+            352
+          ],
+          "fit_box": [
+            372,
+            290,
+            474,
+            377
+          ],
+          "visible_pixels": 5559,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "margin_before": 0.012467354536056519,
+          "margin_after": 0.017389878630638123
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_simple_000_s1.png",
+        "sha256": "beccecf527d47fa803e4b25d28ab596b2b2d068fa5869d074764a53d80d15165"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "steps": [
+        {
+          "slot": 2,
+          "accepted": false,
+          "changed_pixels": 5398,
+          "source_bbox": [
+            113,
+            67,
+            403,
+            346
+          ],
+          "fit_box": [
+            321,
+            180,
+            423,
+            278
+          ],
+          "visible_pixels": 5450,
+          "before": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": 0.0435570627450943,
+          "margin_after": 0.0026788413524627686
+        },
+        {
+          "slot": 1,
+          "accepted": true,
+          "changed_pixels": 2443,
+          "source_bbox": [
+            150,
+            127,
+            364,
+            358
+          ],
+          "fit_box": [
+            135,
+            182,
+            203,
+            255
+          ],
+          "visible_pixels": 2461,
+          "before": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": 0.015981420874595642,
+          "margin_after": 0.02236710488796234
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_simple_001_s0.png",
+        "sha256": "1a65aa13a8e65cb544c4921db2ac6e0bb323c5194c33fe937e22c2c07f291851"
+      }
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "steps": [
+        {
+          "slot": 4,
+          "accepted": false,
+          "changed_pixels": 3752,
+          "source_bbox": [
+            139,
+            153,
+            390,
+            386
+          ],
+          "fit_box": [
+            39,
+            256,
+            125,
+            336
+          ],
+          "visible_pixels": 3805,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": 0.00774034857749939,
+          "margin_after": 0.0028324872255325317
+        },
+        {
+          "slot": 3,
+          "accepted": false,
+          "changed_pixels": 4195,
+          "source_bbox": [
+            92,
+            157,
+            400,
+            481
+          ],
+          "fit_box": [
+            228,
+            213,
+            298,
+            287
+          ],
+          "visible_pixels": 4217,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "margin_before": 0.009215682744979858,
+          "margin_after": 0.0371820330619812
+        }
+      ],
+      "final": {
+        "name": "finals/h2_qd_8p_simple_001_s1.png",
+        "sha256": "881bedae69a71c2c3015f36460acec6316e64b826348080db26022a637a076f9"
+      }
+    }
+  ]
+}

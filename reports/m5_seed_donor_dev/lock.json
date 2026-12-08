@@ -1,0 +1,15 @@
+{
+  "source": "All six H2 layouts, both seeds, verified peer finals.",
+  "source_decisions_sha256": "bfa83bde4f40c2cbcd128f3a8cef41e460054a899deb2f844c72546b12370234",
+  "model_sha256": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "code_sha256": "a6401a4fc74b7351d204ba3eea12814e0de06c6a6b0cf37e291f1b4f1b786908",
+  "run_sha256": "7f5413f127d2559b00025b92991fdb0cd124aa4fcb2d95e2112eeed078950683",
+  "rule": "For each requested seed s compute the existing peer output at s and at s XOR 1. The auxiliary render uses identical sketch, prompt, models, configuration, and immutable peer outputs. Pair caching is only an optimization and costs two base renders for one requested output. Never use test ground-truth matches or evaluation scores in proposal selection.",
+  "selection": "Up to two same-index, same-sketch targets with a GDINO match in the auxiliary image. Omitted receiver targets first, then largest positive auxiliary minus target crop CLIP margin, then ascending slot. Missing targets qualify irrespective of advantage.",
+  "rendering": "Transplant the native-coordinate annotated rectangle from the immutable auxiliary scene, retaining original local context, feather inside edges by six percent of shorter side and protect all other verified masks and boxes from both scenes. Require unchanged prior GDINO matches and recovered target or strictly higher crop CLIP margin.",
+  "evaluation": "After sealing all choices/PNGs, run OWLv2 independently on all 12 baseline/candidate full images, threshold .30, Hungarian IoU .10. Gate for considering promotion is positive paired margin over real H2 peer and strict OPR > .80. Record individual scene effects and raw gains/losses. Final claim requires independent held-out confirmation."
+}

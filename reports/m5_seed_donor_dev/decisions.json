@@ -1,0 +1,860 @@
+{
+  "protocol_sha256": "810a183ed577bc6f4419450fc5479de5cce1e850d424bcefa968f2b6e7e4082c",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "source_sha256": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+      "auxiliary_sha256": "97ab9d16ac36fd4ad5094f103f64670f269f4ffc553a442ed07ba6f96048c8e3",
+      "final": "finals/h2_qd_8p_complex_000_s0.png",
+      "final_sha256": "4087aa2763b3b54625be3e50ecfb19554eba5cb1fa90c3a0a19d998c0f0c9052",
+      "steps": [
+        {
+          "slot": 1,
+          "missing": false,
+          "advantage": 0.03061680495738983,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 1050,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": -0.01020883023738861,
+          "new_margin": -0.03272290527820587,
+          "recovered": false
+        },
+        {
+          "slot": 3,
+          "missing": false,
+          "advantage": 0.023373812437057495,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 11486,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.010328158736228943,
+          "new_margin": 0.03235073387622833,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 1,
+      "source_sha256": "97ab9d16ac36fd4ad5094f103f64670f269f4ffc553a442ed07ba6f96048c8e3",
+      "auxiliary_sha256": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+      "final": "finals/h2_qd_8p_complex_000_s1.png",
+      "final_sha256": "97ab9d16ac36fd4ad5094f103f64670f269f4ffc553a442ed07ba6f96048c8e3",
+      "steps": [
+        {
+          "slot": 6,
+          "missing": false,
+          "advantage": 0.01223205029964447,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 5661,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.02338862419128418,
+          "new_margin": 0.022023379802703857,
+          "recovered": false
+        },
+        {
+          "slot": 5,
+          "missing": false,
+          "advantage": 0.007224470376968384,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 463,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.009026601910591125,
+          "new_margin": -0.017560407519340515,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 0,
+      "source_sha256": "561156a1d016c81e87b5d004eac4d0ae4a425f2a98f7d43c848af03e150fcb81",
+      "auxiliary_sha256": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+      "final": "finals/h2_qd_8p_complex_001_s0.png",
+      "final_sha256": "3efae95acbbea9394428476e396f3f765d076d56f764ab28e49b771442e05896",
+      "steps": [
+        {
+          "slot": 1,
+          "missing": true,
+          "advantage": 0.00671076774597168,
+          "before": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 1566,
+          "accepted": true,
+          "after": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": -0.018757298588752747,
+          "new_margin": -0.018016234040260315,
+          "recovered": false
+        },
+        {
+          "slot": 5,
+          "missing": false,
+          "advantage": 0.017934903502464294,
+          "before": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 12946,
+          "accepted": true,
+          "after": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.026007428765296936,
+          "new_margin": 0.03652128577232361,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "source_sha256": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+      "auxiliary_sha256": "561156a1d016c81e87b5d004eac4d0ae4a425f2a98f7d43c848af03e150fcb81",
+      "final": "finals/h2_qd_8p_complex_001_s1.png",
+      "final_sha256": "e2c3f75a6048efc3466d6e5b8e086565800e50ba3ec151acc538d3dd0ed62513",
+      "steps": [
+        {
+          "slot": 8,
+          "missing": false,
+          "advantage": 0.02565142512321472,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 3966,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": -0.028637900948524475,
+          "new_margin": -0.031146317720413208,
+          "recovered": false
+        },
+        {
+          "slot": 4,
+          "missing": false,
+          "advantage": 0.003235355019569397,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 1916,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.048106178641319275,
+          "new_margin": 0.051611676812171936,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 0,
+      "source_sha256": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+      "auxiliary_sha256": "134dcd8f32a026a15b1be31abfff2815b8a2c1d19180b550ee466d880175e7b9",
+      "final": "finals/h2_qd_8p_medium_000_s0.png",
+      "final_sha256": "3da9441c5b15b7cd1300569d200e94d43319a2d31064b7f068000d91587fc4c5",
+      "steps": [
+        {
+          "slot": 7,
+          "missing": false,
+          "advantage": 0.014680340886116028,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 3633,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.012735679745674133,
+          "new_margin": 0.009514942765235901,
+          "recovered": false
+        },
+        {
+          "slot": 4,
+          "missing": false,
+          "advantage": 0.011357247829437256,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 9020,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": -0.007160678505897522,
+          "new_margin": 0.026618659496307373,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "source_sha256": "134dcd8f32a026a15b1be31abfff2815b8a2c1d19180b550ee466d880175e7b9",
+      "auxiliary_sha256": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+      "final": "finals/h2_qd_8p_medium_000_s1.png",
+      "final_sha256": "786aefd5675e2b9c4f391ae610b22f4902c5fa8e38cf659fd3af2b15709c4847",
+      "steps": [
+        {
+          "slot": 6,
+          "missing": false,
+          "advantage": 0.02716505527496338,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 8324,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.02552838623523712,
+          "new_margin": 0.03424805402755737,
+          "recovered": false
+        },
+        {
+          "slot": 5,
+          "missing": false,
+          "advantage": 0.013142824172973633,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 4872,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.038366690278053284,
+          "new_margin": 0.03771381080150604,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 0,
+      "source_sha256": "f4fcdb2edc3045de92c91956a6c9e22a54309be4e08f16713677d268cb0195cf",
+      "auxiliary_sha256": "3860bea29ff60a2acde948a53527f09f4c36592a9007a9b0b56ab08f72604595",
+      "final": "finals/h2_qd_8p_medium_001_s0.png",
+      "final_sha256": "18b59d484bead64851f0980afc2b57b7b8212ebcf2314aa61db7490e9c940ed8",
+      "steps": [
+        {
+          "slot": 3,
+          "missing": true,
+          "advantage": -0.01734870672225952,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 881,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": -0.04641127586364746,
+          "new_margin": -0.0446041077375412,
+          "recovered": false
+        },
+        {
+          "slot": 4,
+          "missing": false,
+          "advantage": 0.020178362727165222,
+          "before": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 9986,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": -0.015325918793678284,
+          "new_margin": -0.011476531624794006,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "source_sha256": "3860bea29ff60a2acde948a53527f09f4c36592a9007a9b0b56ab08f72604595",
+      "auxiliary_sha256": "f4fcdb2edc3045de92c91956a6c9e22a54309be4e08f16713677d268cb0195cf",
+      "final": "finals/h2_qd_8p_medium_001_s1.png",
+      "final_sha256": "9e7017c687b0cc504044346abdd0670a7fb6242ee8360cfb9e197eedefcaf6f9",
+      "steps": [
+        {
+          "slot": 8,
+          "missing": false,
+          "advantage": 0.019990429282188416,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 4285,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.03232504427433014,
+          "new_margin": 0.035746991634368896,
+          "recovered": false
+        },
+        {
+          "slot": 0,
+          "missing": false,
+          "advantage": 0.008076861500740051,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 8138,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.036048680543899536,
+          "new_margin": 0.04448708891868591,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "source_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+      "auxiliary_sha256": "9b7deaaec05204ef121ae5ef56684ccffaea38417fbfd4951c21aaaaf7681983",
+      "final": "finals/h2_qd_8p_simple_000_s0.png",
+      "final_sha256": "923cc265a9b0f42fe7bf708610bf2dcb9a5caf03b2453b80d74b8837a3045229",
+      "steps": [
+        {
+          "slot": 3,
+          "missing": false,
+          "advantage": 0.01182606816291809,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 10961,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.0006412863731384277,
+          "new_margin": 0.022284075617790222,
+          "recovered": false
+        },
+        {
+          "slot": 1,
+          "missing": false,
+          "advantage": 0.011687502264976501,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 9658,
+          "accepted": false,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.017023488879203796,
+          "new_margin": 0.00803317129611969,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 1,
+      "source_sha256": "9b7deaaec05204ef121ae5ef56684ccffaea38417fbfd4951c21aaaaf7681983",
+      "auxiliary_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+      "final": "finals/h2_qd_8p_simple_000_s1.png",
+      "final_sha256": "55f34e8fef87c6a69984333495b2766d4f478207f76244cd73999f5725d0d193",
+      "steps": [
+        {
+          "slot": 6,
+          "missing": false,
+          "advantage": 0.03817532956600189,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 4972,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.0070532262325286865,
+          "new_margin": 0.03068220615386963,
+          "recovered": false
+        },
+        {
+          "slot": 8,
+          "missing": false,
+          "advantage": 0.0254611074924469,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "changed_pixels": 11737,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "old_margin": 0.031101450324058533,
+          "new_margin": 0.0358654260635376,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 0,
+      "source_sha256": "568e3829f6690a4a9897ac1fd7d2cf85b2b63df3061a3358f809f60a9e0312fb",
+      "auxiliary_sha256": "881bedae69a71c2c3015f36460acec6316e64b826348080db26022a637a076f9",
+      "final": "finals/h2_qd_8p_simple_001_s0.png",
+      "final_sha256": "47cc6680f1ec34841fccc7c9688ff8318c6a931a29503bdaa11a2207007cd0ad",
+      "steps": [
+        {
+          "slot": 2,
+          "missing": true,
+          "advantage": -0.028967753052711487,
+          "before": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 9733,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.0435570627450943,
+          "new_margin": 0.016141891479492188,
+          "recovered": true
+        },
+        {
+          "slot": 1,
+          "missing": false,
+          "advantage": 0.02601514756679535,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 1623,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.015981420874595642,
+          "new_margin": 0.02078181505203247,
+          "recovered": false
+        }
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "source_sha256": "881bedae69a71c2c3015f36460acec6316e64b826348080db26022a637a076f9",
+      "auxiliary_sha256": "568e3829f6690a4a9897ac1fd7d2cf85b2b63df3061a3358f809f60a9e0312fb",
+      "final": "finals/h2_qd_8p_simple_001_s1.png",
+      "final_sha256": "9597dbe8dd978388422a5d86da16ceafedf5cf085b8ebb7eaee2b303df0e243a",
+      "steps": [
+        {
+          "slot": 4,
+          "missing": false,
+          "advantage": 0.030093327164649963,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 3477,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.00774034857749939,
+          "new_margin": 0.013488098978996277,
+          "recovered": false
+        },
+        {
+          "slot": 3,
+          "missing": false,
+          "advantage": 0.014286890625953674,
+          "before": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "changed_pixels": 6354,
+          "accepted": true,
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "old_margin": 0.009215682744979858,
+          "new_margin": 0.01937839388847351,
+          "recovered": false
+        }
+      ]
+    }
+  ]
+}

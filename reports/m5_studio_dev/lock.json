@@ -1,0 +1,20 @@
+{
+  "source": "bfa83bde4f40c2cbcd128f3a8cef41e460054a899deb2f844c72546b12370234",
+  "code": {
+    "reports/m5_studio_dev/run.py": "6f13c7307aad957f331b703ad906b361a5d4ec9dc0262ac6417e61a2fd8a7480",
+    "tools/studio_repair.py": "351ffa3b899ea0f096f34dad37075c7fc017b3bf924b32b1aa2e2dd93427748b",
+    "tools/peer_instance.py": "df12893f297bc9c4dafdfb55d8ea1ab482691952e7a6c10ccb1d291dfcfacf10",
+    "tools/routed_generation.py": "4d85cc519a6e6f9ee57106b6113cbaa86a381920a2b1f9e302e5d3609090c053",
+    "reports/m2_framing_preflight/pilot.py": "e58e52f5ef60fa8064dc301cc8bd7c50d0726382330f909b223aed8b6028cd89"
+  },
+  "scope": "H2 only, six scenes times both seeds. H5 excluded. Run all phases in order. At most two object-centric redraws per output, prioritized by whole-frame GDINO missing then weakest local CLIP. Studio prompt, 45% padding, reduced scribble strength .55 and cutoff .65, frozen seed, require target plus retention of prior matches and positive local CLIP. OWLv2 full image .30/Hungarian .10 only after all decisions.",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "sd": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e",
+  "rationale": "Generate foreground identity separately from its final setting and impose the user sketch in early steps. This is a testable OCSD adaptation; identity/compositing decoupling is also studied by IMPRINT (CVPR 2024).",
+  "source_paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Song_IMPRINT_Generative_Object_Compositing_by_Learning_Identity-Preserving_Representation_CVPR_2024_paper.html"
+}
