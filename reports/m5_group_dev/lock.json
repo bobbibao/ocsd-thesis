@@ -1,0 +1,10 @@
+{
+  "algorithm": "0fe51423847a0000f853fb6b1fbfea96eba550d6a5fa2bc0a27e2acb710b774d",
+  "driver": "f4cb1611a8cc70521c5c3ebad9482d848865bba7dcb3b82dccb5cfd20a56dea1",
+  "rank_lock": "93bccbcaa46dbdd4bc6c3d312c3e21331f6d15eeb510228c793fa463a944255e",
+  "rank_decisions": "46a646a5bdaf008e3811a07f2c40002f3b1bc0804f8b5bb1d9e3bd8fcc2bca7f",
+  "method": "Baseline B on six H2 layouts, one best-of-two per layout. All eight already available stages for the two renders contribute observed two-view GDINO slot quality. Group adjacent requested boxes with 4px padding. For eligible spatial groups rank donors (new stable slots, group mean quality improvement); preserve all previously stable slots and require a .08 mean advantage and prior weak evidence <.60 unless a slot gains stability. Top three groups. Optimize closed 4px-grid graph cuts on both images with pinned box cores and a 24px outer band. Re-evaluate complete proposed frame with original + reflected GDINO and accept only if previous stable IDs all retained and the (stability count, mean quality) increases. No OWL during image selection. Hash decisions before OWLv2; compare six scene-balanced paired OPRs, raw gains and losses.",
+  "citation": "https://doi.org/10.1145/882262.882264",
+  "restart": "H2 development only; always publish the outcome. No H5, H6 or original benchmark images or scores.",
+  "endpoint": "Strict positive delta from the six genuine best-of-two reference selections and candidate scene mean above .80."
+}

@@ -1,0 +1,207 @@
+{
+  "lock": "bc24ed99cb82da1655ae845ef00175a14e52e0f271283fdfe9e7ef02ad9abb5a",
+  "decisions": "d3ff975ef29fb46293c8eade78f70b565e84dd94ebe34e7e60f175ced300b1a2",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pairmask": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "pairmask": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairmask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pairmask": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pairmask": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gained": [],
+      "lost": []
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "pairmask": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "gained": [],
+      "lost": []
+    }
+  ],
+  "summary": {
+    "opr": 0.8472222222222222,
+    "raw": 44,
+    "requested": 52,
+    "gained": 0,
+    "lost": 0,
+    "per_scene": {
+      "h2_qd_8p_complex_000": {
+        "baseline": 0.7777777777777778,
+        "opr": 0.7777777777777778,
+        "delta": 0.0
+      },
+      "h2_qd_8p_complex_001": {
+        "baseline": 0.6666666666666666,
+        "opr": 0.6666666666666666,
+        "delta": 0.0
+      },
+      "h2_qd_8p_medium_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_medium_001": {
+        "baseline": 0.8888888888888888,
+        "opr": 0.8888888888888888,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_001": {
+        "baseline": 0.75,
+        "opr": 0.75,
+        "delta": 0.0
+      }
+    },
+    "paired_interval": [
+      0.0,
+      0.0
+    ],
+    "exact_paired_bootstrap_ci95": [
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "h2_qd_8p_complex_000/0": "e18bf54b9f5d66c4071bc362e2eb3afd4aca931dbfeb8372e242f0348bf9c0ca",
+    "h2_qd_8p_complex_000/1": "97ab9d16ac36fd4ad5094f103f64670f269f4ffc553a442ed07ba6f96048c8e3",
+    "h2_qd_8p_complex_001/0": "561156a1d016c81e87b5d004eac4d0ae4a425f2a98f7d43c848af03e150fcb81",
+    "h2_qd_8p_complex_001/1": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+    "h2_qd_8p_medium_000/0": "dcc3ff91cccde58cdf9d0f73a6f9bf95a7d96e491fa8c5ba1facbaa73175c92f",
+    "h2_qd_8p_medium_000/1": "134dcd8f32a026a15b1be31abfff2815b8a2c1d19180b550ee466d880175e7b9",
+    "h2_qd_8p_medium_001/0": "f4fcdb2edc3045de92c91956a6c9e22a54309be4e08f16713677d268cb0195cf",
+    "h2_qd_8p_medium_001/1": "3860bea29ff60a2acde948a53527f09f4c36592a9007a9b0b56ab08f72604595",
+    "h2_qd_8p_simple_000/0": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+    "h2_qd_8p_simple_000/1": "9b7deaaec05204ef121ae5ef56684ccffaea38417fbfd4951c21aaaaf7681983",
+    "h2_qd_8p_simple_001/0": "568e3829f6690a4a9897ac1fd7d2cf85b2b63df3061a3358f809f60a9e0312fb",
+    "h2_qd_8p_simple_001/1": "881bedae69a71c2c3015f36460acec6316e64b826348080db26022a637a076f9"
+  },
+  "code": {
+    "reports/m5_pairmask_dev/run.py": "83990d3e4b715809b72c7995c0eccce91d48b65c6bea7d71d8bc380d149e0286",
+    "tools/pairmask.py": "9970529f80af96fbd80fe776bb0f3c4bf61f4288b29a77ba26134e22a766a3fe",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+    "tools/peer_instance.py": "df12893f297bc9c4dafdfb55d8ea1ab482691952e7a6c10ccb1d291dfcfacf10",
+    "tools/routed_placement.py": "7f10a8406cc398d7a85f9853c46bd8ac4e45b3cc56b2e8bc3e966f322f7e24e5"
+  },
+  "ranking_receipt": "46a646a5bdaf008e3811a07f2c40002f3b1bc0804f8b5bb1d9e3bd8fcc2bca7f",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "hypothesis": "Select one peer render using two-view internal grounding, then recover complementary requested slots from the other immutable whole image with SAM-only native-coordinate foreground. Context pixels stay in the selected scene. Previous rectangle and within-scene repairs provided motivation; independent evaluation is required.",
+  "rule": "Rank original and mirrored Grounding DINO .20 detections in original coordinates as in locked rank experiment. Donor target must be .35-confident and IoU >= .30 in both views and have stronger minimum sqrt(score * IoU). Receiver must have confidence below .50 or IoU below .30 in at least one view. Route at most two, prioritize lost two-view support, then largest gain. Native donor SAM box uses original view; intersect with target box and protect other .35-matched boxes/silhouettes across both renders and both views. Fixed one-pixel edge feather, no registration warp. Accept if target is .35-detected in both views and all other previously .35-matched slots are retained separately in each view. If target already robust, require improvement of its score times IoU in both views.",
+  "endpoint": "One selected image per each of six H2 layouts, using seeds 0 and 1 as paired proposals. Compare directly to frozen best-of-two on those same inputs. External original-view OWLv2 .30 / Hungarian IoU .10 evaluated only after all choices and images are sealed. Require strict scene-macro increase over rank-only and >.80 for promotion. H6/paper and H5 not used."
+}

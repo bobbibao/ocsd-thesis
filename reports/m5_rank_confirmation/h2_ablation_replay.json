@@ -1,0 +1,27 @@
+{
+  "device": "cpu",
+  "torch": "2.15.0",
+  "owl_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "distinct_png_forward_passes": 10,
+  "scene_count": 6,
+  "results": {
+    "group": {
+      "baseline_opr": 0.8472222222222222,
+      "candidate_opr": 0.8263888888888888,
+      "delta": -0.02083333333333337,
+      "gained": 0,
+      "lost": 1,
+      "decisions_sha256": "e1972ff7ca300a41bcd09c3326e332c55c93d43ab85f4298b413336c8cfb98fa",
+      "reported_score_sha256": "cbf183b5eb4d4fc0ea953fb6587dbcbf92cc7a89985b8350a7e73fc19e051b98"
+    },
+    "pairmask": {
+      "baseline_opr": 0.8472222222222222,
+      "candidate_opr": 0.8472222222222222,
+      "delta": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "decisions_sha256": "d3ff975ef29fb46293c8eade78f70b565e84dd94ebe34e7e60f175ced300b1a2",
+      "reported_score_sha256": "963841c85722b60688d0a1d389c4530a98262733ba82fe4d071401fb22986edf"
+    }
+  }
+}
