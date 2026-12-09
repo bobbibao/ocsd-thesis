@@ -1,0 +1,352 @@
+{
+  "protocol_sha256": "93bccbcaa46dbdd4bc6c3d312c3e21331f6d15eeb510228c793fa463a944255e",
+  "decisions_sha256": "46a646a5bdaf008e3811a07f2c40002f3b1bc0804f8b5bb1d9e3bd8fcc2bca7f",
+  "scores_sha256": "447a2f57fda43ac9d13126d8f2d40e37a90b6868f38a35c1befa0bbc61f5a3ce",
+  "check": "Independent one-thread CPU forwards. Every raw unique candidate tested on its original and reflected pixels with GDINO .20; mirrored continuous boxes inverted at the image width before same-class Hungarian IoU .10. Every stored robust count, per-slot confidence/IoU, quality and tie-resolved selection reproduced. OWLv2 .30 rescored all distinct original and selected same-seed full images; every published slot ID matched. Best-of-two uses the selected original output exactly once per layout.",
+  "uncertainty": "Paired percentile interval by exhaustive enumeration of n^n scene-bootstrap resamples; the very small development samples limit inference. Gained/lost slots use the unchosen seed as comparator. Uniform comparator is the mean of both seeds, so its expected difference is half the difference versus the rejected seed.",
+  "gdino_unique_rgb": 55,
+  "owl_unique_rgb": 25,
+  "summary": {
+    "H2": {
+      "proposal_images": 12,
+      "scenes": 6,
+      "distinct_selected_images": 6,
+      "distinct_same_seed_images": 12,
+      "same_seed_choices_different_pixels": 5,
+      "selected_matched": 44,
+      "selected_requested": 52,
+      "selected_scene_mean": 0.8472222222222222,
+      "uniform_scene_mean": 0.8275462962962963,
+      "delta": 0.019675925925925927,
+      "delta_exact_scene_bootstrap_percentile_95": [
+        -0.018518518518518517,
+        0.06597222222222222
+      ],
+      "scene_wins": 2,
+      "scene_ties": 3,
+      "scene_losses": 1,
+      "gained_slots_versus_other": 4,
+      "lost_slots_versus_other": 2,
+      "same_seed_delta": 0.0,
+      "same_seed_interval": [
+        0.0,
+        0.0
+      ],
+      "pairs": [
+        {
+          "sid": "h2_qd_8p_complex_000",
+          "n": 9,
+          "seed": 0,
+          "rgb_sha256": "64babc52960d8a7fff241d402e3e77d5474c075fce67db278f2ac8d28d8dd2bb",
+          "slots": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "other_slots": [
+            2,
+            4,
+            6,
+            7,
+            8
+          ],
+          "gained_vs_other": [
+            0,
+            5
+          ],
+          "lost_vs_other": [],
+          "selected": 0.7777777777777778,
+          "uniform": 0.6666666666666666,
+          "delta": 0.1111111111111111
+        },
+        {
+          "sid": "h2_qd_8p_complex_001",
+          "n": 9,
+          "seed": 1,
+          "rgb_sha256": "9b5faff99ef0411b8b3b768773dd68c3e32f09441566494dae9c64a54379fff1",
+          "slots": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "gained_vs_other": [],
+          "lost_vs_other": [
+            6
+          ],
+          "selected": 0.6666666666666666,
+          "uniform": 0.7222222222222222,
+          "delta": -0.05555555555555555
+        },
+        {
+          "sid": "h2_qd_8p_medium_000",
+          "n": 8,
+          "seed": 1,
+          "rgb_sha256": "4bc166721882fa853493625565fa21be915730337edf69bd7cce92d795fd09e0",
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "gained_vs_other": [
+            7
+          ],
+          "lost_vs_other": [],
+          "selected": 1.0,
+          "uniform": 0.9375,
+          "delta": 0.0625
+        },
+        {
+          "sid": "h2_qd_8p_medium_001",
+          "n": 9,
+          "seed": 1,
+          "rgb_sha256": "214fc82effb1d4877f0bd857d7189052124813dda99049101e659ae793ca2296",
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "other_slots": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "gained_vs_other": [
+            2
+          ],
+          "lost_vs_other": [
+            4
+          ],
+          "selected": 0.8888888888888888,
+          "uniform": 0.8888888888888888,
+          "delta": 0.0
+        },
+        {
+          "sid": "h2_qd_8p_simple_000",
+          "n": 9,
+          "seed": 0,
+          "rgb_sha256": "a235c4c7372b9398e508b4e7bbaf8812d476901cad9b16bee4b651696fa3cce4",
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "gained_vs_other": [],
+          "lost_vs_other": [],
+          "selected": 1.0,
+          "uniform": 1.0,
+          "delta": 0.0
+        },
+        {
+          "sid": "h2_qd_8p_simple_001",
+          "n": 8,
+          "seed": 1,
+          "rgb_sha256": "94b3e2cb2bddc1226e1ffba3fc66c397a398f7c1a67dec98384effcc7792fdc0",
+          "slots": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7
+          ],
+          "gained_vs_other": [],
+          "lost_vs_other": [],
+          "selected": 0.75,
+          "uniform": 0.75,
+          "delta": 0.0
+        }
+      ]
+    },
+    "H3": {
+      "proposal_images": 6,
+      "scenes": 3,
+      "distinct_selected_images": 3,
+      "distinct_same_seed_images": 6,
+      "same_seed_choices_different_pixels": 2,
+      "selected_matched": 22,
+      "selected_requested": 27,
+      "selected_scene_mean": 0.8,
+      "uniform_scene_mean": 0.825,
+      "delta": -0.024999999999999998,
+      "delta_exact_scene_bootstrap_percentile_95": [
+        -0.09791666666666667,
+        0.039166666666666634
+      ],
+      "scene_wins": 1,
+      "scene_ties": 1,
+      "scene_losses": 1,
+      "gained_slots_versus_other": 2,
+      "lost_slots_versus_other": 3,
+      "same_seed_delta": 0.0,
+      "same_seed_interval": [
+        0.0,
+        0.0
+      ],
+      "pairs": [
+        {
+          "sid": "h3_qd_8p_complex_001",
+          "n": 8,
+          "seed": 1,
+          "rgb_sha256": "77b89c8077b77c4cbaf08d9480759159a13c5bf29ba71ee12f270020864ec945",
+          "slots": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7
+          ],
+          "gained_vs_other": [],
+          "lost_vs_other": [
+            1,
+            7
+          ],
+          "selected": 0.5,
+          "uniform": 0.625,
+          "delta": -0.125
+        },
+        {
+          "sid": "h3_qd_8p_medium_000",
+          "n": 9,
+          "seed": 1,
+          "rgb_sha256": "5c4521895d748f9ccad5e70bb94d47b946dd4e6d6c45dc04c89da4cdde333771",
+          "slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "other_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "gained_vs_other": [],
+          "lost_vs_other": [],
+          "selected": 1.0,
+          "uniform": 1.0,
+          "delta": 0.0
+        },
+        {
+          "sid": "h3_qd_8p_medium_001",
+          "n": 10,
+          "seed": 0,
+          "rgb_sha256": "9694428f636fdd958c964f5a5436e81444759c76045a18567d54d572a58c78ea",
+          "slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "other_slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "gained_vs_other": [
+            0,
+            9
+          ],
+          "lost_vs_other": [
+            1
+          ],
+          "selected": 0.9,
+          "uniform": 0.85,
+          "delta": 0.05
+        }
+      ]
+    }
+  }
+}
