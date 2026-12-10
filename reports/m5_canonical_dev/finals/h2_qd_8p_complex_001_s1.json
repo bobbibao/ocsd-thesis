@@ -1,0 +1,127 @@
+{
+  "sid": "h2_qd_8p_complex_001",
+  "seed": 1,
+  "source_file": "/Users/mac/Library/Mobile Documents/com~apple~CloudDocs/Code/ocsd-thesis/reports/m5_peer_dev/finals/h2_qd_8p_complex_001_s1.png",
+  "source_sha256": "bb3c4f231606aef37e7305c46b46e06bd97c2affa980b9bb0ccca0a3ba66f858",
+  "final_file": "finals/h2_qd_8p_complex_001_s1.png",
+  "final_sha256": "89d44755be1bcf95900b7728ecf63047d2f270f880e3b5a22bcb867a78e36369",
+  "steps": [
+    {
+      "slot": 3,
+      "phrase": "brown cat",
+      "accepted": true,
+      "margin": -0.016271382570266724,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "df888b1360c69b04b6c6ee9e1747bdb492877f7306a5e5df910e9cd8defab3d7",
+          "flip": true,
+          "shape": 0.30008525149190113,
+          "margin": 0.032288625836372375,
+          "changed": 632
+        },
+        {
+          "index": 1,
+          "sha256": "85554fc24c87e06514d76078b8becf1f8d67bc93eb018a3e0da63e4fae37c024",
+          "flip": true,
+          "shape": 0.32651321398124467,
+          "margin": -0.012450218200683594,
+          "changed": 359
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.0,
+      "after_quality": 0.0,
+      "retained": true,
+      "after_robust": false
+    },
+    {
+      "slot": 1,
+      "phrase": "brown cat",
+      "accepted": false,
+      "margin": -0.012046530842781067,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "df888b1360c69b04b6c6ee9e1747bdb492877f7306a5e5df910e9cd8defab3d7",
+          "flip": true,
+          "shape": 0.3507568332788849,
+          "margin": -0.008801698684692383,
+          "changed": 2876
+        },
+        {
+          "index": 1,
+          "sha256": "85554fc24c87e06514d76078b8becf1f8d67bc93eb018a3e0da63e4fae37c024",
+          "flip": false,
+          "shape": 0.3863685932388222,
+          "margin": -0.008959472179412842,
+          "changed": 3197
+        }
+      ],
+      "chosen": 1,
+      "before_quality": 0.324846877820018,
+      "after_quality": 0.4690791507729872,
+      "retained": true,
+      "after_robust": true
+    },
+    {
+      "slot": 0,
+      "phrase": "brown cat",
+      "accepted": false,
+      "margin": 0.0178365558385849,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "df888b1360c69b04b6c6ee9e1747bdb492877f7306a5e5df910e9cd8defab3d7",
+          "flip": true,
+          "shape": 0.15527950310559005,
+          "margin": 0.016056284308433533,
+          "changed": 297
+        },
+        {
+          "index": 1,
+          "sha256": "85554fc24c87e06514d76078b8becf1f8d67bc93eb018a3e0da63e4fae37c024",
+          "flip": true,
+          "shape": 0.17104634495938845,
+          "margin": 0.019125238060951233,
+          "changed": 175
+        }
+      ],
+      "chosen": 1,
+      "before_quality": 0.3395205450500673,
+      "after_quality": 0.3411116638725374,
+      "retained": true,
+      "after_robust": true
+    },
+    {
+      "slot": 8,
+      "phrase": "big dog",
+      "accepted": false,
+      "margin": -0.028637900948524475,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "a237f24a06ab973620d6471c93d6400532973a2a50058bb2881dd272cc536ddb",
+          "flip": false,
+          "shape": 0.23088101725703905,
+          "margin": -0.019426614046096802,
+          "changed": 1374
+        },
+        {
+          "index": 1,
+          "sha256": "3a36c9cc2a242b489edae41bc63ed83b182227c2d8e4691b3cf01a42e8638a8c",
+          "flip": false,
+          "shape": 0.148047229791099,
+          "margin": -0.025867760181427002,
+          "changed": 804
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.7135100765957102,
+      "after_quality": 0.49792258162326386,
+      "retained": true,
+      "after_robust": true
+    }
+  ],
+  "lock": "c339d5671b575446074fe0129979c29d669b19599790da0bf0bdee9b0b19ff14"
+}

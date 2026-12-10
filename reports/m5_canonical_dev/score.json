@@ -1,0 +1,191 @@
+{
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "canonical": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "canonical": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "canonical": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "canonical": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "canonical": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "canonical": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "summary": {
+    "opr": 0.8472222222222222,
+    "raw": 44,
+    "requested": 52,
+    "gained": 0,
+    "lost": 0,
+    "per_scene": {
+      "h2_qd_8p_complex_000": {
+        "baseline": 0.7777777777777778,
+        "opr": 0.7777777777777778,
+        "delta": 0.0
+      },
+      "h2_qd_8p_complex_001": {
+        "baseline": 0.6666666666666666,
+        "opr": 0.6666666666666666,
+        "delta": 0.0
+      },
+      "h2_qd_8p_medium_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_medium_001": {
+        "baseline": 0.8888888888888888,
+        "opr": 0.8888888888888888,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_001": {
+        "baseline": 0.75,
+        "opr": 0.75,
+        "delta": 0.0
+      }
+    },
+    "paired_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  "manifest": "3052a42d09c904682d66bd3bb26815de7682e1661fc52311f202d2a94d28e259",
+  "passed": false
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "cls": "bear",
+    "phrase": "bear"
+  },
+  {
+    "cls": "bench",
+    "phrase": "green bench"
+  },
+  {
+    "cls": "bicycle",
+    "phrase": "white bicycle"
+  },
+  {
+    "cls": "bird",
+    "phrase": "white bird"
+  },
+  {
+    "cls": "cat",
+    "phrase": "black cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "brown cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "gray cat"
+  },
+  {
+    "cls": "cow",
+    "phrase": "big cow"
+  },
+  {
+    "cls": "dog",
+    "phrase": "big dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "black dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "dog"
+  },
+  {
+    "cls": "rabbit",
+    "phrase": "big rabbit"
+  },
+  {
+    "cls": "tree",
+    "phrase": "green tree"
+  },
+  {
+    "cls": "tree",
+    "phrase": "leafy tree"
+  },
+  {
+    "cls": "tree",
+    "phrase": "small tree"
+  },
+  {
+    "cls": "truck",
+    "phrase": "blue truck"
+  }
+]

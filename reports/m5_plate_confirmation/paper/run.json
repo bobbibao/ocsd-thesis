@@ -1,0 +1,11 @@
+{
+  "stage": "paper",
+  "manifest_sha256": "000e687d3a363308f9bc24244853282bd1f0d132934aa6578875031e02e2c73d",
+  "method_sha256": "469248ba9e1881d300d56fb163dfc9b8be318e51e2b45fd994593bfbd1dc3aef",
+  "runner_sha256": "2881f64abe2262b1f7216591d4a7c6ade0a822b9b97c68fe33798dfa176fedfe",
+  "source_cpu_sha256": "1cb9b74f75e0c8d2f4ed1e2530935cd0acbd7455820efe09fe0fdb109ec9cac3",
+  "source_audit_sha256": "48a8fbe90063eca7f6d5ee34209ecd576ba28856cc93d1b21ac198468ff5c61e",
+  "owl_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "manifest_path": "/Users/mac/Library/Mobile Documents/com~apple~CloudDocs/Code/ocsd-thesis/reports/m5_plate_confirmation/paper/manifest.json",
+  "h6_report_sha256": "ed68a1787201818798de6151d6ba13125349d3a0ccca50cb1ffd326d59a3fd98"
+}

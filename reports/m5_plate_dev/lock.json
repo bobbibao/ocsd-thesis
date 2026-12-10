@@ -1,0 +1,20 @@
+{
+  "code": {
+    "reports/m5_plate_dev/run.py": "bf8313e369330882ea2039f587596e39f09e8a48338a52a879a6ad365c30bfc2",
+    "tools/canonical_plate.py": "e7cde25abdeaade30c324e1826218a47c1d7b74e6b2768e8cf479aabb9346d73",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+    "tools/canonical_library.py": "c1caceec4304755d726a1745f985ad94527208a65b418e7d0b07fddacffdcdf8"
+  },
+  "source_routing_lock": "c339d5671b575446074fe0129979c29d669b19599790da0bf0bdee9b0b19ff14",
+  "development_routes": "9ebb47c9cefe88b7920a12f73c91fdd78d1356312e9eff37e916cede4efe2bd2",
+  "library_configuration": "60cedee2aa7e8b32356c47857ac587facc8af8aa8a750fe30aed4a2d3603f3ea",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "rationale": "A pasted subject can leave visible fragments of the original object inside its box. Jointly inpaint the old appearance before inserting canonical foregrounds. Compare complete layouts; every new prefix starts from the same original winner.",
+  "design": "Six H2 rank winners, 52 slots, one output per layout. Use existing frozen top-four routes; include all exact-phrase locally generated canonical alternatives. Choose pose by shape IoU and exemplar by geometry/CLIP. Propose complete-image prefixes of length one to four. Protect every unedited box and draw proposed objects back-to-front. Retain all previously two-view-stable GDINO objects and never lower a repaired object crop CLIP margin. Rank by count of slots with both robust grounding and positive crop CLIP, then robust count, then mean lower quartile of robust grounding quality plus 0.25 local margin. Fixed original-first/short-prefix tie priority. Freeze full images before independently scoring originals and finals with OWLv2 .30 and Hungarian IoU .10. Advance only if strictly improving H2 over rank-only; fresh holdout and original comparisons required."
+}

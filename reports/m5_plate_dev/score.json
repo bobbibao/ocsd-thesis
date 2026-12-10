@@ -1,0 +1,194 @@
+{
+  "lock_sha256": "6d42993aadb01cfc797713fd1484534263d0b4e62273676997bdc1b6e6de42af",
+  "manifest_sha256": "80f9426c6c86d6f2c2c724e2cd40ff34bc4f4bffdb63df4b00df0121efe9f2cb",
+  "rows": [
+    {
+      "sid": "h2_qd_8p_complex_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plate": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_complex_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "plate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_000",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "plate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_medium_001",
+      "seed": 1,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plate": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_000",
+      "seed": 0,
+      "n": 9,
+      "baseline": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "plate": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "sid": "h2_qd_8p_simple_001",
+      "seed": 1,
+      "n": 8,
+      "baseline": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "plate": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "summary": {
+    "opr": 0.8865740740740741,
+    "raw": 46,
+    "requested": 52,
+    "gained": 2,
+    "lost": 0,
+    "per_scene": {
+      "h2_qd_8p_complex_000": {
+        "baseline": 0.7777777777777778,
+        "opr": 0.7777777777777778,
+        "delta": 0.0
+      },
+      "h2_qd_8p_complex_001": {
+        "baseline": 0.6666666666666666,
+        "opr": 0.7777777777777778,
+        "delta": 0.11111111111111116
+      },
+      "h2_qd_8p_medium_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_medium_001": {
+        "baseline": 0.8888888888888888,
+        "opr": 0.8888888888888888,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_000": {
+        "baseline": 1.0,
+        "opr": 1.0,
+        "delta": 0.0
+      },
+      "h2_qd_8p_simple_001": {
+        "baseline": 0.75,
+        "opr": 0.875,
+        "delta": 0.125
+      }
+    },
+    "paired_interval": [
+      0.0,
+      0.08333333333333333
+    ]
+  },
+  "passed": true
+}

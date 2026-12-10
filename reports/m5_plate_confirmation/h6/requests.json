@@ -1,0 +1,138 @@
+[
+  {
+    "cls": "bear",
+    "phrase": "bear"
+  },
+  {
+    "cls": "bench",
+    "phrase": "bench"
+  },
+  {
+    "cls": "bench",
+    "phrase": "white bench"
+  },
+  {
+    "cls": "bench",
+    "phrase": "wooden bench"
+  },
+  {
+    "cls": "bicycle",
+    "phrase": "shiny bicycle"
+  },
+  {
+    "cls": "bus",
+    "phrase": "green bus"
+  },
+  {
+    "cls": "bus",
+    "phrase": "yellow bus"
+  },
+  {
+    "cls": "car",
+    "phrase": "yellow car"
+  },
+  {
+    "cls": "cat",
+    "phrase": "brown cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "gray cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "small cat"
+  },
+  {
+    "cls": "cat",
+    "phrase": "white cat"
+  },
+  {
+    "cls": "chair",
+    "phrase": "black chair"
+  },
+  {
+    "cls": "chair",
+    "phrase": "yellow chair"
+  },
+  {
+    "cls": "cow",
+    "phrase": "cow"
+  },
+  {
+    "cls": "dog",
+    "phrase": "big dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "black dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "brown dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "dog"
+  },
+  {
+    "cls": "dog",
+    "phrase": "gray dog"
+  },
+  {
+    "cls": "duck",
+    "phrase": "duck"
+  },
+  {
+    "cls": "house",
+    "phrase": "white house"
+  },
+  {
+    "cls": "motorcycle",
+    "phrase": "green motorcycle"
+  },
+  {
+    "cls": "rabbit",
+    "phrase": "black rabbit"
+  },
+  {
+    "cls": "rabbit",
+    "phrase": "rabbit"
+  },
+  {
+    "cls": "sheep",
+    "phrase": "sheep"
+  },
+  {
+    "cls": "tree",
+    "phrase": "leafy tree"
+  },
+  {
+    "cls": "tree",
+    "phrase": "small tree"
+  },
+  {
+    "cls": "truck",
+    "phrase": "shiny truck"
+  },
+  {
+    "cls": "umbrella",
+    "phrase": "orange umbrella"
+  },
+  {
+    "cls": "umbrella",
+    "phrase": "umbrella"
+  },
+  {
+    "cls": "umbrella",
+    "phrase": "white umbrella"
+  },
+  {
+    "cls": "zebra",
+    "phrase": "zebra"
+  }
+]

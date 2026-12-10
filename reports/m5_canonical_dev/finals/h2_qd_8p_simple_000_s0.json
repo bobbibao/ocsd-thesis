@@ -1,0 +1,127 @@
+{
+  "sid": "h2_qd_8p_simple_000",
+  "seed": 0,
+  "source_file": "/Users/mac/Library/Mobile Documents/com~apple~CloudDocs/Code/ocsd-thesis/reports/m5_peer_dev/finals/h2_qd_8p_simple_000_s0.png",
+  "source_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+  "final_file": "finals/h2_qd_8p_simple_000_s0.png",
+  "final_sha256": "e2cd6a1a7f218e44c0f10937b1f9ac608f54f3fa541c798912ea2be95e58177c",
+  "steps": [
+    {
+      "slot": 1,
+      "phrase": "white bicycle",
+      "accepted": false,
+      "margin": 0.017023488879203796,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "e37e8ad390c527fdeb52e1206956e306a13c371f26e42591d08c68ecf7ae31db",
+          "flip": false,
+          "shape": 0.5304244261585102,
+          "margin": 0.03157879412174225,
+          "changed": 5799
+        },
+        {
+          "index": 1,
+          "sha256": "30651ac16f36c2c21da55df3d522a7adac019ae19c1f843a8c9ea39f4d65caa4",
+          "flip": true,
+          "shape": 0.14321608040201006,
+          "margin": 0.033990055322647095,
+          "changed": 1875
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.6449063223935342,
+      "after_quality": 0.8560487028932925,
+      "retained": true,
+      "after_robust": true
+    },
+    {
+      "slot": 3,
+      "phrase": "green bench",
+      "accepted": false,
+      "margin": 0.0006412863731384277,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "106669dc239ae34cb2cda11aa6a731bd83c3497f3843c7bcfbc4fd9da29c8626",
+          "flip": false,
+          "shape": 0.405516862170088,
+          "margin": 0.031629398465156555,
+          "changed": 4980
+        },
+        {
+          "index": 1,
+          "sha256": "372164897000b0205c91c850b76cdb9028dba6c4318bd8b9fd99423ecdafc460",
+          "flip": true,
+          "shape": 0.395386999726502,
+          "margin": 0.02728012204170227,
+          "changed": 5188
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.7398801133432812,
+      "after_quality": 0.7212462007598274,
+      "retained": true,
+      "after_robust": true
+    },
+    {
+      "slot": 6,
+      "phrase": "gray cat",
+      "accepted": false,
+      "margin": 0.04522855579853058,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "76c5ff76ef849e5e7917ee9d844544433941bf8e9091f905d7c835e38226429e",
+          "flip": true,
+          "shape": 0.3061178587494377,
+          "margin": 0.045667991042137146,
+          "changed": 1719
+        },
+        {
+          "index": 1,
+          "sha256": "2eb4a86a9f7fab7097b320c20be6c7133b66253b864c48406fad4eeb7aeb99bb",
+          "flip": true,
+          "shape": 0.24578527062999111,
+          "margin": 0.04534275829792023,
+          "changed": 1497
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.570299440224929,
+      "after_quality": 0.6911436668528711,
+      "retained": true,
+      "after_robust": true
+    },
+    {
+      "slot": 7,
+      "phrase": "white bicycle",
+      "accepted": false,
+      "margin": 0.02646787464618683,
+      "options": [
+        {
+          "index": 0,
+          "sha256": "e37e8ad390c527fdeb52e1206956e306a13c371f26e42591d08c68ecf7ae31db",
+          "flip": false,
+          "shape": 0.2675742574257426,
+          "margin": 0.03221462666988373,
+          "changed": 1429
+        },
+        {
+          "index": 1,
+          "sha256": "30651ac16f36c2c21da55df3d522a7adac019ae19c1f843a8c9ea39f4d65caa4",
+          "flip": true,
+          "shape": 0.06757425742574258,
+          "margin": 0.027419835329055786,
+          "changed": 499
+        }
+      ],
+      "chosen": 0,
+      "before_quality": 0.6694942978061473,
+      "after_quality": 0.661672665674379,
+      "retained": true,
+      "after_robust": true
+    }
+  ],
+  "lock": "c339d5671b575446074fe0129979c29d669b19599790da0bf0bdee9b0b19ff14"
+}

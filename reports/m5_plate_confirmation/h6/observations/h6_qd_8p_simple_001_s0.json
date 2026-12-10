@@ -1,0 +1,32 @@
+{
+  "lock": "fed3d1478610931d8a96f31c611b5e1d7978401b5511dd4aa4b48ecf13e4270c",
+  "rows": [
+    {
+      "sid": "h6_qd_8p_simple_001",
+      "seed": 0,
+      "n_obj": 8,
+      "method": "colab16_rank",
+      "png_sha256": "401cd9dd6d9e56656e275572a968ef08e670aabb3b3c335e3cbe70c98bdd128f",
+      "opr": 0.875,
+      "miou": 0.6257361458823105,
+      "ra": 0.7708333333333334,
+      "count_acc": 0.0,
+      "matched_slots": "[0, 1, 2, 3, 4, 5, 7]",
+      "n_preserved": 7
+    },
+    {
+      "sid": "h6_qd_8p_simple_001",
+      "seed": 0,
+      "n_obj": 8,
+      "method": "ocsd_dense",
+      "png_sha256": "a84c55d2fbca15f2c0ecd722f4c047a8145a3c386ba0f5eb2639ad47e43c8a34",
+      "opr": 0.875,
+      "miou": 0.6257361458823105,
+      "ra": 0.7708333333333334,
+      "count_acc": 0.0,
+      "matched_slots": "[0, 1, 2, 3, 4, 5, 7]",
+      "n_preserved": 7
+    }
+  ],
+  "rows_sha256": "e67c57138b49a20701d90e55b7714220182110f939b3d752de9fce6ce166c7bb"
+}

@@ -1,0 +1,24 @@
+{
+  "method": "OCSD SD1.5 + ControlNet; M2 exact-phrase canonical fallback library; M5 joint Telea clean-plate prefix refinement over top-four routed slots on sealed Colab-16 two-render winners.",
+  "selection": "Frozen from H2 development winner reports/m5_plate_dev (88.66%, 46/52, +2 gained, 0 lost). Confirm once on all 24 Colab-16 H6 pairs via tools/ocsd_refinement_replay.py. Open the 18 original paper scenes (36 pairs) only if H6 exceeds 80% OPR and achieves strictly positive paired gain over Colab-16.",
+  "dev_lock_sha256": "6d42993aadb01cfc797713fd1484534263d0b4e62273676997bdc1b6e6de42af",
+  "dev_manifest_sha256": "80f9426c6c86d6f2c2c724e2cd40ff34bc4f4bffdb63df4b00df0121efe9f2cb",
+  "dev_score_sha256": "ccebaa3f4487a3beae9c3fa79a99aab056161049a6775ab7143cc210bbd19db9",
+  "library_configuration": "60cedee2aa7e8b32356c47857ac587facc8af8aa8a750fe30aed4a2d3603f3ea",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "code": {
+    "reports/m5_plate_confirmation/run.py": "0be531ee3e2c396eb0cb6cc57534cadc2ee147de069e08ada3d35aca4e569d2d",
+    "tools/canonical_plate.py": "e7cde25abdeaade30c324e1826218a47c1d7b74e6b2768e8cf479aabb9346d73",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+    "tools/canonical_library.py": "c1caceec4304755d726a1745f985ad94527208a65b418e7d0b07fddacffdcdf8",
+    "tools/ocsd_refinement_replay.py": "2881f64abe2262b1f7216591d4a7c6ade0a822b9b97c68fe33798dfa176fedfe"
+  },
+  "colab16_audit_sha256": "48a8fbe90063eca7f6d5ee34209ecd576ba28856cc93d1b21ac198468ff5c61e",
+  "colab16_cpu_sha256": "1cb9b74f75e0c8d2f4ed1e2530935cd0acbd7455820efe09fe0fdb109ec9cac3"
+}

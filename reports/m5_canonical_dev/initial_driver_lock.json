@@ -1,0 +1,18 @@
+{
+  "method": "OCSD SD1.5 + ControlNet; M2 additional exact-phrase single-object text-only fallback library. M5 up to four ambiguous slots; compare two canonical exemplars, orient to input silhouette, protect all other user masks, require whole-image two-view retention plus target semantic recovery. Unchanged external OWLv2 on full images after all images are sealed.",
+  "selection": "Develop on six H2 complete rank winners. Proceed only when H2 exceeds previous ranked OCSD. Test on all archived H6 pairs before any original-pair refinements. Require positive paired improvement on H6 and OPR above 80%; then compare once on all 18 original scenes with two seeds. Original benchmark is previously observed. Declare target attained only with OPR above 80% and first on all named original comparisons; no guarantee of global optimum.",
+  "model_hashes": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "code": {
+    "reports/m5_canonical_dev/run.py": "f62ad593f79aad0b18d88e72d8b7f05e1d471bd99eb86e2f0b2de7129dd0d8c5",
+    "tools/canonical_library.py": "c1caceec4304755d726a1745f985ad94527208a65b418e7d0b07fddacffdcdf8",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248"
+  },
+  "parent_h2": "46a646a5bdaf008e3811a07f2c40002f3b1bc0804f8b5bb1d9e3bd8fcc2bca7f",
+  "parent_packet": "db2c0be4a6116142f6ed187fd8ef4270960aadf77ed79661ae4147bbb50ddf79"
+}
