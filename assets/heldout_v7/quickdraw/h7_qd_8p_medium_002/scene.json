@@ -1,0 +1,499 @@
+{
+  "bg": "in a savanna at sunset",
+  "caption": "five red cars, a zebra, two leafy trees and a small bird in a savanna at sunset",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v7",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        385.0,
+        327.0,
+        511.0,
+        375.0
+      ],
+      "cls": "car",
+      "n_strokes": 6,
+      "phrase": "red car",
+      "qd_key": "6619484620062720",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 14255,
+      "recognized": true
+    },
+    {
+      "box": [
+        408.0,
+        135.0,
+        492.0,
+        189.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "red car",
+      "qd_key": "4605741778337792",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 12147,
+      "recognized": true
+    },
+    {
+      "box": [
+        87.0,
+        268.0,
+        196.0,
+        341.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "red car",
+      "qd_key": "6100473356484608",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 14989,
+      "recognized": true
+    },
+    {
+      "box": [
+        170.0,
+        202.0,
+        267.0,
+        278.0
+      ],
+      "cls": "zebra",
+      "n_strokes": 11,
+      "phrase": "zebra",
+      "qd_key": "6372274288459776",
+      "qd_source_class": "zebra",
+      "qd_source_row_1based": 13678,
+      "recognized": true
+    },
+    {
+      "box": [
+        273.0,
+        157.0,
+        343.0,
+        257.0
+      ],
+      "cls": "tree",
+      "n_strokes": 4,
+      "phrase": "leafy tree",
+      "qd_key": "5833484348162048",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 14087,
+      "recognized": true
+    },
+    {
+      "box": [
+        240.0,
+        294.0,
+        339.0,
+        430.0
+      ],
+      "cls": "tree",
+      "n_strokes": 4,
+      "phrase": "leafy tree",
+      "qd_key": "6637575995392000",
+      "qd_source_class": "tree",
+      "qd_source_row_1based": 12743,
+      "recognized": true
+    },
+    {
+      "box": [
+        355.0,
+        250.0,
+        457.0,
+        332.0
+      ],
+      "cls": "car",
+      "n_strokes": 5,
+      "phrase": "red car",
+      "qd_key": "4805964962201600",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 12051,
+      "recognized": true
+    },
+    {
+      "box": [
+        47.0,
+        161.0,
+        142.0,
+        233.0
+      ],
+      "cls": "bird",
+      "n_strokes": 7,
+      "phrase": "small bird",
+      "qd_key": "5008977198841856",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 14918,
+      "recognized": true
+    },
+    {
+      "box": [
+        166.0,
+        356.0,
+        280.0,
+        431.0
+      ],
+      "cls": "car",
+      "n_strokes": 3,
+      "phrase": "red car",
+      "qd_key": "4661470484758528",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 14854,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.15534795843392463,
+  "relations": [
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "right_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "right_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "in_front_of"
+    ],
+    [
+      0,
+      7,
+      "right_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "right_of"
+    ],
+    [
+      0,
+      8,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "above"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "right_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "above"
+    ],
+    [
+      1,
+      8,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "in_front_of"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "below"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "below"
+    ],
+    [
+      2,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      8,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      3,
+      8,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      8,
+      "right_of"
+    ],
+    [
+      4,
+      8,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "below"
+    ],
+    [
+      5,
+      8,
+      "right_of"
+    ],
+    [
+      5,
+      8,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ],
+    [
+      6,
+      8,
+      "right_of"
+    ],
+    [
+      6,
+      8,
+      "above"
+    ],
+    [
+      7,
+      8,
+      "left_of"
+    ],
+    [
+      7,
+      8,
+      "above"
+    ]
+  ],
+  "sid": "h7_qd_8p_medium_002",
+  "source_build": {
+    "original_sid": "qd_8p_medium_002",
+    "seed": 20261210,
+    "source_rows_1based_inclusive": [
+      12001,
+      15000
+    ]
+  },
+  "split": "quickdraw"
+}

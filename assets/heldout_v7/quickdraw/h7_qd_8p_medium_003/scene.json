@@ -1,0 +1,514 @@
+{
+  "bg": "at an airport",
+  "caption": "a bird, two red airplanes, a red car, a green bus, two green airplanes, a green car and an old car at an airport",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v7",
+  "n_obj": 9,
+  "objects": [
+    {
+      "box": [
+        98.0,
+        135.0,
+        193.0,
+        209.0
+      ],
+      "cls": "bird",
+      "n_strokes": 5,
+      "phrase": "bird",
+      "qd_key": "6534652460269568",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 12493,
+      "recognized": true
+    },
+    {
+      "box": [
+        92.0,
+        349.0,
+        218.0,
+        423.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 4,
+      "phrase": "red airplane",
+      "qd_key": "6512226821210112",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 14488,
+      "recognized": true
+    },
+    {
+      "box": [
+        62.0,
+        150.0,
+        140.0,
+        182.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "red car",
+      "qd_key": "5159316602486784",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 12729,
+      "recognized": true
+    },
+    {
+      "box": [
+        170.0,
+        274.0,
+        281.0,
+        311.0
+      ],
+      "cls": "bus",
+      "n_strokes": 8,
+      "phrase": "green bus",
+      "qd_key": "6455866834288640",
+      "qd_source_class": "bus",
+      "qd_source_row_1based": 13430,
+      "recognized": true
+    },
+    {
+      "box": [
+        243.0,
+        184.0,
+        329.0,
+        255.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 3,
+      "phrase": "red airplane",
+      "qd_key": "6188734011670528",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 14081,
+      "recognized": true
+    },
+    {
+      "box": [
+        290.0,
+        224.0,
+        399.0,
+        290.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 5,
+      "phrase": "green airplane",
+      "qd_key": "4977934680981504",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 14933,
+      "recognized": true
+    },
+    {
+      "box": [
+        384.0,
+        265.0,
+        494.0,
+        349.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "green car",
+      "qd_key": "6106515821821952",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 14983,
+      "recognized": true
+    },
+    {
+      "box": [
+        239.0,
+        325.0,
+        357.0,
+        391.0
+      ],
+      "cls": "car",
+      "n_strokes": 4,
+      "phrase": "old car",
+      "qd_key": "4980565868544000",
+      "qd_source_class": "car",
+      "qd_source_row_1based": 13012,
+      "recognized": true
+    },
+    {
+      "box": [
+        371.0,
+        178.0,
+        453.0,
+        240.0
+      ],
+      "cls": "airplane",
+      "n_strokes": 4,
+      "phrase": "green airplane",
+      "qd_key": "4526606800388096",
+      "qd_source_class": "airplane",
+      "qd_source_row_1based": 14069,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.16426301637741383,
+  "relations": [
+    [
+      0,
+      1,
+      "above"
+    ],
+    [
+      0,
+      2,
+      "right_of"
+    ],
+    [
+      0,
+      2,
+      "in_front_of"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "above"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "above"
+    ],
+    [
+      0,
+      6,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "above"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      3,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "left_of"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      1,
+      8,
+      "left_of"
+    ],
+    [
+      1,
+      8,
+      "below"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      2,
+      8,
+      "left_of"
+    ],
+    [
+      2,
+      8,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      3,
+      8,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      5,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "behind"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      4,
+      8,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "behind"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      5,
+      8,
+      "left_of"
+    ],
+    [
+      5,
+      8,
+      "below"
+    ],
+    [
+      5,
+      8,
+      "in_front_of"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      8,
+      "right_of"
+    ],
+    [
+      6,
+      8,
+      "below"
+    ],
+    [
+      7,
+      8,
+      "left_of"
+    ],
+    [
+      7,
+      8,
+      "below"
+    ]
+  ],
+  "sid": "h7_qd_8p_medium_003",
+  "source_build": {
+    "original_sid": "qd_8p_medium_003",
+    "seed": 20261210,
+    "source_rows_1based_inclusive": [
+      12001,
+      15000
+    ]
+  },
+  "split": "quickdraw"
+}

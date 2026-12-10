@@ -1,0 +1,43 @@
+{
+  "method": "OCSD SD1.5 + ControlNet, two branches and five modules. M2 combines early-stage ControlNet Scribble complete-subject generation (cn_scale=0.50, cn_end=0.45, margin=0.35) with a shared exact-phrase canonical pair (tools/canonical_library.py), halo-eroded and truncation/box-fill checked with GDINO+SAM. M4 samples a clean open-space SD1.5 environment backdrop with optical depth-of-field, visibility-aware sketch-IoU placement, ground contact shadows, and gentle ambient luma harmony. M5 verifies all N slots with two-view Grounding DINO and multi-class CLIP clean-layer swaps, then selects one complete image from the two-proposal pair (seed, seed+2). External OWLv2 runs once on sealed PNGs.",
+  "policy": {
+    "version": "ocsd-v17",
+    "obj_steps": 20,
+    "bg_steps": 25,
+    "width": 512,
+    "height": 512,
+    "obj_guidance": 7.5,
+    "bg_guidance": 7.0,
+    "sketch_margin": 0.35,
+    "sketch_cn_scale": 0.5,
+    "sketch_cn_end": 0.45,
+    "canonical_policy": "60cedee2aa7e8b32356c47857ac587facc8af8aa8a750fe30aed4a2d3603f3ea",
+    "detector_threshold": 0.25,
+    "minimum_mask_pixels": 50,
+    "max_area_fraction": 0.52,
+    "max_edge_touch": 0.2,
+    "max_box_fill": 0.91,
+    "sketch_prompt": "Product catalog photograph of {phrase}. One single complete {cls} centered in the frame, all parts fully visible, natural anatomy, plain light gray studio background, soft daylight.",
+    "sketch_negative": "multiple subjects, cropped, cut off, disembodied head, floating head, wireframe, sketch lines, bars, cage, clutter, partial subject, occlusion, border, watermark, text, illustration, drawing, blurry, distorted",
+    "backdrop_prompt": "Wide-angle realistic photograph of an open space in {bg}, unobstructed open foreground ground plane, distant natural background scenery and horizon depth, soft daylight, photorealistic.",
+    "backdrop_negative": "people, animals, vehicles, foreground objects, foreground tree trunks, clutter, close-up, macro, solid flat color, blank wall, studio backdrop, collage, grid, frame, border, text, watermark, blurry"
+  },
+  "policy_lock": "82a4c60eb4ebdf83ea126c07c148e9c139a40bd2a34c74e6bdd24036160de841",
+  "canonical_policy_lock": "60cedee2aa7e8b32356c47857ac587facc8af8aa8a750fe30aed4a2d3603f3ea",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "sd_protocol": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e",
+  "code": {
+    "reports/m5_v17_dev/run.py": "cb7268921fba4f7982b969a252e165e6121fb9267476cf1d964c963d74faf123",
+    "tools/sketch_harmonized.py": "2453d431a25dc9396468a99b8595589d5122bec6e20f9fe5fafa1e059c3c448f",
+    "tools/canonical_library.py": "c1caceec4304755d726a1745f985ad94527208a65b418e7d0b07fddacffdcdf8",
+    "tools/canonical_plate.py": "e7cde25abdeaade30c324e1826218a47c1d7b74e6b2768e8cf479aabb9346d73",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248"
+  },
+  "baseline_h2_plate_score": "ccebaa3f4487a3beae9c3fa79a99aab056161049a6775ab7143cc210bbd19db9"
+}
