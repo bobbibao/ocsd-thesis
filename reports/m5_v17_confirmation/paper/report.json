@@ -1,0 +1,257 @@
+{
+  "stage": "paper",
+  "reference": "v17_single",
+  "target_opr": 0.85,
+  "opr": 0.921141975308642,
+  "opr_ci95": [
+    0.8676697530864197,
+    0.9635050154320987
+  ],
+  "effect": {
+    "reference": "v17_single",
+    "candidate": "ocsd_dense",
+    "baseline_opr": 0.902932098765432,
+    "gained_opr_mass": 0.02476851851851852,
+    "lost_opr_mass": 0.006558641975308642,
+    "delta": 0.018209876543209876,
+    "scene_bootstrap_ci95": [
+      0.005864197530864198,
+      0.03364197530864198
+    ],
+    "recovered_fraction_of_missed": 0.25516693163751963,
+    "lost_fraction_of_matched": 0.007263715604170227
+  },
+  "equal_compute": {
+    "uniform_pair_opr": 0.9165123456790124,
+    "selected_opr": 0.921141975308642,
+    "delta": 0.004629629629629638,
+    "ci95": [
+      -0.00617283950617283,
+      0.015277777777777791
+    ]
+  },
+  "structural_means": {
+    "ocsd_dense": {
+      "opr": 0.921141975308642,
+      "miou": 0.688797742208824,
+      "ra": 0.854300824921015,
+      "count_acc": 0.4722222222222222
+    },
+    "v17_single": {
+      "opr": 0.902932098765432,
+      "miou": 0.6713187521346224,
+      "ra": 0.8219841601987872,
+      "count_acc": 0.3333333333333333
+    }
+  },
+  "counts": {
+    "ocsd_dense": {
+      "n_preserved": 298,
+      "n_obj": 324
+    },
+    "v17_single": {
+      "n_preserved": 292,
+      "n_obj": 324
+    }
+  },
+  "per_scene": {
+    "qd_8p_complex_003": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    },
+    "qd_8p_complex_004": {
+      "ocsd_dense": 0.9,
+      "v17_single": 0.8500000000000001
+    },
+    "qd_8p_complex_005": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    },
+    "qd_8p_complex_006": {
+      "ocsd_dense": 0.9375,
+      "v17_single": 0.9375
+    },
+    "qd_8p_complex_007": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    },
+    "qd_8p_complex_008": {
+      "ocsd_dense": 1.0,
+      "v17_single": 0.9444444444444444
+    },
+    "qd_8p_medium_003": {
+      "ocsd_dense": 0.8333333333333333,
+      "v17_single": 0.7777777777777777
+    },
+    "qd_8p_medium_004": {
+      "ocsd_dense": 0.8888888888888888,
+      "v17_single": 0.8888888888888888
+    },
+    "qd_8p_medium_005": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    },
+    "qd_8p_medium_006": {
+      "ocsd_dense": 0.9375,
+      "v17_single": 0.9375
+    },
+    "qd_8p_medium_007": {
+      "ocsd_dense": 0.8500000000000001,
+      "v17_single": 0.8500000000000001
+    },
+    "qd_8p_medium_008": {
+      "ocsd_dense": 1.0,
+      "v17_single": 0.9444444444444444
+    },
+    "qd_8p_simple_003": {
+      "ocsd_dense": 0.8888888888888888,
+      "v17_single": 0.8888888888888888
+    },
+    "qd_8p_simple_004": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    },
+    "qd_8p_simple_005": {
+      "ocsd_dense": 0.8888888888888888,
+      "v17_single": 0.7777777777777777
+    },
+    "qd_8p_simple_006": {
+      "ocsd_dense": 0.9,
+      "v17_single": 0.9
+    },
+    "qd_8p_simple_007": {
+      "ocsd_dense": 0.5555555555555556,
+      "v17_single": 0.5555555555555556
+    },
+    "qd_8p_simple_008": {
+      "ocsd_dense": 1.0,
+      "v17_single": 1.0
+    }
+  },
+  "sketch_fidelity": {
+    "mean_sketch_silhouette_iou": 0.4513210107748462,
+    "sketch_guided_slots": 174,
+    "total_slots": 324,
+    "sketch_guided_fraction": 0.5370370370370371
+  },
+  "passed": true,
+  "benchmark": {
+    "scenes": 18,
+    "seeds": [
+      0,
+      1
+    ],
+    "means": {
+      "collage": {
+        "opr": 0.6857253086419752,
+        "miou": 0.5010868408695655,
+        "ra": 0.47806177380602066,
+        "count_acc": 0.08333333333333333
+      },
+      "controlnet": {
+        "opr": 0.3915895061728395,
+        "miou": 0.27384357584654584,
+        "ra": 0.17632497920558615,
+        "count_acc": 0.0
+      },
+      "gligen": {
+        "opr": 0.5520833333333334,
+        "miou": 0.4107803559682376,
+        "ra": 0.31803474873679993,
+        "count_acc": 0.0
+      },
+      "ocsd_dense": {
+        "opr": 0.921141975308642,
+        "miou": 0.688797742208824,
+        "ra": 0.854300824921015,
+        "count_acc": 0.4722222222222222
+      },
+      "ocsd_final": {
+        "opr": 0.6246913580246913,
+        "miou": 0.3784978418919098,
+        "ra": 0.39644613782011673,
+        "count_acc": 0.027777777777777776
+      }
+    },
+    "comparisons": {
+      "ocsd_final": {
+        "delta": 0.29645061728395056,
+        "ci95": [
+          0.18162808641975312,
+          0.4013908179012345
+        ],
+        "wins": 16,
+        "losses": 2,
+        "ties": 0,
+        "p_sign": 0.001312255859375,
+        "p_holm": 0.001312255859375
+      },
+      "collage": {
+        "delta": 0.23541666666666672,
+        "ci95": [
+          0.1293962191358025,
+          0.33464506172839503
+        ],
+        "wins": 16,
+        "losses": 1,
+        "ties": 1,
+        "p_sign": 0.000274658203125,
+        "p_holm": 0.00054931640625
+      },
+      "gligen": {
+        "delta": 0.36905864197530863,
+        "ci95": [
+          0.2812480709876543,
+          0.4546354166666666
+        ],
+        "wins": 17,
+        "losses": 0,
+        "ties": 1,
+        "p_sign": 1.52587890625e-05,
+        "p_holm": 4.57763671875e-05
+      },
+      "controlnet": {
+        "delta": 0.5295524691358025,
+        "ci95": [
+          0.43255979938271605,
+          0.6186747685185184
+        ],
+        "wins": 18,
+        "losses": 0,
+        "ties": 0,
+        "p_sign": 7.62939453125e-06,
+        "p_holm": 3.0517578125e-05
+      }
+    },
+    "candidate_opr_scene_bootstrap_ci95": [
+      0.8676697530864197,
+      0.9635050154320987
+    ],
+    "first_by_mean": true,
+    "target_opr": 0.8,
+    "exceeds_target": true,
+    "achieved": true,
+    "vs_clean_plate_v1": {
+      "reference": "clean_plate_v1",
+      "candidate": "ocsd_dense",
+      "baseline_opr": 0.810108024691358,
+      "gained_opr_mass": 0.15339506172839507,
+      "lost_opr_mass": 0.042361111111111106,
+      "delta": 0.11103395061728395,
+      "scene_bootstrap_ci95": [
+        0.03016782407407408,
+        0.18850308641975308
+      ],
+      "recovered_fraction_of_missed": 0.8078017066233238,
+      "lost_fraction_of_matched": 0.052290694351843026
+    },
+    "clean_plate_v1_opr": 0.810108024691358,
+    "exceeds_85": true,
+    "exceeds_90": true,
+    "first_including_plate_v1": true
+  },
+  "h7_report_sha256": "1012d6462adb52832aa6643eb3052fddc4adb51644acbe00ef915056c4316153",
+  "protocol_sha256": "602b2c92037fe18bcddaedd9316ae018c2a2a374151cd3d56dc4dd213c53ccd3",
+  "scores_sha256": "5643444510a46e454310c9dfd6e4c08738eb3e8094f641eeeb2a06983fb90ec2",
+  "decisions_sha256": "fc977481ab2d6705db1f68ca4f0994aadd5a397ebd31146ab64edff614b07a28"
+}

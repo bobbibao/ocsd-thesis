@@ -1,0 +1,145 @@
+{
+  "packet_sha256": "4115954b0dcb4c86786b3fb9b49ff78e1fb65ef8cff3c492ff7844f5bf65ece1",
+  "h7_unique_quickdraw_objects": 109,
+  "h7_historical_overlap": 0,
+  "h7_excluded_inventory_size": 913,
+  "h7_excluded_sources": {
+    "H1": 101,
+    "H2": 100,
+    "H3": 100,
+    "H4": 56,
+    "H5": 104,
+    "H6": 103,
+    "available_original_paper_scene_json": 161,
+    "direct_canary_v1": 3,
+    "direct_dev_v1": 24,
+    "original_dense_paper_all_18": 161,
+    "original_paper_all_72": 323
+  },
+  "policy_lock": "82a4c60eb4ebdf83ea126c07c148e9c139a40bd2a34c74e6bdd24036160de841",
+  "runner_sha256": "4a91d3d2cda243010aaa867cbbe415085f19d813ef310811fe288f10c73241d1",
+  "models": {},
+  "stages": {
+    "h7": {
+      "archive_members": 100,
+      "scenes": 12,
+      "output_images": 24,
+      "unique_proposal_pngs": 48,
+      "selected_counts": {
+        "primary": 13,
+        "auxiliary": 11
+      },
+      "total_m5_clean_layer_swaps": 66,
+      "protocol_sha256": "602b2c92037fe18bcddaedd9316ae018c2a2a374151cd3d56dc4dd213c53ccd3",
+      "decisions_sha256": "a3679b4f6afb1accd2944f431bbb396c3d6e5a588ff87dcb16e6c51929500b4e",
+      "scores_sha256": "1c1ae24a3ba1e39f02fcce706d790562cf47ad5a37cd3f9eac1ded78bd967d6d",
+      "report_sha256": "1012d6462adb52832aa6643eb3052fddc4adb51644acbe00ef915056c4316153",
+      "opr": 0.9542824074074073,
+      "opr_ci95": [
+        0.9109866898148147,
+        0.9907407407407408
+      ],
+      "single_proposal_opr": 0.9403935185185185,
+      "paired_delta_vs_single": 0.013888888888888888,
+      "equal_compute_delta": 0.0074074074074074086,
+      "structural_means": {
+        "opr": 0.9542824074074074,
+        "miou": 0.7151296666413937,
+        "ra": 0.9094183864915572,
+        "count_acc": 0.625
+      },
+      "counts": {
+        "ocsd_dense": {
+          "n_preserved": 208,
+          "n_obj": 218
+        },
+        "v17_single": {
+          "n_preserved": 205,
+          "n_obj": 218
+        }
+      },
+      "sketch_fidelity": {
+        "mean_sketch_silhouette_iou": 0.4431704022916043,
+        "sketch_guided_slots": 101,
+        "total_slots": 218,
+        "sketch_guided_fraction": 0.463302752293578
+      },
+      "passed": true,
+      "extra_comparisons": {},
+      "inner_zip_sha256": "51e166b5e77b768d5e81fc8476cd744adc0e6647b7956114a7bee7c06f37099e"
+    },
+    "paper": {
+      "archive_members": 148,
+      "scenes": 18,
+      "output_images": 36,
+      "unique_proposal_pngs": 72,
+      "selected_counts": {
+        "primary": 19,
+        "auxiliary": 17
+      },
+      "total_m5_clean_layer_swaps": 76,
+      "protocol_sha256": "602b2c92037fe18bcddaedd9316ae018c2a2a374151cd3d56dc4dd213c53ccd3",
+      "decisions_sha256": "fc977481ab2d6705db1f68ca4f0994aadd5a397ebd31146ab64edff614b07a28",
+      "scores_sha256": "5643444510a46e454310c9dfd6e4c08738eb3e8094f641eeeb2a06983fb90ec2",
+      "report_sha256": "9d9a0a84d7305daea1f1e1301513ba89b32cce2b2b6b65715d3ccfe97c38ddfa",
+      "opr": 0.921141975308642,
+      "opr_ci95": [
+        0.8676697530864197,
+        0.9635050154320987
+      ],
+      "single_proposal_opr": 0.902932098765432,
+      "paired_delta_vs_single": 0.018209876543209876,
+      "equal_compute_delta": 0.004629629629629638,
+      "structural_means": {
+        "opr": 0.921141975308642,
+        "miou": 0.688797742208824,
+        "ra": 0.854300824921015,
+        "count_acc": 0.4722222222222222
+      },
+      "counts": {
+        "ocsd_dense": {
+          "n_preserved": 298,
+          "n_obj": 324
+        },
+        "v17_single": {
+          "n_preserved": 292,
+          "n_obj": 324
+        }
+      },
+      "sketch_fidelity": {
+        "mean_sketch_silhouette_iou": 0.4513210107748462,
+        "sketch_guided_slots": 174,
+        "total_slots": 324,
+        "sketch_guided_fraction": 0.5370370370370371
+      },
+      "passed": true,
+      "extra_comparisons": {
+        "vs_clean_plate_v1_sign": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 2,
+          "p_sign_two_sided": 0.021270751953125
+        },
+        "vs_colab16": {
+          "reference": "colab16_rank",
+          "candidate": "ocsd_dense",
+          "baseline_opr": 0.7704475308641975,
+          "gained_opr_mass": 0.19305555555555556,
+          "lost_opr_mass": 0.042361111111111106,
+          "delta": 0.15069444444444446,
+          "scene_bootstrap_ci95": [
+            0.06944058641975309,
+            0.22893518518518519
+          ],
+          "recovered_fraction_of_missed": 0.8410084033613444,
+          "lost_fraction_of_matched": 0.054982473710565846,
+          "wins": 15,
+          "losses": 3,
+          "ties": 0,
+          "p_sign_two_sided": 0.007537841796875
+        }
+      },
+      "inner_zip_sha256": "9c7cfa632a4edf96aea0b0a6b3eb509a0787dd2b172f94c100a0d195006f5acc"
+    }
+  }
+}
