@@ -147,9 +147,9 @@ def notebook(sha: str, revision: str):
 Chọn GPU **L4 hoặc A100**, bấm **Runtime → Run all** rồi cấp quyền Google Drive. Khi hoàn tất, gửi tệp **ocsd_h8_results.zip**. Nếu phiên ngắt, mở lại cùng notebook và Drive để tiếp tục từ kết quả đã lưu.
 
 OCSD v18 giữ nguyên hai nhánh, năm mô-đun và nền SD 1.5 + ControlNet Scribble, nâng cấp đồng thời độ tự nhiên thị giác và bảo toàn vật thể:
-- **M1 & M2**: chuẩn hóa từ chỉ tỷ lệ khung (`big/small/tall`) khi sinh mẫu đơn 512×512 để lấy trọn thân/chân vật thể, kết hợp ControlNet Scribble giai đoạn sớm (`margin=0.42`, kèm 1 lượt thử lùi xa `v1` nếu bị cắt cạnh), tách nền rỗng bên trong nan hoa xe đạp/tán cây và siết bộ lọc chạm biên `3.5%`.
-- **M3 & M4**: sinh nền phối cảnh góc nhìn cao thích ứng theo tọa độ chân vật thể mặt đất cao nhất (xóa hiện tượng thú/xe lơ lửng trên trời), kết hợp độ sâu trường ảnh quang học (DoF), bóng tiếp xúc hai lớp (AO + Penumbra) và hòa sắc nhiệt độ màu cục bộ.
-- **M5**: đảm bảo **0% nhân bản trùng mẫu (Zero-Clone)** và không hoán đổi sang mẫu cắt cạnh, kiểm định bằng Grounding DINO hai góc nhìn + CLIP đa lớp + `Global CLIPScore`. OWLv2 chỉ chấm độc lập một lần sau khi khóa mã băm PNG.
+- **M1 & M2**: chuẩn hóa từ chỉ tỷ lệ khung (`big/small/tall`) khi sinh mẫu đơn 512×512 để lấy trọn giải phẫu tự nhiên, kết hợp ControlNet Scribble giai đoạn sớm (`margin=0.36`, kèm 1 lượt thử lùi xa `v1` `margin=0.46` nếu cắt cạnh), tách nền rỗng bên trong nan hoa xe đạp/khung ghế và siết bộ lọc chạm biên `10%`.
+- **M3 & M4**: sinh nền góc nhìn ngang tầm mắt với mặt đất trải sâu lên đường chân trời cao (xóa hiện tượng thú/xe lơ lửng mà không biến thành bản đồ flycam), kết hợp độ sâu trường ảnh quang học (DoF), bóng tiếp xúc hai lớp (AO + Penumbra) và hòa sắc nhiệt độ màu cục bộ.
+- **M5**: đảm bảo **0% nhân bản trùng mẫu (Zero-Clone)**, chống che khuất tiền cảnh và kiểm định bằng Grounding DINO hai góc nhìn + CLIP đa lớp + `Global CLIPScore`. OWLv2 chỉ chấm độc lập một lần sau khi khóa mã băm PNG.
 
 Trên sáu cảnh phát triển H2, OCSD v18 đạt **OPR {h2_opr:.2f}%**, **mIoU {h2_miou:.3f}**, **RA {h2_ra:.2f}%**, **Global CLIPScore {h2_gclip:.2f}**, **Clone Rate {h2_clone:.1f}%** ({h2_sk:.1f}% vị trí dùng trực tiếp ứng viên M2 bám phác thảo). Tập **H8** kiểm chứng độc lập trên **12 phác thảo mới** (QuickDraw dòng 15.001–18.000, tách biệt hoàn toàn với H1–H7 và 72 cảnh gốc) với ngưỡng khóa trước **OPR > 88% & 0% Clone**."""
 
