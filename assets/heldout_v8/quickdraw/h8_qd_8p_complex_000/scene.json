@@ -1,0 +1,599 @@
+{
+  "bg": "in a living room",
+  "caption": "two big teddy bears, a black umbrella, two chairs, a brown teddy bear, a cat, two orange umbrellas and a yellow chair in a living room",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v8",
+  "n_obj": 10,
+  "objects": [
+    {
+      "box": [
+        14.0,
+        249.0,
+        96.0,
+        362.0
+      ],
+      "cls": "teddy bear",
+      "n_strokes": 6,
+      "phrase": "big teddy bear",
+      "qd_key": "5238318193180672",
+      "qd_source_class": "teddy-bear",
+      "qd_source_row_1based": 15489,
+      "recognized": true
+    },
+    {
+      "box": [
+        261.0,
+        179.0,
+        358.0,
+        264.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "black umbrella",
+      "qd_key": "5740257519599616",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 17078,
+      "recognized": true
+    },
+    {
+      "box": [
+        452.0,
+        142.0,
+        492.0,
+        218.0
+      ],
+      "cls": "chair",
+      "n_strokes": 1,
+      "phrase": "chair",
+      "qd_key": "5997894907723776",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 16352,
+      "recognized": true
+    },
+    {
+      "box": [
+        5.0,
+        145.0,
+        64.0,
+        244.0
+      ],
+      "cls": "teddy bear",
+      "n_strokes": 7,
+      "phrase": "brown teddy bear",
+      "qd_key": "6004125516955648",
+      "qd_source_class": "teddy-bear",
+      "qd_source_row_1based": 15785,
+      "recognized": true
+    },
+    {
+      "box": [
+        398.0,
+        241.0,
+        508.0,
+        345.0
+      ],
+      "cls": "cat",
+      "n_strokes": 4,
+      "phrase": "cat",
+      "qd_key": "6153103801843712",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 15362,
+      "recognized": false
+    },
+    {
+      "box": [
+        352.0,
+        244.0,
+        438.0,
+        363.0
+      ],
+      "cls": "teddy bear",
+      "n_strokes": 1,
+      "phrase": "big teddy bear",
+      "qd_key": "6499803464728576",
+      "qd_source_class": "teddy-bear",
+      "qd_source_row_1based": 17011,
+      "recognized": true
+    },
+    {
+      "box": [
+        49.0,
+        200.0,
+        111.0,
+        297.0
+      ],
+      "cls": "chair",
+      "n_strokes": 2,
+      "phrase": "chair",
+      "qd_key": "5427753971089408",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 17807,
+      "recognized": true
+    },
+    {
+      "box": [
+        128.0,
+        140.0,
+        195.0,
+        240.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 2,
+      "phrase": "orange umbrella",
+      "qd_key": "6619998762041344",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 17166,
+      "recognized": true
+    },
+    {
+      "box": [
+        134.0,
+        204.0,
+        199.0,
+        298.0
+      ],
+      "cls": "chair",
+      "n_strokes": 2,
+      "phrase": "yellow chair",
+      "qd_key": "5477181981458432",
+      "qd_source_class": "chair",
+      "qd_source_row_1based": 15556,
+      "recognized": true
+    },
+    {
+      "box": [
+        333.0,
+        323.0,
+        435.0,
+        450.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 1,
+      "phrase": "orange umbrella",
+      "qd_key": "5459572615544832",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 17212,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.2291028694567313,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      2,
+      "left_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "in_front_of"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      0,
+      8,
+      "left_of"
+    ],
+    [
+      0,
+      8,
+      "below"
+    ],
+    [
+      0,
+      9,
+      "left_of"
+    ],
+    [
+      0,
+      9,
+      "above"
+    ],
+    [
+      1,
+      2,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      3,
+      "right_of"
+    ],
+    [
+      1,
+      3,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "left_of"
+    ],
+    [
+      1,
+      4,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "above"
+    ],
+    [
+      1,
+      5,
+      "behind"
+    ],
+    [
+      1,
+      6,
+      "right_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "right_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      1,
+      8,
+      "right_of"
+    ],
+    [
+      1,
+      8,
+      "above"
+    ],
+    [
+      1,
+      9,
+      "left_of"
+    ],
+    [
+      1,
+      9,
+      "above"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      5,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "above"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      8,
+      "right_of"
+    ],
+    [
+      2,
+      8,
+      "above"
+    ],
+    [
+      2,
+      9,
+      "right_of"
+    ],
+    [
+      2,
+      9,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "left_of"
+    ],
+    [
+      3,
+      4,
+      "above"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      6,
+      "behind"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "left_of"
+    ],
+    [
+      3,
+      8,
+      "above"
+    ],
+    [
+      3,
+      9,
+      "left_of"
+    ],
+    [
+      3,
+      9,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "right_of"
+    ],
+    [
+      4,
+      5,
+      "behind"
+    ],
+    [
+      4,
+      6,
+      "right_of"
+    ],
+    [
+      4,
+      6,
+      "below"
+    ],
+    [
+      4,
+      7,
+      "right_of"
+    ],
+    [
+      4,
+      7,
+      "below"
+    ],
+    [
+      4,
+      8,
+      "right_of"
+    ],
+    [
+      4,
+      8,
+      "below"
+    ],
+    [
+      4,
+      9,
+      "right_of"
+    ],
+    [
+      4,
+      9,
+      "above"
+    ],
+    [
+      4,
+      9,
+      "behind"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "below"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "below"
+    ],
+    [
+      5,
+      8,
+      "right_of"
+    ],
+    [
+      5,
+      8,
+      "below"
+    ],
+    [
+      5,
+      9,
+      "above"
+    ],
+    [
+      5,
+      9,
+      "behind"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ],
+    [
+      6,
+      8,
+      "left_of"
+    ],
+    [
+      6,
+      9,
+      "left_of"
+    ],
+    [
+      6,
+      9,
+      "above"
+    ],
+    [
+      7,
+      8,
+      "above"
+    ],
+    [
+      7,
+      8,
+      "behind"
+    ],
+    [
+      7,
+      9,
+      "left_of"
+    ],
+    [
+      7,
+      9,
+      "above"
+    ],
+    [
+      8,
+      9,
+      "left_of"
+    ],
+    [
+      8,
+      9,
+      "above"
+    ]
+  ],
+  "sid": "h8_qd_8p_complex_000",
+  "source_build": {
+    "original_sid": "qd_8p_complex_000",
+    "seed": 20261211,
+    "source_rows_1based_inclusive": [
+      15001,
+      18000
+    ]
+  },
+  "split": "quickdraw"
+}

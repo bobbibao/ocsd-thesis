@@ -1,0 +1,40 @@
+{
+  "study": "OCSD SD1.5 + ControlNet Scribble v18 (de-zoomed natural-anatomy multi-instance M2, spoke/frame studio-hole keying, eye-level high-horizon optical-DoF M4 backdrop with chromatic lighting harmony & dual-layer AO/cast shadows, M5 zero-clone non-truncation two-view GDINO+CLIP verification).",
+  "policy": "stochastic_pair",
+  "seed_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "output_seeds": [
+    0,
+    1
+  ],
+  "candidates": "For each output seed compare primary seed s and auxiliary seed s+2. Share the scene-level early-ControlNet sketch-guided M2 bank (margin=0.36, cn_scale=0.50, cn_end=0.45; plus 1 wide-margin v1 retry on truncated/weak v0) and de-zoomed dynamic multi-instance exemplar pool (K>=phrase count); vary the eye-level high-horizon SD1.5 environment backdrop across s and s+2. Enforce zero-clone canonical assignment and foreground-occlusion protection; rank proposals by (robust & clip>0, robust, unique_non_cloned, clean_non_truncated, q25 + 0.004*global_clip), breaking ties to primary seed.",
+  "primary": "Scene-balanced external full-image OWLv2 OPR at threshold 0.30 with class-wise Hungarian matching at IoU 0.10 on sealed PNGs (also reporting OPR@IoU=0.30, OPR@IoU=0.50, Global CLIPScore, Object CLIPScore, Clone Rate, Clean Rate, and SketchIoU). H8 requires OPR strictly above 0.88, non-negative paired delta against single-proposal v18, and 0.0% clone rate. One frozen H8 confirmation trial.",
+  "paper": "Open only after the registered H8 gate passes. Evaluate on the original common 18 dense scenes with seeds 0 and 1. Compare head-to-head against OCSD v17 (92.11%), Clean-Plate v1 (81.01%), and all thesis baselines.",
+  "development": {
+    "H2": "Six dense scenes (52 slots). OCSD v18 achieved 97.92% OPR (51/52, 5/6 scenes 100%), OPR@IoU=0.30 97.92%, OPR@IoU=0.50 92.36%, mIoU 0.7101, RA 95.49%, Global CLIPScore 32.09 (+1.24 vs v17), Clone Rate 0.0% (0/52), and 71.15% (37/52) sketch-guided M2 usage."
+  },
+  "files": {
+    "assets/heldout_v8/manifest.json": "928eceeee83c82307a9fead3cc7b123732f9316abf9243a0b6f03d0a6070699a",
+    "assets/heldout_v8/protocol.json": "66793cf7a4bac0fed1c00a76c5dcedddb5eac213e6977c97433bb446aec2fb40",
+    "assets/heldout_v8/source_lock.json": "b51220023599428d2275bed1388fd31a26fbf01aa3562c566f45e41ec15fdf3e",
+    "tools/grounded_natural.py": "34c308369f070cb4b45a5bc2aea888ca3c6b2e9278a077445a734c22539b6ab2",
+    "tools/v18_holdout.py": "75fb88a8ac38978e0a38d8405ad2c2f09a7e22eb40e5b8520a584aeb4e00cbdd",
+    "tools/canonical_library.py": "c1caceec4304755d726a1745f985ad94527208a65b418e7d0b07fddacffdcdf8",
+    "tools/canonical_plate.py": "e7cde25abdeaade30c324e1826218a47c1d7b74e6b2768e8cf479aabb9346d73",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248",
+    "reports/m5_v18_dev/lock.json": "200866576ee60a6ab61af3a552da796466f1122211566bc505ea66b56e51e90a",
+    "reports/m5_v18_dev/manifest.json": "4a23e0432f4a22c02a98af225355ac2112a637c682c78e34c00fbd9182744bcb",
+    "reports/m5_v18_dev/score.json": "be9fb955d9de62f681d1c53915deb4a55bc6252d21caf3e62b76d114e3085277",
+    "reports/m5_plate_confirmation/paper/per_image.csv": "97d866843288c3058c9c132eec73b4b55dbf79c928764a3a18f639790b6c810d",
+    "reports/m5_v17_confirmation/paper/per_image.csv": "5643444510a46e454310c9dfd6e4c08738eb3e8094f641eeeb2a06983fb90ec2"
+  }
+}

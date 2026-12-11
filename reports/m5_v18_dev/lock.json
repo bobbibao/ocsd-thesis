@@ -1,0 +1,46 @@
+{
+  "method": "OCSD v18 (SD1.5 + ControlNet Scribble, two branches and five modules). M1 normalizes relative layout-scale prefixes for isolated 512x512 studio rendering and profiles the scene horizon height from ground-bound object boxes. M2 generates full-body early-ControlNet sketch-conditioned candidates (margin=0.42, cn_scale=0.48, cn_end=0.42; plus 1 wide-margin v1 retry on truncated v0) and a dynamic multi-instance exemplar pool (K>=phrase count), with spoke/branch studio-hole keying and strict 3.5% border-clip rejection. M4 renders a horizon-grounded elevated/wide SD1.5 environment backdrop with adaptive optical DoF, dual-layer AO + cast contact shadows, and local chromatic color-temperature + ambient luma harmony. M5 enforces zero-truncation and zero-clone assignment verified by two-view Grounding DINO + multi-class CLIP and selects one complete proposal from (seed, seed+2). External OWLv2 runs once on sealed PNGs.",
+  "policy": {
+    "version": "ocsd-v18",
+    "obj_steps": 20,
+    "bg_steps": 25,
+    "width": 512,
+    "height": 512,
+    "obj_guidance": 7.5,
+    "bg_guidance": 7.0,
+    "sketch_margin": 0.36,
+    "sketch_cn_scale": 0.5,
+    "sketch_cn_end": 0.45,
+    "retry_margin": 0.46,
+    "retry_cn_scale": 0.42,
+    "retry_cn_end": 0.4,
+    "max_exemplars_per_phrase": 6,
+    "detector_threshold": 0.25,
+    "minimum_mask_pixels": 50,
+    "max_area_fraction": 0.52,
+    "max_edge_touch": 0.1,
+    "max_box_fill": 0.89,
+    "max_flat_box_wall": 0.68,
+    "foliage_prompt": "Product catalog photograph of one freestanding {subj}. One single complete {cls} centered in the frame, full trunk and natural foliage crown completely visible, plain light gray studio background, soft daylight.",
+    "subject_prompt": "Product catalog photograph of {subj}. One single complete {cls} centered in the frame, all parts fully visible, natural anatomy, plain light gray studio background, soft daylight.",
+    "subject_negative": "multiple subjects, cropped, cut off, disembodied head, floating head, headshot, bust, wireframe, sketch lines, bars, cage, picture frame, border, clutter, partial subject, occlusion, watermark, text, illustration, drawing, blurry, distorted",
+    "backdrop_negative": "people, animals, vehicles, foreground objects, large foreground tree trunks, clutter, close-up, macro, solid flat color, blank wall, studio backdrop, collage, grid, frame, border, text, watermark, blurry"
+  },
+  "policy_lock": "c72129e9b033f05c80270da0c9670a45a30d7ab52e471355a812e54520e98858",
+  "checkpoints": {
+    "gdino": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+    "clip": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+    "sam": "edfb0462392541fca9af44ff039bfb32dbd0c939997f3abb77a26e23af7afd7c",
+    "owl": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7"
+  },
+  "sd_protocol": "5b3beada4602875bf7c275d51789bc9bdda42dc186960944e196dbca7a17ba5e",
+  "code": {
+    "reports/m5_v18_dev/run.py": "b5a61726cf518a94cfffc90b6af7fbb3debea0916e5c361b6605414e40b6145c",
+    "tools/grounded_natural.py": "34c308369f070cb4b45a5bc2aea888ca3c6b2e9278a077445a734c22539b6ab2",
+    "tools/canonical_plate.py": "e7cde25abdeaade30c324e1826218a47c1d7b74e6b2768e8cf479aabb9346d73",
+    "tools/canonical_repair.py": "357f0e83225304731f4667234b263952004538eed844963b161e9b6ffccc2fdd",
+    "tools/grounded_rank.py": "eee2839986939d0aa6dc9e5daa93ddddc1aa9cf36a18b0efe27cf5a180014248"
+  },
+  "baseline_h2_v17_score": "e27b9c74e8a504715c0c9863e9537a1e9c58c8672d83b7cc7ec791016ee67320",
+  "baseline_h2_plate_score": "ccebaa3f4487a3beae9c3fa79a99aab056161049a6775ab7143cc210bbd19db9"
+}

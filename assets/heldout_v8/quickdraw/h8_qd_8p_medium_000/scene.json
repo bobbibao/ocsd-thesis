@@ -1,0 +1,434 @@
+{
+  "bg": "on a sandy beach",
+  "caption": "five black birds, a shiny umbrella, a white dog and a big cat on a sandy beach",
+  "complexity": "medium",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v8",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        115.0,
+        321.0,
+        253.0,
+        422.0
+      ],
+      "cls": "bird",
+      "n_strokes": 6,
+      "phrase": "black bird",
+      "qd_key": "4783296863010816",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 17116,
+      "recognized": true
+    },
+    {
+      "box": [
+        207.0,
+        249.0,
+        311.0,
+        356.0
+      ],
+      "cls": "bird",
+      "n_strokes": 5,
+      "phrase": "black bird",
+      "qd_key": "5064610447097856",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 16937,
+      "recognized": true
+    },
+    {
+      "box": [
+        121.0,
+        168.0,
+        215.0,
+        252.0
+      ],
+      "cls": "bird",
+      "n_strokes": 6,
+      "phrase": "black bird",
+      "qd_key": "4582940933619712",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 15655,
+      "recognized": true
+    },
+    {
+      "box": [
+        240.0,
+        160.0,
+        332.0,
+        236.0
+      ],
+      "cls": "umbrella",
+      "n_strokes": 3,
+      "phrase": "shiny umbrella",
+      "qd_key": "4926800327081984",
+      "qd_source_class": "umbrella",
+      "qd_source_row_1based": 16903,
+      "recognized": true
+    },
+    {
+      "box": [
+        178.0,
+        209.0,
+        266.0,
+        268.0
+      ],
+      "cls": "bird",
+      "n_strokes": 8,
+      "phrase": "black bird",
+      "qd_key": "6308462449393664",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 15122,
+      "recognized": true
+    },
+    {
+      "box": [
+        300.0,
+        135.0,
+        364.0,
+        214.0
+      ],
+      "cls": "bird",
+      "n_strokes": 6,
+      "phrase": "black bird",
+      "qd_key": "4942985462546432",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 16349,
+      "recognized": true
+    },
+    {
+      "box": [
+        380.0,
+        360.0,
+        497.0,
+        440.0
+      ],
+      "cls": "dog",
+      "n_strokes": 8,
+      "phrase": "white dog",
+      "qd_key": "6457184634273792",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 16426,
+      "recognized": true
+    },
+    {
+      "box": [
+        347.0,
+        286.0,
+        471.0,
+        356.0
+      ],
+      "cls": "cat",
+      "n_strokes": 9,
+      "phrase": "big cat",
+      "qd_key": "6155566747484160",
+      "qd_source_class": "cat",
+      "qd_source_row_1based": 15817,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.16744186046511628,
+  "relations": [
+    [
+      0,
+      1,
+      "left_of"
+    ],
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      1,
+      "in_front_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "below"
+    ],
+    [
+      0,
+      4,
+      "left_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "left_of"
+    ],
+    [
+      0,
+      6,
+      "above"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "right_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "in_front_of"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      3,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      4,
+      "in_front_of"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "left_of"
+    ],
+    [
+      1,
+      6,
+      "above"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      3,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "left_of"
+    ],
+    [
+      2,
+      4,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "behind"
+    ],
+    [
+      2,
+      5,
+      "left_of"
+    ],
+    [
+      2,
+      5,
+      "below"
+    ],
+    [
+      2,
+      6,
+      "left_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "left_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "behind"
+    ],
+    [
+      3,
+      5,
+      "left_of"
+    ],
+    [
+      3,
+      5,
+      "in_front_of"
+    ],
+    [
+      3,
+      6,
+      "left_of"
+    ],
+    [
+      3,
+      6,
+      "above"
+    ],
+    [
+      3,
+      7,
+      "left_of"
+    ],
+    [
+      3,
+      7,
+      "above"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      5,
+      "below"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "left_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "left_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "right_of"
+    ],
+    [
+      6,
+      7,
+      "below"
+    ]
+  ],
+  "sid": "h8_qd_8p_medium_000",
+  "source_build": {
+    "original_sid": "qd_8p_medium_000",
+    "seed": 20261211,
+    "source_rows_1based_inclusive": [
+      15001,
+      18000
+    ]
+  },
+  "split": "quickdraw"
+}

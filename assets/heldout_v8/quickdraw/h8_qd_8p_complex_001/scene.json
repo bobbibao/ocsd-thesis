@@ -1,0 +1,404 @@
+{
+  "bg": "by a lake",
+  "caption": "a golden duck, three black cows, a white dog, a dog, a bird and a white duck by a lake",
+  "complexity": "complex",
+  "count_bin": "8+",
+  "generator_version": "qd-v2",
+  "heldout_set": "heldout_v8",
+  "n_obj": 8,
+  "objects": [
+    {
+      "box": [
+        124.0,
+        307.0,
+        241.0,
+        407.0
+      ],
+      "cls": "duck",
+      "n_strokes": 4,
+      "phrase": "golden duck",
+      "qd_key": "5782729578774528",
+      "qd_source_class": "duck",
+      "qd_source_row_1based": 16477,
+      "recognized": true
+    },
+    {
+      "box": [
+        133.0,
+        254.0,
+        242.0,
+        329.0
+      ],
+      "cls": "cow",
+      "n_strokes": 4,
+      "phrase": "black cow",
+      "qd_key": "6649756119990272",
+      "qd_source_class": "cow",
+      "qd_source_row_1based": 15602,
+      "recognized": true
+    },
+    {
+      "box": [
+        404.0,
+        149.0,
+        484.0,
+        204.0
+      ],
+      "cls": "cow",
+      "n_strokes": 8,
+      "phrase": "black cow",
+      "qd_key": "6435666797789184",
+      "qd_source_class": "cow",
+      "qd_source_row_1based": 15384,
+      "recognized": true
+    },
+    {
+      "box": [
+        353.0,
+        344.0,
+        472.0,
+        430.0
+      ],
+      "cls": "dog",
+      "n_strokes": 4,
+      "phrase": "white dog",
+      "qd_key": "5021012838055936",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 15352,
+      "recognized": true
+    },
+    {
+      "box": [
+        17.0,
+        149.0,
+        107.0,
+        196.0
+      ],
+      "cls": "cow",
+      "n_strokes": 5,
+      "phrase": "black cow",
+      "qd_key": "4900935497154560",
+      "qd_source_class": "cow",
+      "qd_source_row_1based": 15044,
+      "recognized": true
+    },
+    {
+      "box": [
+        390.0,
+        139.0,
+        465.0,
+        175.0
+      ],
+      "cls": "dog",
+      "n_strokes": 5,
+      "phrase": "dog",
+      "qd_key": "5430267130937344",
+      "qd_source_class": "dog",
+      "qd_source_row_1based": 15881,
+      "recognized": true
+    },
+    {
+      "box": [
+        136.0,
+        167.0,
+        236.0,
+        248.0
+      ],
+      "cls": "bird",
+      "n_strokes": 3,
+      "phrase": "bird",
+      "qd_key": "4508137686040576",
+      "qd_source_class": "bird",
+      "qd_source_row_1based": 16950,
+      "recognized": true
+    },
+    {
+      "box": [
+        203.0,
+        217.0,
+        299.0,
+        293.0
+      ],
+      "cls": "duck",
+      "n_strokes": 1,
+      "phrase": "white duck",
+      "qd_key": "4824784015720448",
+      "qd_source_class": "duck",
+      "qd_source_row_1based": 17107,
+      "recognized": true
+    }
+  ],
+  "overlap_max": 0.2876314834965542,
+  "relations": [
+    [
+      0,
+      1,
+      "below"
+    ],
+    [
+      0,
+      1,
+      "in_front_of"
+    ],
+    [
+      0,
+      2,
+      "left_of"
+    ],
+    [
+      0,
+      2,
+      "below"
+    ],
+    [
+      0,
+      3,
+      "left_of"
+    ],
+    [
+      0,
+      3,
+      "above"
+    ],
+    [
+      0,
+      4,
+      "right_of"
+    ],
+    [
+      0,
+      4,
+      "below"
+    ],
+    [
+      0,
+      5,
+      "left_of"
+    ],
+    [
+      0,
+      5,
+      "below"
+    ],
+    [
+      0,
+      6,
+      "below"
+    ],
+    [
+      0,
+      7,
+      "left_of"
+    ],
+    [
+      0,
+      7,
+      "below"
+    ],
+    [
+      1,
+      2,
+      "left_of"
+    ],
+    [
+      1,
+      2,
+      "below"
+    ],
+    [
+      1,
+      3,
+      "left_of"
+    ],
+    [
+      1,
+      3,
+      "above"
+    ],
+    [
+      1,
+      4,
+      "right_of"
+    ],
+    [
+      1,
+      4,
+      "below"
+    ],
+    [
+      1,
+      5,
+      "left_of"
+    ],
+    [
+      1,
+      5,
+      "below"
+    ],
+    [
+      1,
+      6,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "left_of"
+    ],
+    [
+      1,
+      7,
+      "below"
+    ],
+    [
+      1,
+      7,
+      "in_front_of"
+    ],
+    [
+      2,
+      3,
+      "right_of"
+    ],
+    [
+      2,
+      3,
+      "above"
+    ],
+    [
+      2,
+      4,
+      "right_of"
+    ],
+    [
+      2,
+      5,
+      "in_front_of"
+    ],
+    [
+      2,
+      6,
+      "right_of"
+    ],
+    [
+      2,
+      6,
+      "above"
+    ],
+    [
+      2,
+      7,
+      "right_of"
+    ],
+    [
+      2,
+      7,
+      "above"
+    ],
+    [
+      3,
+      4,
+      "right_of"
+    ],
+    [
+      3,
+      4,
+      "below"
+    ],
+    [
+      3,
+      5,
+      "below"
+    ],
+    [
+      3,
+      6,
+      "right_of"
+    ],
+    [
+      3,
+      6,
+      "below"
+    ],
+    [
+      3,
+      7,
+      "right_of"
+    ],
+    [
+      3,
+      7,
+      "below"
+    ],
+    [
+      4,
+      5,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "left_of"
+    ],
+    [
+      4,
+      6,
+      "above"
+    ],
+    [
+      4,
+      7,
+      "left_of"
+    ],
+    [
+      4,
+      7,
+      "above"
+    ],
+    [
+      5,
+      6,
+      "right_of"
+    ],
+    [
+      5,
+      6,
+      "above"
+    ],
+    [
+      5,
+      7,
+      "right_of"
+    ],
+    [
+      5,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "left_of"
+    ],
+    [
+      6,
+      7,
+      "above"
+    ],
+    [
+      6,
+      7,
+      "behind"
+    ]
+  ],
+  "sid": "h8_qd_8p_complex_001",
+  "source_build": {
+    "original_sid": "qd_8p_complex_001",
+    "seed": 20261211,
+    "source_rows_1based_inclusive": [
+      15001,
+      18000
+    ]
+  },
+  "split": "quickdraw"
+}
