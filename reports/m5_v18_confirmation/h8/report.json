@@ -1,0 +1,149 @@
+{
+  "stage": "h8",
+  "reference": "v18_single",
+  "target_opr": 0.88,
+  "opr": 0.9520833333333334,
+  "opr_ci95": [
+    0.9145833333333333,
+    0.9864583333333333
+  ],
+  "effect": {
+    "reference": "v18_single",
+    "candidate": "ocsd_dense",
+    "baseline_opr": 0.9432870370370371,
+    "gained_opr_mass": 0.012962962962962963,
+    "lost_opr_mass": 0.004166666666666667,
+    "delta": 0.008796296296296297,
+    "scene_bootstrap_ci95": [
+      0.0,
+      0.02175925925925926
+    ],
+    "recovered_fraction_of_missed": 0.2285714285714288,
+    "lost_fraction_of_matched": 0.004417177914110429
+  },
+  "equal_compute": {
+    "uniform_pair_opr": 0.9502893518518518,
+    "selected_opr": 0.9520833333333334,
+    "delta": 0.0017939814814814843,
+    "ci95": [
+      -0.00833478009259259,
+      0.011979166666666671
+    ]
+  },
+  "structural_means": {
+    "ocsd_dense": {
+      "opr": 0.9520833333333334,
+      "miou": 0.7127504142398057,
+      "ra": 0.9092992783218108,
+      "count_acc": 0.5833333333333334
+    },
+    "v18_single": {
+      "opr": 0.9432870370370371,
+      "miou": 0.7137396977726671,
+      "ra": 0.8940463805346663,
+      "count_acc": 0.5416666666666666
+    }
+  },
+  "extended_means": {
+    "ocsd_dense": {
+      "opr": 0.9520833333333334,
+      "miou": 0.7127504142398057,
+      "ra": 0.9092992783218108,
+      "count_acc": 0.5833333333333334,
+      "opr_iou30": 0.9520833333333334,
+      "opr_iou50": 0.8917824074074074,
+      "global_clip": 29.212727149327595,
+      "obj_clip": 25.133829593658447
+    },
+    "v18_single": {
+      "opr": 0.9432870370370371,
+      "miou": 0.7137396977726671,
+      "ra": 0.8940463805346663,
+      "count_acc": 0.5416666666666666,
+      "opr_iou30": 0.9432870370370371,
+      "opr_iou50": 0.8923611111111112,
+      "global_clip": 29.17106517155965,
+      "obj_clip": 25.14362295468648
+    }
+  },
+  "counts": {
+    "ocsd_dense": {
+      "n_preserved": 202,
+      "n_obj": 212
+    },
+    "v18_single": {
+      "n_preserved": 200,
+      "n_obj": 212
+    }
+  },
+  "per_scene": {
+    "h8_qd_8p_complex_000": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    },
+    "h8_qd_8p_complex_001": {
+      "ocsd_dense": 0.8125,
+      "v18_single": 0.8125
+    },
+    "h8_qd_8p_complex_002": {
+      "ocsd_dense": 0.875,
+      "v18_single": 0.875
+    },
+    "h8_qd_8p_complex_003": {
+      "ocsd_dense": 1.0,
+      "v18_single": 0.9444444444444444
+    },
+    "h8_qd_8p_medium_000": {
+      "ocsd_dense": 0.9375,
+      "v18_single": 0.9375
+    },
+    "h8_qd_8p_medium_001": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    },
+    "h8_qd_8p_medium_002": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    },
+    "h8_qd_8p_medium_003": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    },
+    "h8_qd_8p_simple_000": {
+      "ocsd_dense": 0.9,
+      "v18_single": 0.8500000000000001
+    },
+    "h8_qd_8p_simple_001": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    },
+    "h8_qd_8p_simple_002": {
+      "ocsd_dense": 0.9,
+      "v18_single": 0.9
+    },
+    "h8_qd_8p_simple_003": {
+      "ocsd_dense": 1.0,
+      "v18_single": 1.0
+    }
+  },
+  "naturalness": {
+    "global_clip": 29.212727149327595,
+    "obj_clip": 25.133829593658447,
+    "opr_iou30": 0.9520833333333334,
+    "opr_iou50": 0.8917824074074074,
+    "clean_non_truncated_slots": 184,
+    "clean_non_truncated_fraction": 0.8679245283018868,
+    "clone_slots": 0,
+    "clone_rate": 0.0
+  },
+  "sketch_fidelity": {
+    "mean_sketch_silhouette_iou": 0.4351629308755704,
+    "sketch_guided_slots": 157,
+    "total_slots": 212,
+    "sketch_guided_fraction": 0.7405660377358491
+  },
+  "passed": true,
+  "protocol_sha256": "e259bfa777b904db1f89112abefd9b9f497b944d46731b995668b017e41c22c5",
+  "scores_sha256": "85a38b58f6f160221c5787232b6fded783c984a931a5a517d63c37272e182159",
+  "decisions_sha256": "5f94d5c7966599edb52f7a74f6f55da02399e6de6e46d74ac806b22c80622628"
+}
